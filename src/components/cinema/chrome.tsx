@@ -147,7 +147,7 @@ export function CxFooter() {
           <div>
             <h2>Studio</h2>
             <TransitionLink href="/about">About</TransitionLink>
-            <TransitionLink href="/about#contact">Contact</TransitionLink>
+            <TransitionLink href="/about#contact">Let’s Talk</TransitionLink>
             <TransitionLink href="/digital">Digital work</TransitionLink>
           </div>
           <div>

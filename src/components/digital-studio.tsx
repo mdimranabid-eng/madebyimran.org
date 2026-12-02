@@ -147,7 +147,7 @@ export function DigitalStudio() {
             <a href="#selected-work">Projects</a>
             <a href="#services">Services</a>
             <Link href="/mobile-apps">Mobile apps</Link>
-            <Link href="/about#contact">Contact</Link>
+            <Link href="/about#contact">Let’s Talk</Link>
           </nav>
         </header>
 

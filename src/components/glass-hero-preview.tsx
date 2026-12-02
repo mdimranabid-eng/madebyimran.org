@@ -38,7 +38,7 @@ export function GlassHeroPreview() {
           <Link href="/mobile-apps">Apps</Link>
           <Link href="#selected-work">Work</Link>
         </div>
-        <Link href="/about#contact">Contact</Link>
+        <Link href="/about#contact">Let’s Talk</Link>
       </nav>
       <section className="glass-review-panel" aria-label="Glass hero content">
         <div className="glass-review-shards" aria-hidden="true">

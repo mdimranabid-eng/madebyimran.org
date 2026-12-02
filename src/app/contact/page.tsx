@@ -174,7 +174,7 @@ export default function ContactPage() {
               </div>
 
               {/* ---------- Form Card ---------- */}
-              <section id="contact-form" aria-labelledby="form-card-title">
+              <section id="contact-form" tabIndex={-1} aria-labelledby="form-card-title">
                 <div className="mx-bezel mx-bezel--shimmer">
                   <div className="mx-bezel__core mx-form-card">
                     <div className="mx-form-card__head">

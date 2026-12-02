@@ -10,7 +10,7 @@ const navLinks = [
   { href: "/mobile-apps/ios", label: "iOS", match: (p: string) => p.startsWith("/mobile-apps/ios") },
   { href: "/mobile-apps/android", label: "Android", match: (p: string) => p.startsWith("/mobile-apps/android") },
   { href: "/mobile-apps/process", label: "Process", match: (p: string) => p.startsWith("/mobile-apps/process") },
-  { href: "/contact", label: "Contact", match: (p: string) => p === "/contact" },
+  { href: "/contact#contact-form", label: "Let’s Talk", match: (p: string) => p === "/contact" },
 ];
 
 function Arrow() {
@@ -97,7 +97,7 @@ export function MxHeader() {
         </nav>
 
         <div className="mx-header__end">
-          <MxButton href="/contact" className="mx-header__cta">
+          <MxButton href="/contact#contact-form" className="mx-header__cta">
             Start a project
           </MxButton>
           <button
@@ -159,7 +159,7 @@ export function MxFooter() {
           </div>
           <div>
             <h2>Studio</h2>
-            <TransitionLink href="/contact">Contact</TransitionLink>
+            <TransitionLink href="/contact#contact-form">Let’s Talk</TransitionLink>
             <TransitionLink href="/film">Film work</TransitionLink>
             <TransitionLink href="/digital">Websites</TransitionLink>
           </div>

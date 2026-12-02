@@ -9,8 +9,8 @@ import { SplitText } from "gsap/SplitText";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { content } from "@/content/portfolio";
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText, ScrollToPlugin);
-function scrollToContact() {
-  const target = document.getElementById("contact");
+function scrollToHash(id: string) {
+  const target = document.getElementById(id);
   if (!target) return;
   gsap.killTweensOf(window);
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -43,12 +43,15 @@ export function TransitionLink({
           props.target === "_blank"
         )
           return;
-        if (typeof href === "string" && href.endsWith("#contact")) {
+        if (
+          typeof href === "string" &&
+          (href.endsWith("#contact") || href.endsWith("#contact-form"))
+        ) {
           event.preventDefault();
-          const path = href.split("#")[0];
+          const [path, hash] = href.split("#");
           if (path === window.location.pathname) {
             router.push(href, { scroll: false });
-            scrollToContact();
+            scrollToHash(hash);
           } else {
             router.push(href);
           }
@@ -124,7 +127,7 @@ export function Navigation() {
         className="about-link"
         aria-current={pathname === "/about" ? "page" : undefined}
       >
-        About / Contact <span aria-hidden="true">↗</span>
+        Let’s Talk <span aria-hidden="true">↗</span>
       </TransitionLink>
     </header>
   );
@@ -331,7 +334,9 @@ export function MotionShell({ children }: { children: React.ReactNode }) {
         },
       );
       const anchorFrame = requestAnimationFrame(() => {
-        if (window.location.hash === "#contact") scrollToContact();
+        if (window.location.hash === "#contact") scrollToHash("contact");
+        else if (window.location.hash === "#contact-form")
+          scrollToHash("contact-form");
       });
       return () => {
         cancelAnimationFrame(anchorFrame);
