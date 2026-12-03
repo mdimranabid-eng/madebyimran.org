@@ -16,7 +16,7 @@ import {
 } from "@/content/mobile";
 
 const description =
-  "Freelance iOS & Android mobile app developer M. Imran Abid — native Swift, Kotlin, Flutter and React Native apps designed, engineered and launched to the App Store and Google Play.";
+  "Freelance iOS & Android mobile app developer — native Swift, Kotlin, Flutter and React Native apps designed, engineered and launched to the App Store and Google Play.";
 
 export const metadata: Metadata = {
   title: "Mobile Apps — Freelance iOS & Android Developer",
@@ -49,7 +49,6 @@ export default function MobileAppsPage() {
               <div className="mx-hero__copy">
                 <p className="mx-eyebrow">
                   <span>{mobileProfile.title}</span>
-                  {mobileProfile.name}
                 </p>
                 <h1 id="mx-hero-title" className="mx-display">
                   Apps people keep on their <em>home screen.</em>

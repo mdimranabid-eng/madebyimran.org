@@ -1,7 +1,6 @@
 /** Content for the /mobile-apps section and the /contact page. */
 
 export const mobileProfile = {
-  name: "M. Imran Abid",
   title: "Freelance iOS & Android app developer",
   headline: "Apps people keep on their home screen.",
   intro:
