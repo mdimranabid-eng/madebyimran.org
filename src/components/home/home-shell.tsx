@@ -55,10 +55,10 @@ const portals = [
     metric: "iOS & Android · Idea to Store",
     href: "/mobile-apps",
     cta: "Explore Mobile Apps",
-    image: "/images/mobile/hero-phones.jpg",
+    image: "/images/home/mobile-showcase.jpg",
     previewVideo: "",
     unoptimized: false,
-    alt: "Two flagship iOS and Android smartphones floating with luminous app interfaces",
+    alt: "Three in-house iOS and Android app screens — commerce catalogue, wallet overview and health tracker — running on device frames",
   },
 ];
 
@@ -359,7 +359,7 @@ export function HomeLanding() {
             <div className="hx-hero__top">
               <p className="hx-pill">
                 <i className="hx-dot" aria-hidden="true" />
-                M. Imran Abid · Independent Creator · Saudi Arabia, GCC &amp; Worldwide
+                Independent Creator · Saudi Arabia, GCC &amp; Worldwide
               </p>
               <h1 id="hx-hero-title" className="hx-display" data-entry-heading>
                 I make <em>films</em>, build <em>websites</em> &amp; develop <em>mobile apps.</em>
