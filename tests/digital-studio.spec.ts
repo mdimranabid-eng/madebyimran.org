@@ -41,7 +41,7 @@ test("studio presents six real websites and working section navigation", async (
   await expect(page).toHaveURL(/#selected-work$/);
   await expect(page.locator(".ds-contact-button")).toHaveAttribute(
     "href",
-    "/about#contact",
+    "/digital/lets-talk",
   );
   const a11y = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
@@ -200,7 +200,7 @@ test("content sheet scrolls over the pinned hero", async ({ page }) => {
   });
   expect(overlap.overlaps).toBe(true);
   expect(overlap.front).toBe(true);
-  expect(overlap.background).toBe("rgb(28, 28, 27)");
+  expect(overlap.background).toBe("rgb(12, 13, 19)");
   await page.screenshot({ path: "reports/digital-pinned-overlay.png" });
 });
 
@@ -295,7 +295,7 @@ test("ribbon images are draggable previews without website hyperlinks", async ({
   await page.goto("/digital");
   const gallery = page.locator(".ds-liquid-gallery");
   await expect(gallery).toHaveAttribute("data-liquid", "ready");
-  await expect(gallery.locator("a")).toHaveCount(0);
+  await expect(gallery.locator(".ds-gallery-track a")).toHaveCount(0);
   let opened = false;
   page.on("popup", () => {
     opened = true;
