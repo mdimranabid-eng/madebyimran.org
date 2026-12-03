@@ -45,7 +45,9 @@ export function TransitionLink({
           return;
         if (
           typeof href === "string" &&
-          (href.endsWith("#contact") || href.endsWith("#contact-form"))
+          (href.endsWith("#contact") ||
+            href.endsWith("#contact-form") ||
+            href.endsWith("#lets-talk-form"))
         ) {
           event.preventDefault();
           const [path, hash] = href.split("#");
@@ -337,6 +339,8 @@ export function MotionShell({ children }: { children: React.ReactNode }) {
         if (window.location.hash === "#contact") scrollToHash("contact");
         else if (window.location.hash === "#contact-form")
           scrollToHash("contact-form");
+        else if (window.location.hash === "#lets-talk-form")
+          scrollToHash("lets-talk-form");
       });
       return () => {
         cancelAnimationFrame(anchorFrame);

@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/film/cinematography",
     "/film/post-production",
     "/digital",
+    "/digital/lets-talk",
     "/mobile-apps",
     "/mobile-apps/ios",
     "/mobile-apps/android",

@@ -101,7 +101,7 @@ const spotlights = {
     copy: "Purpose-built websites and browser-based applications — from creative studio flagships and consulting practices to high-utility React tools and community platforms.",
     href: "/digital",
     cta: "Explore digital studio",
-    secondaryHref: "/contact#contact-form",
+    secondaryHref: "/digital/lets-talk",
     secondaryCta: "Plan a website",
     cards: [
       {

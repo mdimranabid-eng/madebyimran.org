@@ -17,6 +17,12 @@ const interests = new Set([
   "UI/UX & prototype",
   "App maintenance & updates",
   "Website",
+  "Brand or company website",
+  "Custom web application",
+  "E-commerce experience",
+  "Website redesign & speed",
+  "Landing page & motion",
+  "WordPress / CMS platform",
 ]);
 const timelines = new Set([
   "",
@@ -24,6 +30,13 @@ const timelines = new Set([
   "1–3 months",
   "3–6 months",
   "Just exploring",
+]);
+const scales = new Set([
+  "",
+  "Single flagship page",
+  "3–6 core pages",
+  "Full platform / multi-page",
+  "Not sure yet",
 ]);
 // Lightweight per-process abuse protection. No visitor messages are stored.
 const attempts = new Map<string, { count: number; expires: number }>();
@@ -73,6 +86,7 @@ export async function POST(request: NextRequest) {
   const company = typeof input.company === "string" ? input.company.trim() : "";
   const phone = typeof input.phone === "string" ? input.phone.trim() : "";
   const timeline = typeof input.timeline === "string" ? input.timeline.trim() : "";
+  const scale = typeof input.scale === "string" ? input.scale.trim() : "";
   if (
     !name ||
     name.length > 100 ||
@@ -86,6 +100,8 @@ export async function POST(request: NextRequest) {
     /[\r\n\x00-\x1f]/.test(phone) ||
     !timelines.has(timeline) ||
     /[\r\n\x00-\x1f]/.test(timeline) ||
+    !scales.has(scale) ||
+    /[\r\n\x00-\x1f]/.test(scale) ||
     message.length < 10 ||
     message.length > 5000 ||
     message.includes("\x00")
@@ -123,8 +139,9 @@ export async function POST(request: NextRequest) {
       503,
     );
   const extraLines = [
-    company ? `Company: ${company}` : "",
+    company ? `Company / URL: ${company}` : "",
     phone ? `Phone: ${phone}` : "",
+    scale ? `Estimated scale: ${scale}` : "",
     timeline ? `Timeline: ${timeline}` : "",
   ]
     .filter(Boolean)

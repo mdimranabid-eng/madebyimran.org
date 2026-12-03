@@ -147,7 +147,7 @@ export function DigitalStudio() {
             <a href="#selected-work">Projects</a>
             <a href="#services">Services</a>
             <Link href="/mobile-apps">Mobile apps</Link>
-            <Link href="/about#contact">Let’s Talk</Link>
+            <Link href="/digital/lets-talk">Let’s Talk</Link>
           </nav>
         </header>
 
@@ -186,7 +186,7 @@ export function DigitalStudio() {
               Custom websites with a distinct visual identity, crafted end to
               end, from design to development.
             </p>
-            <Link className="ds-round-link" href="/about#contact">
+            <Link className="ds-round-link" href="/digital/lets-talk">
               Let’s talk <span aria-hidden="true">↗</span>
             </Link>
           </div>
@@ -348,12 +348,13 @@ export function DigitalStudio() {
             <br />
             with a <span>conversation.</span>
           </h2>
-          <Link className="ds-contact-button" href="/about#contact">
+          <Link className="ds-contact-button" href="/digital/lets-talk">
             Let’s talk <span aria-hidden="true">↗</span>
           </Link>
           <div className="ds-footer">
             <Link href="/">made by imran.</Link>
             <Link href="/film">Film & documentary</Link>
+            <Link href="/digital/lets-talk">Let’s Talk</Link>
             <span>Independent in spirit. Intentional by design.</span>
           </div>
         </section>
