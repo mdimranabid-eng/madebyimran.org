@@ -9,17 +9,50 @@ import { SplitText } from "gsap/SplitText";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { content } from "@/content/portfolio";
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText, ScrollToPlugin);
-function scrollToHash(id: string) {
-  const target = document.getElementById(id);
-  if (!target) return;
+function getHeaderOffset(target: HTMLElement): number {
+  const explicitMargin = parseFloat(getComputedStyle(target).scrollMarginTop);
+  if (!Number.isNaN(explicitMargin) && explicitMargin > 0) {
+    return explicitMargin;
+  }
+  const bars = document.querySelectorAll<HTMLElement>(
+    ".vx-header__bar, .cx-header__bar, .hx-header__bar, .mx-header__bar, .dt-header__bar, .ds-header, .site-header",
+  );
+  for (const bar of bars) {
+    const style = getComputedStyle(bar);
+    if (style.display === "none" || style.visibility === "hidden") continue;
+    const rect = bar.getBoundingClientRect();
+    if (rect.height > 0 && rect.top < 80) {
+      return Math.min(136, Math.max(84, Math.round(rect.bottom + 20)));
+    }
+  }
+  return 104;
+}
+
+export function scrollToHash(id: string, forceBehavior?: ScrollBehavior) {
+  const cleanId = decodeURIComponent(id.replace(/^#/, ""));
+  if (!cleanId) return false;
+  const target = document.getElementById(cleanId);
+  if (!target) return false;
   gsap.killTweensOf(window);
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  target.scrollIntoView({
-    behavior: reduced ? "instant" : "smooth",
-    block: "start",
-  });
+  const behavior: ScrollBehavior =
+    forceBehavior ?? (reduced ? "instant" : "smooth");
+  const offset =
+    cleanId === "selected-work" && target.closest(".ds-page")
+      ? 0
+      : getHeaderOffset(target);
+  const top = Math.max(
+    0,
+    Math.round(target.getBoundingClientRect().top + window.scrollY - offset),
+  );
+  window.scrollTo({ top, behavior });
+  if (!target.hasAttribute("tabindex")) {
+    target.setAttribute("tabindex", "-1");
+  }
   target.focus({ preventScroll: true });
+  return true;
 }
+
 export function TransitionLink({
   href,
   children,
@@ -43,26 +76,34 @@ export function TransitionLink({
           props.target === "_blank"
         )
           return;
-        if (
-          typeof href === "string" &&
-          (href.endsWith("#contact") ||
-            href.endsWith("#contact-form") ||
-            href.endsWith("#lets-talk-form"))
-        ) {
+        if (typeof href === "string" && href.includes("#")) {
+          const [rawPath, rawHash] = href.split("#");
+          if (!rawHash) return;
+          const targetPath = rawPath || window.location.pathname;
           event.preventDefault();
-          const [path, hash] = href.split("#");
-          if (path === window.location.pathname) {
+          if (targetPath === window.location.pathname) {
+            window.history.pushState(null, "", `${targetPath}#${rawHash}`);
+            scrollToHash(rawHash);
+          } else if (
+            window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ) {
             router.push(href, { scroll: false });
-            scrollToHash(hash);
           } else {
-            router.push(href);
+            gsap.to("#transition-veil", {
+              scaleY: 1,
+              transformOrigin: "bottom",
+              duration: 0.28,
+              ease: "power3.inOut",
+              onComplete: () => {
+                router.push(href, { scroll: false });
+              },
+            });
           }
           return;
         }
         if (
           typeof href !== "string" ||
           !href.startsWith("/") ||
-          href.includes("#") ||
           window.matchMedia("(prefers-reduced-motion: reduce)").matches
         )
           return;
@@ -337,18 +378,28 @@ export function MotionShell({ children }: { children: React.ReactNode }) {
           return () => cleanups.forEach((cleanup) => cleanup());
         },
       );
+      const settleTimers: number[] = [];
       const anchorFrame = requestAnimationFrame(() => {
-        if (window.location.hash === "#contact") scrollToHash("contact");
-        else if (window.location.hash === "#contact-form")
-          scrollToHash("contact-form");
-        else if (window.location.hash === "#lets-talk-form")
-          scrollToHash("lets-talk-form");
-        else if (!window.location.hash) {
+        if (window.location.hash) {
+          const hash = window.location.hash;
+          scrollToHash(hash, "instant");
+          settleTimers.push(
+            window.setTimeout(() => {
+              ScrollTrigger.refresh();
+              scrollToHash(hash, "instant");
+            }, 180),
+            window.setTimeout(() => {
+              ScrollTrigger.refresh();
+              scrollToHash(hash, "instant");
+            }, 480),
+          );
+        } else {
           window.scrollTo({ top: 0, left: 0, behavior: "instant" });
         }
       });
       return () => {
         cancelAnimationFrame(anchorFrame);
+        settleTimers.forEach(window.clearTimeout);
         gsap.killTweensOf(window);
         mm.revert();
       };

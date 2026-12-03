@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { TransitionLink } from "@/components/navigation";
-import { CxButton, CxFooter, CxHeader, CxReveal } from "@/components/cinema/chrome";
-import { CxReel, CxWorkIndex } from "@/components/cinema/media";
+import {
+  VxBezel,
+  VxButton,
+  VxFooter,
+  VxHeader,
+  VxKicker,
+  VxMarquee,
+  VxMotion,
+  VxSectionHead,
+} from "@/components/cinema/vanguard-chrome";
+import {
+  VxFeaturedProduction,
+  VxHeroStage,
+  VxWorkIndex,
+} from "@/components/cinema/vanguard-media";
 import { cinemaSerif } from "@/components/cinema/fonts";
 import {
   clientNames,
@@ -15,265 +28,306 @@ import {
 } from "@/content/film-work";
 
 const description =
-  "M. Imran Abid — cinematographer, video editor and director. Corporate films, educational documentaries, events and short films for SABIC, Shapoorji Pallonji, KFUPM, Lamprell and more.";
+  "Imran — cinematographer, director and video editor. Corporate films, UNESCO geopark documentaries, industrial showcases, CSR events and short films across Saudi Arabia, the GCC and India.";
 
 export const metadata: Metadata = {
-  title: "Film — Cinematography & Post-production",
+  title: "Film — Cinematography, Direction & Post-Production",
   description,
   alternates: { canonical: "/film" },
   openGraph: {
-    title: "Film — Cinematography & Post-production | M. Imran Abid",
+    title: "Film — Cinematography & Post-Production | Made by Imran",
     description,
-    images: [posterUrl("v1795714286/KFUPM_SALMA_Educational_Video_KFUPM_Edition_1", 6, 1200)],
+    images: [
+      posterUrl("v1795714286/KFUPM_SALMA_Educational_Video_KFUPM_Edition_1", 6, 1200),
+    ],
   },
 };
 
 export default function FilmPage() {
-  const featured = featuredSlugs.map((s) => getProject(s)!);
+  const featured = featuredSlugs.map((slug) => getProject(slug)!);
   const backdrop = getProject("thadiq-salma-cinematic")!;
+
   return (
-    <div className={`cx ${cinemaSerif.variable}`}>
-      <CxHeader />
-      <main id="main-content" className="cx-page">
-        {/* ---------- Hero ---------- */}
-        <section className="cx-hero" aria-labelledby="cx-hero-title">
-          <CxReel />
-          <div className="cx-hero__content">
-            <p className="cx-eyebrow">
-              <span>{filmProfile.name}</span>
-              {filmProfile.roles.join(" · ")}
-            </p>
-            <h1 id="cx-hero-title" className="cx-display">
-              Cinematic films for brands, <em>institutions</em> &amp; stories.
-            </h1>
-            <div className="cx-hero__row">
-              <p>{filmProfile.intro}</p>
-              <div className="cx-hero__cta">
-                <CxButton href="/film#work">Watch the work</CxButton>
-                <CxButton href="/about#contact" variant="ghost">
-                  Let’s talk
-                </CxButton>
+    <div className={`vx ${cinemaSerif.variable}`}>
+      <VxHeader />
+      <VxMotion />
+
+      <main id="main-content" className="vx-page">
+        {/* ---------- 1. Anamorphic Showreel Hero ---------- */}
+        <VxHeroStage>
+          <div className="vx-hero__grid">
+            <div className="vx-hero__copy">
+              <p className="vx-eyebrow">
+                <span>Imran</span>
+                Cinematographer · Director · Editor
+              </p>
+              <h1 id="film-title" className="vx-display" data-entry-heading>
+                Films that make people <em>feel something.</em>
+              </h1>
+            </div>
+
+            <div className="vx-hero__side">
+              <p className="vx-lede">{filmProfile.intro}</p>
+              <div className="vx-hero__actions">
+                <VxButton href="/film#work">Watch the work</VxButton>
+                <VxButton href="/about#contact" variant="ghost">
+                  Let’s Talk
+                </VxButton>
+              </div>
+              <div className="vx-hero__metrics">
+                <div>
+                  <strong>{filmProjects.length}</strong>
+                  <small>Productions</small>
+                </div>
+                <div>
+                  <strong>0{clientNames.length}</strong>
+                  <small>Organisations</small>
+                </div>
+                <div>
+                  <strong>02</strong>
+                  <small>UNESCO Geoparks</small>
+                </div>
+                <div>
+                  <strong>EN / AR</strong>
+                  <small>Delivery</small>
+                </div>
               </div>
             </div>
           </div>
-        </section>
+        </VxHeroStage>
 
-        {/* ---------- Statement ---------- */}
-        <section id="intro" className="cx-statement cx-wrap">
-          <p className="cx-kicker" data-reveal>
-            <span>01</span> The practice
+        {/* ---------- 2. Client & Institution Marquee ---------- */}
+        <VxMarquee
+          items={clientNames}
+          label="Organisations Imran has produced films for"
+        />
+
+        {/* ---------- 3. Practice Manifesto & Fact Tiles ---------- */}
+        <section
+          id="practice"
+          className="vx-section vx-wrap"
+          aria-labelledby="practice-title"
+        >
+          <p id="practice-title" className="vx-statement" data-reveal>
+            <small>01 — The Practice</small>
+            Serious stories deserve more than coverage. I shape{" "}
+            <em>light, performance, pace and sound</em> into films that make
+            complex work unmistakable — and hold attention to the final frame.
           </p>
-          <p className="cx-statement__text" data-reveal>
-            I make films that help serious organisations be understood — with the craft of
-            cinema and the discipline of a production partner. Camera, light, story, edit,
-            colour and sound, <em>handled by one accountable hand.</em>
-          </p>
-          <dl className="cx-facts" data-reveal>
-            <div>
-              <dt>Featured productions</dt>
+
+          <dl className="vx-fact-rail">
+            <VxBezel coreClassName="vx-fact-tile" data-reveal style={{ "--i": 0 } as React.CSSProperties}>
+              <dt>Published Archive</dt>
               <dd>{filmProjects.length}</dd>
-            </div>
-            <div>
-              <dt>Organisations served</dt>
-              <dd>{clientNames.length}</dd>
-            </div>
-            <div>
-              <dt>UNESCO Geoparks filmed</dt>
-              <dd>2</dd>
-            </div>
-            <div>
-              <dt>Languages delivered</dt>
-              <dd>
-                EN<span>/</span>AR
-              </dd>
-            </div>
+              <p>Corporate profiles, documentaries, events &amp; title craft</p>
+            </VxBezel>
+            <VxBezel coreClassName="vx-fact-tile" data-reveal style={{ "--i": 1 } as React.CSSProperties}>
+              <dt>Organisations</dt>
+              <dd>0{clientNames.length}</dd>
+              <p>Enterprise leaders, universities &amp; public heritage bodies</p>
+            </VxBezel>
+            <VxBezel coreClassName="vx-fact-tile" data-reveal style={{ "--i": 2 } as React.CSSProperties}>
+              <dt>Acquisition</dt>
+              <dd>4K UHD</dd>
+              <p>Up to 59.94p stabilised ground, studio &amp; aerial capture</p>
+            </VxBezel>
+            <VxBezel coreClassName="vx-fact-tile" data-reveal style={{ "--i": 3 } as React.CSSProperties}>
+              <dt>Accountability</dt>
+              <dd>1 : 1</dd>
+              <p>Direct from brief and camera to grade, sound mix &amp; master</p>
+            </VxBezel>
           </dl>
         </section>
 
-        {/* ---------- Clients ---------- */}
-        <section className="cx-clients" aria-label="Organisations I have produced films for">
-          <div className="cx-clients__track">
-            {[0, 1].map((k) => (
-              <ul key={k} aria-hidden={k === 1 ? true : undefined}>
-                {clientNames.map((c) => (
-                  <li key={c}>{c}</li>
-                ))}
-              </ul>
+        {/* ---------- 4. Flagship Productions Spotlight ---------- */}
+        <section
+          id="featured"
+          className="vx-section vx-section--line vx-wrap"
+          aria-labelledby="featured-title"
+        >
+          <VxSectionHead
+            no="02"
+            eyebrow="Flagship Productions"
+            id="featured-title"
+            title={
+              <>
+                Real places. Real people. <em>Real stakes.</em>
+              </>
+            }
+            lede="From volcanic desert expeditions with KFUPM scientists to live industrial facilities — hover any frame to preview the motion, or open the full film."
+          />
+
+          <div className="vx-feature-list">
+            {featured.map((project, index) => (
+              <VxFeaturedProduction
+                key={project.slug}
+                project={project}
+                index={index}
+              />
             ))}
           </div>
         </section>
 
-        {/* ---------- Featured ---------- */}
-        <section className="cx-featured cx-wrap" aria-labelledby="featured-title">
-          <header className="cx-section-head">
-            <p className="cx-kicker" data-reveal>
-              <span>02</span> Featured films
-            </p>
-            <h2 id="featured-title" className="cx-h2" data-reveal>
-              Selected <em>productions</em>
-            </h2>
-          </header>
-          <div className="cx-featured__list">
-            {featured.map((p, i) => (
-              <article key={p.slug} className={`cx-feature ${i % 2 ? "is-flipped" : ""}`} data-reveal>
-                <TransitionLink
-                  href={`/film/${p.slug}`}
-                  className="cx-feature__media"
-                  aria-label={`Watch ${p.title}`}
-                >
-                  <span className="cx-bezel">
-                    <span className="cx-bezel__core">
-                      <Image
-                        src={posterUrl(p.video, p.posterAt, 1600)}
-                        alt={`Still from ${p.title}`}
-                        fill
-                        unoptimized
-                        sizes="(max-width: 900px) 100vw, 60vw"
-                      />
-                      <span className="cx-feature__play" aria-hidden="true">
-                        <svg viewBox="0 0 16 16" width="18" height="18">
-                          <path d="M5 3v10l8-5z" fill="currentColor" />
-                        </svg>
-                      </span>
-                    </span>
-                  </span>
-                </TransitionLink>
-                <div className="cx-feature__text">
-                  <p className="cx-feature__meta">
-                    <span>0{i + 1}</span>
-                    <span>{p.category}</span>
+        {/* ---------- 5. Complete Interactive Film Archive (#work) ---------- */}
+        <section
+          id="work"
+          tabIndex={-1}
+          className="vx-section vx-section--line vx-wrap"
+          aria-labelledby="work-title"
+        >
+          <VxSectionHead
+            no="03"
+            eyebrow="The Complete Archive"
+            id="work-title"
+            title={
+              <>
+                Twelve productions. <em>Zero filler.</em>
+              </>
+            }
+            lede="Filter by category, hover any card on desktop for a live silent preview, and select any production to watch the full film with its creative breakdown."
+          />
+          <VxWorkIndex />
+        </section>
+
+        {/* ---------- 6. Dual Craft Portals (#disciplines) ---------- */}
+        <section
+          id="disciplines"
+          className="vx-section vx-section--line vx-wrap"
+          aria-labelledby="disciplines-title"
+        >
+          <VxSectionHead
+            no="04"
+            eyebrow="Two Sides of the Craft"
+            id="disciplines-title"
+            title={
+              <>
+                From the first lens choice <em>to the final master.</em>
+              </>
+            }
+            lede="Explore how on-location cinematography and ten-stage post-production come together under one roof."
+          />
+
+          <div className="vx-disciplines">
+            <VxBezel data-reveal style={{ "--i": 0 } as React.CSSProperties}>
+              <TransitionLink
+                href="/film/cinematography"
+                className="vx-discipline"
+              >
+                <Image
+                  src="/images/film/cine-industrial.jpg"
+                  alt="Cinematographer filming with a stabilised gimbal in an industrial facility"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+                <div className="vx-discipline__body">
+                  <small>01 · Production</small>
+                  <strong>Cinematography &amp; Direction</strong>
+                  <p>
+                    Motivated lighting, purposeful movement, clean location
+                    audio and HSE-ready field execution across five production
+                    environments.
                   </p>
-                  <h3>{p.title}</h3>
-                  <p className="cx-feature__log">{p.logline}</p>
-                  <p className="cx-feature__client">{p.aboutClient[0]}</p>
-                  <p className="cx-feature__role">{p.role}</p>
-                  <CxButton href={`/film/${p.slug}`} variant="ghost">
-                    View the project
-                  </CxButton>
+                  <i>Explore cinematography ↗</i>
                 </div>
-              </article>
-            ))}
+              </TransitionLink>
+            </VxBezel>
+
+            <VxBezel data-reveal style={{ "--i": 1 } as React.CSSProperties}>
+              <TransitionLink
+                href="/film/post-production"
+                className="vx-discipline"
+              >
+                <Image
+                  src="/images/film/edit-suite.jpg"
+                  alt="Dark post-production suite with dual timeline monitors and colour grading display"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+                <div className="vx-discipline__body">
+                  <small>02 · Post-Production</small>
+                  <strong>Editing, Colour &amp; Sound</strong>
+                  <p>
+                    A transparent ten-stage finishing pipeline — from checksum
+                    ingest and story structure to scope-guided colour grading
+                    and loudness-compliant mixes.
+                  </p>
+                  <i>Enter the edit suite ↗</i>
+                </div>
+              </TransitionLink>
+            </VxBezel>
           </div>
         </section>
 
-        {/* ---------- Index ---------- */}
-        <section id="work" className="cx-index cx-wrap" aria-labelledby="work-title" tabIndex={-1}>
-          <header className="cx-section-head cx-section-head--split">
-            <div>
-              <p className="cx-kicker" data-reveal>
-                <span>03</span> All work
-              </p>
-              <h2 id="work-title" className="cx-h2" data-reveal>
-                The <em>archive</em>
-              </h2>
+        {/* ---------- 7. Scrubbed 5-Stage Production Process (#process) ---------- */}
+        <section
+          id="process"
+          className="vx-section vx-section--line vx-wrap"
+          aria-labelledby="process-title"
+        >
+          <VxSectionHead
+            no="05"
+            eyebrow="Production Framework"
+            id="process-title"
+            title={
+              <>
+                Calm execution. <em>Clear milestones.</em>
+              </>
+            }
+            lede="Whether producing a 70-second industrial showcase or a multi-day documentary expedition, every shoot follows one disciplined roadmap."
+          />
+
+          <div className="vx-rail-wrap">
+            <div className="vx-rail-line" aria-hidden="true">
+              <span data-vx-rail />
             </div>
-            <p className="cx-lede" data-reveal>
-              Corporate profiles, industrial explainers, UNESCO geopark documentaries, CSR
-              events, title sequences and motion identities. Hover to preview — open any film
-              to watch it in full with the story behind it.
-            </p>
-          </header>
-          <CxWorkIndex />
-        </section>
 
-        {/* ---------- Disciplines ---------- */}
-        <section className="cx-disciplines cx-wrap" aria-labelledby="disc-title">
-          <header className="cx-section-head">
-            <p className="cx-kicker" data-reveal>
-              <span>04</span> Disciplines
-            </p>
-            <h2 id="disc-title" className="cx-h2" data-reveal>
-              From the first frame <em>to the final master</em>
-            </h2>
-          </header>
-          <div className="cx-disciplines__grid">
-            <TransitionLink href="/film/cinematography" className="cx-panel" data-reveal>
-              <Image
-                src="/images/film/cine-industrial.jpg"
-                alt="Cinematographer filming with a gimbal in an industrial plant at golden hour"
-                fill
-                sizes="(max-width: 900px) 100vw, 50vw"
-              />
-              <span className="cx-panel__body">
-                <small>Production</small>
-                <strong>Cinematography</strong>
-                <span>
-                  Corporate, industrial, documentary, narrative and event filming — lit,
-                  framed and recorded to a cinema standard.
-                </span>
-                <i className="cx-panel__go">Explore cinematography ↗</i>
-              </span>
-            </TransitionLink>
-            <TransitionLink href="/film/post-production" className="cx-panel" data-reveal>
-              <Image
-                src="/images/film/edit-suite.jpg"
-                alt="Professional editing suite with a multi-track timeline"
-                fill
-                sizes="(max-width: 900px) 100vw, 50vw"
-              />
-              <span className="cx-panel__body">
-                <small>Post-production</small>
-                <strong>Editing, colour &amp; sound</strong>
-                <span>
-                  A ten-stage professional workflow — from secure ingest to platform-ready
-                  masters — so every second earns its place.
-                </span>
-                <i className="cx-panel__go">Explore the editing process ↗</i>
-              </span>
-            </TransitionLink>
+            <ol className="vx-stages">
+              {projectStages.map((stage, index) => (
+                <li
+                  key={stage.title}
+                  data-reveal
+                  style={{ "--i": index } as React.CSSProperties}
+                >
+                  <VxBezel coreClassName="vx-stage-card" style={{ height: "100%" }}>
+                    <span className="vx-stages__no">0{index + 1}</span>
+                    <h3>{stage.title}</h3>
+                    <p>{stage.detail}</p>
+                  </VxBezel>
+                </li>
+              ))}
+            </ol>
           </div>
         </section>
 
-        {/* ---------- Process ---------- */}
-        <section className="cx-stages cx-wrap" aria-labelledby="stages-title">
-          <header className="cx-section-head cx-section-head--split">
-            <div>
-              <p className="cx-kicker" data-reveal>
-                <span>05</span> How we work
-              </p>
-              <h2 id="stages-title" className="cx-h2" data-reveal>
-                A calm, <em>clear</em> process
-              </h2>
-            </div>
-            <p className="cx-lede" data-reveal>
-              Whether it’s a two-minute profile or a multi-day documentary shoot, every
-              project follows the same five stages — so you always know what happens next.
-            </p>
-          </header>
-          <ol className="cx-stages__list">
-            {projectStages.map((s, i) => (
-              <li key={s.title} data-reveal style={{ "--i": i } as React.CSSProperties}>
-                <span className="cx-stages__no">0{i + 1}</span>
-                <h3>{s.title}</h3>
-                <p>{s.detail}</p>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        {/* ---------- Closing ---------- */}
-        <section className="cx-closing" aria-labelledby="closing-title">
-          <div className="cx-closing__media" aria-hidden="true">
-            <Image src={posterUrl(backdrop.video, 120, 1920)} alt="" fill unoptimized sizes="100vw" />
+        {/* ---------- 8. Widescreen Closing Stage ---------- */}
+        <section className="vx-closing" aria-labelledby="film-closing-title">
+          <div className="vx-closing__media" aria-hidden="true">
+            <Image
+              src={posterUrl(backdrop.video, 120, 1920)}
+              alt=""
+              fill
+              unoptimized
+              sizes="100vw"
+              data-parallax="10"
+            />
           </div>
-          <div className="cx-wrap cx-closing__inner">
-            <p className="cx-kicker">
-              <span>06</span> Next production
-            </p>
-            <h2 id="closing-title" className="cx-display" data-reveal>
+
+          <div className="vx-wrap vx-closing__inner">
+            <VxKicker no="06">Next Production</VxKicker>
+            <h2 id="film-closing-title" className="vx-display" data-reveal>
               Your story deserves <em>to be seen</em> properly.
             </h2>
-            <div className="cx-closing__cta" data-reveal>
-              <CxButton href="/about#contact">Let’s talk about your film</CxButton>
-              <CxButton href="/film/post-production" variant="ghost">
-                See my editing process
-              </CxButton>
+            <div className="vx-closing__cta" data-reveal>
+              <VxButton href="/about#contact">Let’s Talk</VxButton>
+              <VxButton href="/film/post-production#workflow" variant="ghost">
+                See the 10-stage workflow
+              </VxButton>
             </div>
           </div>
         </section>
       </main>
-      <CxFooter />
-      <CxReveal />
+
+      <VxFooter />
     </div>
   );
 }

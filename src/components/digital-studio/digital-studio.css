@@ -63,6 +63,10 @@ body:has(.ds-page.wx-studio) {
   font-style: normal;
 }
 
+.ds-page.wx-studio :is(#services, #process, #contact, .ds-project) {
+  scroll-margin-top: 104px;
+}
+
 /* Top scroll laser progress bar */
 .wx-scroll-bar {
   position: fixed;

@@ -9,7 +9,7 @@ const studioFont = Inter_Tight({
 });
 
 const description =
-  "Start a website design or custom web application project with M. Imran Abid. Interactive brief builder and direct studio contact — personal reply within 24 hours.";
+  "Start a website design or custom web application project with Imran. Interactive brief builder and direct studio contact — personal reply within 24 hours.";
 
 export const metadata: Metadata = {
   title: "Let’s Talk — Website Design & Development",

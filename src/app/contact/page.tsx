@@ -5,7 +5,7 @@ import { MxFooter, MxHeader, MxReveal } from "@/components/mobile/chrome";
 import { CopyEmailButton, MxContactForm } from "@/components/mobile/contact-form";
 
 const description =
-  "Start an iOS, Android, film or web project with M. Imran Abid. Send an enquiry directly or reach out via email — replies within 24 hours.";
+  "Start an iOS, Android, film or web project with Imran. Send an enquiry directly or reach out via email — replies within 24 hours.";
 
 export const metadata: Metadata = {
   title: "Contact — Start a Project",

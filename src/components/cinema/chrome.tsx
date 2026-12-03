@@ -188,23 +188,8 @@ export function CxReveal() {
       { rootMargin: "0px 0px -8% 0px", threshold: 0.05 },
     );
     els.forEach((el) => io.observe(el));
-    const scrollHash = () => {
-      if (window.location.hash !== "#contact") return;
-      const target = document.getElementById("contact");
-      if (!target) return;
-      const offset =
-        document.querySelector(".cx-header")?.getBoundingClientRect().height || 88;
-      const top = target.getBoundingClientRect().top + window.scrollY - offset - 12;
-      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      window.scrollTo({ top, behavior: reduced ? "instant" : "smooth" });
-      target.focus({ preventScroll: true });
-    };
-    const t = window.setTimeout(scrollHash, 140);
-    window.addEventListener("hashchange", scrollHash);
     return () => {
       io.disconnect();
-      window.clearTimeout(t);
-      window.removeEventListener("hashchange", scrollHash);
     };
   }, [pathname]);
   return null;

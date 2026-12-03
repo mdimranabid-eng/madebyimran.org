@@ -36,7 +36,7 @@ export type FilmProject = {
 };
 
 export const filmProfile = {
-  name: "M. Imran Abid",
+  name: "Imran",
   short: "Imran",
   roles: ["Cinematographer", "Video editor", "Director"],
   headline: "Cinematic films for brands, institutions & stories.",
@@ -386,7 +386,7 @@ export const filmProjects: FilmProject[] = [
     logline:
       "A dark, sculptural opening title for an original short film.",
     aboutClient: [
-      "“Alone” is an original short film from Polymarph Media Production Studios, written and directed by M. Imran Abid.",
+      "“Alone” is an original short film from Polymarph Media Production Studios, written and directed by Imran.",
       "The title sequence sets the psychological tone of the film before a single line of dialogue is spoken.",
     ],
     brief:

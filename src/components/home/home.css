@@ -41,6 +41,10 @@ body:has(.hx) > .site-header {
   font-family: var(--font-sans), sans-serif;
 }
 
+.hx :is(section, article, div)[id] {
+  scroll-margin-top: 108px;
+}
+
 .hx--film {
   --hx-accent: #c9ad86;
   --hx-accent-2: #f0b27a;

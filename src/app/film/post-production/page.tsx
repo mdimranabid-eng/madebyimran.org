@@ -1,6 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { CxButton, CxFooter, CxHeader, CxReveal } from "@/components/cinema/chrome";
+import {
+  VxBezel,
+  VxButton,
+  VxFooter,
+  VxHeader,
+  VxKicker,
+  VxMotion,
+  VxSectionHead,
+} from "@/components/cinema/vanguard-chrome";
 import { cinemaSerif } from "@/components/cinema/fonts";
 import {
   deliveryFormats,
@@ -9,7 +17,7 @@ import {
 } from "@/content/film-work";
 
 const description =
-  "Professional video editing, colour grading, sound design and motion graphics — a transparent ten-stage post-production process designed to deliver broadcast-ready films.";
+  "Post-production by Imran — video editing, scope-accurate colour grading, dialogue & sound mix, bilingual subtitles and motion graphics across a transparent ten-stage workflow.";
 
 export const metadata: Metadata = {
   title: "Post-Production — Video Editing, Colour & Sound",
@@ -24,167 +32,278 @@ export const metadata: Metadata = {
 
 export default function PostProductionPage() {
   return (
-    <div className={`cx ${cinemaSerif.variable}`}>
-      <CxHeader />
-      <main id="main-content" className="cx-page">
-        {/* ---------- Subpage Hero ---------- */}
-        <section className="cx-subhero" aria-labelledby="post-title">
-          <div className="cx-subhero__bg" aria-hidden="true">
+    <div className={`vx ${cinemaSerif.variable}`}>
+      <VxHeader />
+      <VxMotion />
+
+      <main id="main-content" className="vx-page">
+        {/* ---------- 1. Edit Suite Hero + Animated NLE Timeline ---------- */}
+        <section className="vx-subhero" aria-labelledby="post-title">
+          <div className="vx-subhero__bg" aria-hidden="true">
             <Image
               src="/images/film/edit-suite.jpg"
               alt=""
               fill
               priority
               sizes="100vw"
+              data-parallax="8"
             />
           </div>
-          <div className="cx-wrap cx-subhero__inner">
-            <p className="cx-eyebrow">
-              <span>Post-production</span>
-              Video Editing · Colour · Sound · Motion
-            </p>
-            <h1 id="post-title" className="cx-display">
-              Where raw footage becomes a <em>finished film.</em>
-            </h1>
-            <p className="cx-lede">
-              Editing is not cutting clips together to music. It is finding the story in hours
-              of material, pacing every beat so viewers stay to the end, matching colour with
-              scopes, and mixing sound so every word lands clearly.
-            </p>
-            <div className="cx-hero__cta">
-              <CxButton href="/about#contact">Discuss an edit</CxButton>
-              <CxButton href="/film#work" variant="ghost">
-                Watch finished films
-              </CxButton>
-            </div>
-          </div>
-        </section>
 
-        {/* ---------- Three craft pillars ---------- */}
-        <section className="cx-wrap cx-pillars" aria-labelledby="pillars-title">
-          <header className="cx-section-head cx-section-head--split">
+          <div className="vx-wrap vx-subhero__inner">
             <div>
-              <p className="cx-kicker" data-reveal>
-                <span>01</span> The craft
+              <p className="vx-eyebrow">
+                <span>Post-Production</span>
+                Editing · Colour · Sound · Motion
               </p>
-              <h2 id="pillars-title" className="cx-h2" data-reveal>
-                Picture, colour &amp; sound <em>in one suite</em>
-              </h2>
-            </div>
-            <p className="cx-lede" data-reveal>
-              Whether I filmed your footage or you are sending material shot by another crew,
-              every film receives the same studio-grade finishing across picture, colour and
-              audio.
-            </p>
-          </header>
-
-          <div className="cx-pillars__grid">
-            {editingCapabilities.map((cap, i) => (
-              <article key={cap.title} className="cx-bezel" data-reveal>
-                <div className="cx-bezel__core cx-pillar-card">
-                  <div className="cx-pillar-card__img">
-                    <Image
-                      src={cap.image}
-                      alt={cap.alt}
-                      fill
-                      sizes="(max-width: 900px) 100vw, 33vw"
-                    />
-                  </div>
-                  <div className="cx-pillar-card__body">
-                    <span>0{i + 1}</span>
-                    <h3>{cap.title}</h3>
-                    <p>{cap.detail}</p>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        {/* ---------- 10-Stage Professional Editing Process ---------- */}
-        <section className="cx-wrap cx-workflow" aria-labelledby="workflow-title">
-          <header className="cx-section-head cx-section-head--split">
-            <div>
-              <p className="cx-kicker" data-reveal>
-                <span>02</span> Step-by-step workflow
+              <h1 id="post-title" className="vx-display" data-entry-heading>
+                The story is forged <em>in the edit.</em>
+              </h1>
+              <p className="vx-lede" style={{ marginTop: 20 }}>
+                Editing is never just cutting clips to music. It is distilling
+                hours of footage into an unmistakable narrative, balancing
+                colour on calibrated scopes, and mixing sound so every word
+                lands cleanly.
               </p>
-              <h2 id="workflow-title" className="cx-h2" data-reveal>
-                How your film is edited <em>professionally</em>
-              </h2>
-            </div>
-            <p className="cx-lede" data-reveal>
-              A disciplined ten-stage pipeline ensures zero lost files, clear milestones, easy
-              feedback rounds and masters that look and sound right on every screen.
-            </p>
-          </header>
 
-          <ol className="cx-workflow__list">
-            {editingProcess.map((item) => (
-              <li key={item.step} className="cx-step" data-reveal>
-                <div className="cx-step__num">{item.step}</div>
-                <div className="cx-step__content">
-                  <h3>{item.title}</h3>
-                  <p className="cx-body">{item.detail}</p>
-                </div>
-                <div className="cx-step__outcome">
-                  <small>What you get</small>
-                  <p>{item.outcome}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-        {/* ---------- Deliverables ---------- */}
-        <section className="cx-wrap cx-deliverables" aria-labelledby="deliv-title">
-          <div className="cx-bezel" data-reveal>
-            <div className="cx-bezel__core cx-deliv-box">
-              <div>
-                <p className="cx-kicker">
-                  <span>03</span> Final masters
-                </p>
-                <h2 id="deliv-title" className="cx-h2">
-                  Ready for <em>every screen</em>
-                </h2>
-                <p className="cx-body">
-                  Every project is mastered for the platforms where it will live — from large
-                  conference LED walls and boardroom decks to YouTube, LinkedIn and vertical
-                  social channels, complete with bilingual English and Arabic subtitles when
-                  needed.
-                </p>
+              <div className="vx-hero__actions" style={{ marginTop: 24 }}>
+                <VxButton href="/about#contact">Let’s Talk</VxButton>
+                <VxButton href="/film#work" variant="ghost">
+                  Watch finished films
+                </VxButton>
               </div>
-              <ul className="cx-check-list cx-deliv-list">
-                {deliveryFormats.map((fmt) => (
-                  <li key={fmt}>{fmt}</li>
-                ))}
-              </ul>
+
+              <nav
+                className="vx-pill-jumps"
+                aria-label="Post-production sections"
+              >
+                <a href="#pillars" className="vx-pill-jump">
+                  <span>01</span> Craft Pillars
+                </a>
+                <a href="#workflow" className="vx-pill-jump">
+                  <span>02</span> 10-Stage Workflow
+                </a>
+                <a href="#deliverables" className="vx-pill-jump">
+                  <span>03</span> Master Deliverables
+                </a>
+              </nav>
             </div>
+
+            {/* Live Multi-Track NLE Finishing Console */}
+            <VxBezel coreClassName="vx-nle">
+              <div className="vx-nle__head">
+                <span>MASTER TIMELINE · 24.00 FPS</span>
+                <span>TC 00:02:14:08 · -14 LUFS</span>
+              </div>
+
+              <div className="vx-nle__tracks" aria-hidden="true">
+                <span className="vx-nle__playhead" />
+
+                <div className="vx-nle__row">
+                  <small>V3 GFX</small>
+                  <div className="vx-nle__clips">
+                    <i style={{ width: "26%", background: "rgba(235,109,61,0.55)" }} />
+                    <i style={{ width: "18%", background: "transparent" }} />
+                    <i style={{ width: "38%", background: "rgba(235,109,61,0.45)" }} />
+                  </div>
+                </div>
+
+                <div className="vx-nle__row">
+                  <small>V2 LUT</small>
+                  <div className="vx-nle__clips">
+                    <i style={{ width: "92%", background: "rgba(223,194,152,0.38)" }} />
+                  </div>
+                </div>
+
+                <div className="vx-nle__row">
+                  <small>V1 CUT</small>
+                  <div className="vx-nle__clips">
+                    <i style={{ width: "22%", background: "rgba(223,194,152,0.72)" }} />
+                    <i style={{ width: "31%", background: "rgba(223,194,152,0.56)" }} />
+                    <i style={{ width: "19%", background: "rgba(223,194,152,0.72)" }} />
+                    <i style={{ width: "24%", background: "rgba(223,194,152,0.6)" }} />
+                  </div>
+                </div>
+
+                <div className="vx-nle__row">
+                  <small>A1 VOX</small>
+                  <div className="vx-nle__clips">
+                    <i style={{ width: "44%", background: "rgba(91,214,149,0.5)" }} />
+                    <i style={{ width: "10%", background: "transparent" }} />
+                    <i style={{ width: "42%", background: "rgba(91,214,149,0.5)" }} />
+                  </div>
+                </div>
+
+                <div className="vx-nle__row">
+                  <small>A2 MIX</small>
+                  <div className="vx-nle__clips">
+                    <i style={{ width: "96%", background: "rgba(91,214,149,0.28)" }} />
+                  </div>
+                </div>
+              </div>
+
+              <div className="vx-nle__head">
+                <span>Bilingual EN / AR Subtitles</span>
+                <span>Rec.709 · ProRes &amp; H.264</span>
+              </div>
+            </VxBezel>
           </div>
         </section>
 
-        {/* ---------- Closing ---------- */}
-        <section className="cx-closing" aria-labelledby="post-close-title">
-          <div className="cx-closing__media" aria-hidden="true">
-            <Image src="/images/film/edit-color.jpg" alt="" fill sizes="100vw" />
+        {/* ---------- 2. Three Finishing Pillars (#pillars) ---------- */}
+        <section
+          id="pillars"
+          className="vx-section vx-wrap"
+          aria-labelledby="pillars-title"
+        >
+          <VxSectionHead
+            no="01"
+            eyebrow="Finishing Craft"
+            id="pillars-title"
+            title={
+              <>
+                Picture, colour and sound. <em>One coherent finish.</em>
+              </>
+            }
+            lede="Whether Imran filmed your production or you are sending raw camera media from an external crew, every project receives the same obsessive treatment across narrative rhythm, colour science and audio clarity."
+          />
+
+          <div className="vx-pillars">
+            {editingCapabilities.map((capability, index) => (
+              <VxBezel
+                key={capability.title}
+                data-reveal
+                style={{ "--i": index } as React.CSSProperties}
+              >
+                <div className="vx-pillar__img">
+                  <Image
+                    src={capability.image}
+                    alt={capability.alt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
+                </div>
+                <div className="vx-pillar__body">
+                  <span>0{index + 1} · Specialist Suite</span>
+                  <h3>{capability.title}</h3>
+                  <p>{capability.detail}</p>
+                </div>
+              </VxBezel>
+            ))}
           </div>
-          <div className="cx-wrap cx-closing__inner">
-            <p className="cx-kicker">
-              <span>04</span> Send your footage or brief
-            </p>
-            <h2 id="post-close-title" className="cx-display" data-reveal>
-              Need an editor you can <em>trust?</em>
+        </section>
+
+        {/* ---------- 3. Ten-Stage Post-Production Workflow (#workflow) ---------- */}
+        <section
+          id="workflow"
+          className="vx-section vx-section--line vx-wrap"
+          aria-labelledby="workflow-title"
+        >
+          <VxSectionHead
+            no="02"
+            eyebrow="The Ten-Stage Pipeline"
+            id="workflow-title"
+            title={
+              <>
+                Nothing lost. Nothing rushed. <em>Every frame accounted for.</em>
+              </>
+            }
+            lede="A transparent ten-step workflow protects your footage with triple-copy backups, surfaces the story structure early, streamlines time-coded review rounds and delivers broadcast-clean masters."
+          />
+
+          <div className="vx-rail-wrap">
+            <div className="vx-rail-line" aria-hidden="true">
+              <span data-vx-rail />
+            </div>
+
+            <ol className="vx-timeline">
+              {editingProcess.map((item, index) => (
+                <li
+                  key={item.step}
+                  data-reveal
+                  style={{ "--i": index % 3 } as React.CSSProperties}
+                >
+                  <VxBezel coreClassName="vx-step-shell">
+                    <div className="vx-step__num">{item.step}</div>
+                    <div className="vx-step__content">
+                      <h3>{item.title}</h3>
+                      <p>{item.detail}</p>
+                    </div>
+                    <div className="vx-step__outcome">
+                      <small>Client Outcome</small>
+                      <p>{item.outcome}</p>
+                    </div>
+                  </VxBezel>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* ---------- 4. Multi-Screen Mastering & Deliverables (#deliverables) ---------- */}
+        <section
+          id="deliverables"
+          className="vx-section vx-section--line vx-wrap"
+          aria-labelledby="deliverables-title"
+        >
+          <VxBezel coreClassName="vx-deliverables-shell" data-reveal>
+            <div>
+              <VxKicker no="03">Final Masters</VxKicker>
+              <h2 id="deliverables-title" className="vx-h2">
+                Mastered for <em>every screen.</em>
+              </h2>
+              <p className="vx-body" style={{ marginTop: 18 }}>
+                Every approved cut is mastered for the exact venues where your
+                audience watches — from conference LED walls and executive
+                presentations to YouTube, LinkedIn and 9:16 vertical social
+                feeds, complete with bilingual English and Arabic subtitle
+                packages.
+              </p>
+
+              <div className="vx-ratios" aria-label="Supported aspect ratios">
+                <div className="vx-ratio vx-ratio--16x9">16:9</div>
+                <div className="vx-ratio vx-ratio--4x5">4:5</div>
+                <div className="vx-ratio vx-ratio--9x16">9:16</div>
+                <div className="vx-ratio vx-ratio--1x1">1:1</div>
+              </div>
+            </div>
+
+            <ul className="vx-check-list">
+              {deliveryFormats.map((format) => (
+                <li key={format}>{format}</li>
+              ))}
+            </ul>
+          </VxBezel>
+        </section>
+
+        {/* ---------- 5. Closing Stage ---------- */}
+        <section className="vx-closing" aria-labelledby="post-closing-title">
+          <div className="vx-closing__media" aria-hidden="true">
+            <Image
+              src="/images/film/edit-color.jpg"
+              alt=""
+              fill
+              sizes="100vw"
+              data-parallax="10"
+            />
+          </div>
+
+          <div className="vx-wrap vx-closing__inner">
+            <VxKicker no="04">Send Footage or a Brief</VxKicker>
+            <h2 id="post-closing-title" className="vx-display" data-reveal>
+              Your footage holds a great film. <em>Let’s shape it.</em>
             </h2>
-            <div className="cx-closing__cta" data-reveal>
-              <CxButton href="/about#contact">Let’s talk</CxButton>
-              <CxButton href="/film/cinematography" variant="ghost">
+            <div className="vx-closing__cta" data-reveal>
+              <VxButton href="/about#contact">Let’s Talk</VxButton>
+              <VxButton href="/film/cinematography" variant="ghost">
                 Explore cinematography
-              </CxButton>
+              </VxButton>
             </div>
           </div>
         </section>
       </main>
-      <CxFooter />
-      <CxReveal />
+
+      <VxFooter />
     </div>
   );
 }
