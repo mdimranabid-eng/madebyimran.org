@@ -73,7 +73,9 @@ export function TransitionLink({
           transformOrigin: "bottom",
           duration: 0.3,
           ease: "power3.inOut",
-          onComplete: () => router.push(href),
+          onComplete: () => {
+            router.push(href, { scroll: true });
+          },
         });
       }}
     >
@@ -341,6 +343,9 @@ export function MotionShell({ children }: { children: React.ReactNode }) {
           scrollToHash("contact-form");
         else if (window.location.hash === "#lets-talk-form")
           scrollToHash("lets-talk-form");
+        else if (!window.location.hash) {
+          window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+        }
       });
       return () => {
         cancelAnimationFrame(anchorFrame);
