@@ -735,6 +735,8 @@ body:has(.hx) > .site-header {
 }
 
 .hx-tabs button {
+  position: relative;
+  overflow: hidden;
   padding: 10px 20px;
   border-radius: 999px;
   border: 0;
@@ -745,9 +747,51 @@ body:has(.hx) > .site-header {
   transition: background-color 0.35s var(--hx-ease), color 0.35s var(--hx-ease);
 }
 
+.hx-tabs button span {
+  position: relative;
+  z-index: 2;
+}
+
 .hx-tabs button.is-active {
   background: var(--hx-ink);
   color: #060609;
+}
+
+.hx-tabs button.is-ticking::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--hx-accent), var(--hx-accent-2));
+  transform-origin: left center;
+  animation: hx-tab-progress 3s linear forwards;
+  z-index: 3;
+}
+
+@keyframes hx-tab-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hx-spot-stage {
+  animation: hx-stage-fade 0.55s var(--hx-ease);
+}
+
+@keyframes hx-stage-fade {
+  from {
+    opacity: 0.25;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .hx-spot-panel {
@@ -1029,7 +1073,9 @@ html.hx-ready [data-reveal].is-in {
 
 @media (prefers-reduced-motion: reduce) {
   .hx-marquee__track,
-  .hx-bezel--shimmer {
+  .hx-bezel--shimmer,
+  .hx-tabs button.is-ticking::after,
+  .hx-spot-stage {
     animation: none;
   }
   html.hx-ready [data-reveal] {

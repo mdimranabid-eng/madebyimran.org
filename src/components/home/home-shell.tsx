@@ -28,7 +28,7 @@ const portals = [
     image: "/images/home/film-card.jpg",
     previewVideo: previewUrl("v1795714288/Thandiq_and_Salma_V3_Opic", 70, 6, 960),
     unoptimized: false,
-    alt: "Flagship matte-black cinema camera rig with anamorphic lens and champagne-gold light flare in a dark studio",
+    alt: "Director viewfinder and 35mm cinema showcase of Salma and Thadiq Geopark films",
   },
   {
     id: "web" as const,
@@ -43,7 +43,7 @@ const portals = [
     image: "/images/home/web-card.jpg",
     previewVideo: "",
     unoptimized: false,
-    alt: "Floating frameless studio display and laptop showcasing a modern dark editorial web interface",
+    alt: "Layered browser showcase of Polymarph, AudioForge and The Kingdom Alliances live websites",
   },
   {
     id: "mobile" as const,
@@ -197,13 +197,28 @@ function ArrowIcon() {
   );
 }
 
+const TAB_ORDER = ["film", "web", "mobile"] as const;
+
 export function HomeLanding() {
   const [tone, setTone] = useState<WorldTone>("neutral");
   const [tab, setTab] = useState<"film" | "web" | "mobile">("film");
+  const [spotPaused, setSpotPaused] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [filmHovered, setFilmHovered] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
+
+  // Automatic 3-second continuous loop across Film & Cinema -> Websites -> Mobile Apps
+  useEffect(() => {
+    if (spotPaused) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = window.setTimeout(() => {
+      const next = TAB_ORDER[(TAB_ORDER.indexOf(tab) + 1) % TAB_ORDER.length];
+      setTab(next);
+      setTone(next);
+    }, 3000);
+    return () => window.clearTimeout(timer);
+  }, [tab, spotPaused]);
 
   useEffect(() => {
     const sentinel = document.createElement("div");
@@ -474,21 +489,27 @@ export function HomeLanding() {
                   type="button"
                   role="tab"
                   aria-selected={tab === key}
-                  className={tab === key ? "is-active" : ""}
+                  className={`${tab === key ? "is-active" : ""} ${tab === key && !spotPaused ? "is-ticking" : ""}`}
                   onClick={() => {
                     setTab(key);
                     setTone(key);
                   }}
                 >
-                  {label}
+                  <span>{label}</span>
                 </button>
               ))}
             </div>
           </header>
 
-          <div className="hx-bezel hx-bezel--shimmer" data-reveal>
+          <div
+            className="hx-bezel hx-bezel--shimmer"
+            data-reveal
+            onPointerEnter={() => setSpotPaused(true)}
+            onPointerLeave={() => setSpotPaused(false)}
+          >
             <div className="hx-bezel__core hx-spot-panel">
-              <div className="hx-spot-panel__head">
+              <div key={tab} className="hx-spot-stage">
+                <div className="hx-spot-panel__head">
                 <div>
                   <small>{activeSpot.eyebrow}</small>
                   <h3>{activeSpot.title}</h3>
@@ -528,6 +549,7 @@ export function HomeLanding() {
                     </div>
                   </TransitionLink>
                 ))}
+              </div>
               </div>
             </div>
           </div>
