@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1200, initial-scale=1" />
+    <title>made by imran — Social Share Banner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Outfit:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #060609;
+        color: #f5f3ef;
+        font-family: "Manrope", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .stage {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #060609;
+        padding: 48px 56px 42px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      /* Animated volumetric tri-tone aurora */
+      .aurora {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      .blob {
+        position: absolute;
+        border-radius: 999px;
+        filter: blur(88px);
+        opacity: 0.48;
+      }
+      .blob-gold {
+        width: 520px;
+        height: 520px;
+        left: -90px;
+        top: -140px;
+        background: radial-gradient(circle, rgba(201, 173, 134, 0.58), transparent 68%);
+        animation: drift1 6s ease-in-out infinite alternate;
+      }
+      .blob-violet {
+        width: 560px;
+        height: 560px;
+        right: -80px;
+        bottom: -140px;
+        background: radial-gradient(circle, rgba(124, 92, 255, 0.55), rgba(56, 225, 255, 0.25) 55%, transparent 72%);
+        animation: drift2 6s ease-in-out infinite alternate;
+      }
+      .blob-crimson {
+        width: 380px;
+        height: 380px;
+        left: 44%;
+        top: 10%;
+        background: radial-gradient(circle, rgba(232, 25, 25, 0.34), transparent 70%);
+        animation: drift3 6s ease-in-out infinite alternate;
+      }
+
+      @keyframes drift1 {
+        0% { transform: translate(0, 0) scale(1); }
+        100% { transform: translate(38px, 26px) scale(1.1); }
+      }
+      @keyframes drift2 {
+        0% { transform: translate(0, 0) scale(1.06); }
+        100% { transform: translate(-42px, -24px) scale(0.95); }
+      }
+      @keyframes drift3 {
+        0% { transform: translate(-18px, 12px) scale(0.95); }
+        100% { transform: translate(24px, -16px) scale(1.12); }
+      }
+
+      /* Perspective architectural grid floor */
+      .grid-floor {
+        position: absolute;
+        left: -120px;
+        right: -120px;
+        bottom: -60px;
+        height: 320px;
+        background-image:
+          linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+        background-size: 48px 48px;
+        transform: perspective(680px) rotateX(68deg);
+        transform-origin: center bottom;
+        mask-image: radial-gradient(ellipse 80% 80% at 50% 70%, #000 10%, transparent 82%);
+        -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 70%, #000 10%, transparent 82%);
+      }
+
+      /* Subtle outer border frame */
+      .frame-border {
+        position: absolute;
+        inset: 14px;
+        border-radius: 26px;
+        border: 1px solid rgba(255, 255, 255, 0.11);
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      /* Top bar */
+      .topbar {
+        position: relative;
+        z-index: 4;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 13px;
+        font-family: "Outfit", sans-serif;
+        font-size: 24px;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        color: #f5f3ef;
+      }
+      .brand b {
+        color: #c9ad86;
+      }
+      .status-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        padding: 8px 16px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #dcd8e6;
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: #5bd695;
+        box-shadow: 0 0 12px rgba(91, 214, 149, 0.9);
+      }
+
+      /* Main 2-column content */
+      .body {
+        position: relative;
+        z-index: 4;
+        display: grid;
+        grid-template-columns: 585px 1fr;
+        gap: 32px;
+        align-items: center;
+      }
+
+      .copy h1 {
+        font-family: "Outfit", sans-serif;
+        font-size: 62px;
+        font-weight: 500;
+        line-height: 1.04;
+        letter-spacing: -0.038em;
+        color: #f5f3ef;
+      }
+      .grad {
+        background: linear-gradient(95deg, #c9ad86 0%, #ff6b57 48%, #7c5cff 78%, #38e1ff 100%);
+        background-size: 200% 100%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        animation: sheen 6s linear infinite;
+      }
+      @keyframes sheen {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      .sub {
+        margin-top: 20px;
+        font-size: 17.5px;
+        line-height: 1.55;
+        color: #b4b0bf;
+        max-width: 490px;
+      }
+
+      /* Right side: Layered 3D Studio Triptych */
+      .cards {
+        position: relative;
+        height: 376px;
+        perspective: 1100px;
+      }
+      .card {
+        position: absolute;
+        width: 256px;
+        padding: 5px;
+        border-radius: 22px;
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 28px 56px rgba(0, 0, 0, 0.72);
+      }
+      .card-core {
+        position: relative;
+        border-radius: 17px;
+        overflow: hidden;
+        background: #0d0d13;
+      }
+      .card-img {
+        position: relative;
+        width: 100%;
+        height: 138px;
+        overflow: hidden;
+      }
+      .card-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .card-label {
+        padding: 10px 14px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+      .card-label strong {
+        font-family: "Outfit", sans-serif;
+        font-size: 13.5px;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        text-transform: none;
+        color: #f5f3ef;
+      }
+
+      .card-film {
+        left: -6px;
+        top: 0;
+        z-index: 2;
+        border-color: rgba(201, 173, 134, 0.45);
+        animation: floatA 6s ease-in-out infinite;
+      }
+      .card-film .card-label span { color: #c9ad86; }
+
+      .card-web {
+        right: -4px;
+        top: 46px;
+        z-index: 3;
+        border-color: rgba(255, 107, 87, 0.48);
+        animation: floatB 6s ease-in-out infinite;
+      }
+      .card-web .card-label span { color: #ff7a6b; }
+
+      .card-mobile {
+        left: 96px;
+        bottom: 0;
+        z-index: 4;
+        border-color: rgba(56, 225, 255, 0.52);
+        animation: floatC 6s ease-in-out infinite;
+      }
+      .card-mobile .card-label span { color: #38e1ff; }
+
+      @keyframes floatA {
+        0%, 100% { transform: translateY(0px) rotate(-3deg); }
+        50% { transform: translateY(-10px) rotate(-2deg); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px) rotate(3.2deg); }
+        50% { transform: translateY(10px) rotate(2deg); }
+      }
+      @keyframes floatC {
+        0%, 100% { transform: translateY(0px) rotate(-1deg); }
+        50% { transform: translateY(-8px) rotate(0.5deg); }
+      }
+
+      /* Footer bar */
+      .foot {
+        position: relative;
+        z-index: 4;
+        padding-top: 18px;
+        border-top: 1px solid rgba(255, 255, 255, 0.11);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .pills {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .pill {
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.045);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #d6d3df;
+      }
+      .pill.is-g { border-color: rgba(201, 173, 134, 0.4); color: #e2cca9; }
+      .pill.is-r { border-color: rgba(255, 107, 87, 0.4); color: #ff9c90; }
+      .pill.is-c { border-color: rgba(56, 225, 255, 0.4); color: #7eeeff; }
+
+      .domain {
+        font-family: "Outfit", sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        color: #f5f3ef;
+      }
+      .domain span {
+        color: #c9ad86;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div class="aurora">
+        <div class="blob blob-gold"></div>
+        <div class="blob blob-violet"></div>
+        <div class="blob blob-crimson"></div>
+        <div class="grid-floor"></div>
+      </div>
+      <div class="frame-border"></div>
+
+      <header class="topbar">
+        <div class="brand">
+          <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+            <path
+              d="M8 48V22h9v6c4-10 16-10 20 0 5-10 19-7 19 4v16h-9V34c0-7-10-7-10 0v14h-9V34c0-7-11-7-11 0v14Z"
+              fill="#f5f3ef"
+            />
+            <circle cx="52" cy="12" r="5" fill="#c9ad86" />
+          </svg>
+          <span>made by imran<b>.</b></span>
+        </div>
+        <div class="status-pill">
+          <i class="dot"></i>
+          M. Imran Abid · Saudi Arabia, GCC &amp; Worldwide
+        </div>
+      </header>
+
+      <main class="body">
+        <div class="copy">
+          <h1>
+            I make <span class="grad">films</span>, build
+            <span class="grad">websites</span> &amp; develop
+            <span class="grad">mobile apps.</span>
+          </h1>
+          <p class="sub">
+            Three distinct crafts, one obsessive standard — from cinema production and
+            flagship websites to native iOS &amp; Android apps.
+          </p>
+        </div>
+
+        <div class="cards" aria-hidden="true">
+          <div class="card card-film">
+            <div class="card-core">
+              <div class="card-label">
+                <strong>Film &amp; Cinema</strong>
+                <span>01</span>
+              </div>
+              <div class="card-img">
+                <img src="/images/home/film-card.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-web">
+            <div class="card-core">
+              <div class="card-label">
+                <strong>Website Studio</strong>
+                <span>02</span>
+              </div>
+              <div class="card-img">
+                <img src="/images/home/web-card.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card card-mobile">
+            <div class="card-core">
+              <div class="card-img">
+                <img src="/images/mobile/hero-phones.jpg" alt="" />
+              </div>
+              <div class="card-label">
+                <strong>Mobile Apps</strong>
+                <span>03</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="foot">
+        <div class="pills">
+          <span class="pill is-g">Film &amp; Documentary</span>
+          <span class="pill is-r">Website Studio</span>
+          <span class="pill is-c">iOS &amp; Android Apps</span>
+        </div>
+        <div class="domain">madebyimran<span>.org</span></div>
+      </footer>
+    </div>
+  </body>
+</html>
