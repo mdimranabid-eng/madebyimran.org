@@ -25,7 +25,7 @@ const portals = [
     metric: "12 Productions · 9 Organisations",
     href: "/film",
     cta: "Enter Film Studio",
-    image: "/images/home/film-card.jpg",
+    image: "/images/home/film-showcase.jpg",
     previewVideo: previewUrl("v1795714288/Thandiq_and_Salma_V3_Opic", 70, 6, 960),
     unoptimized: false,
     alt: "Director viewfinder and 35mm cinema showcase of Salma and Thadiq Geopark films",
@@ -40,7 +40,7 @@ const portals = [
     metric: "6 Live Platforms · Custom Code",
     href: "/digital",
     cta: "Explore Websites",
-    image: "/images/home/web-card.jpg",
+    image: "/images/home/web-showcase.jpg",
     previewVideo: "",
     unoptimized: false,
     alt: "Layered browser showcase of Polymarph, AudioForge and The Kingdom Alliances live websites",
@@ -361,7 +361,7 @@ export function HomeLanding() {
                 <i className="hx-dot" aria-hidden="true" />
                 M. Imran Abid · Independent Creator · Saudi Arabia, GCC &amp; Worldwide
               </p>
-              <h1 id="hx-hero-title" className="hx-display">
+              <h1 id="hx-hero-title" className="hx-display" data-entry-heading>
                 I make <em>films</em>, build <em>websites</em> &amp; develop <em>mobile apps.</em>
               </h1>
               <div className="hx-hero__subrow">
