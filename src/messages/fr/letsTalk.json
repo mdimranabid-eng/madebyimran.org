@@ -1,1 +1,199 @@
-{}
+{
+  "header": {
+    "wordmarkAria": "Made by Imran. Accueil",
+    "navAria": "Navigation du studio web",
+    "backToStudio": "← Studio Web",
+    "selectedWebsites": "Sites sélectionnés",
+    "services": "Services",
+    "mobileApps": "Apps mobiles",
+    "film": "Film",
+    "cta": "Lancer le brief",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "mobileMenuAria": "Menu mobile",
+    "mobileWebsiteStudio": "Studio Web",
+    "mobileFilmDoc": "Film & Documentaire",
+    "mobileHome": "Accueil"
+  },
+  "hero": {
+    "statusPill": "Disponible pour la conception & le développement web",
+    "title": "Construisons un site ",
+    "titleEmphasis": "qui marque les esprits.",
+    "lede": "Pensé pour être ressenti, conçu pour performer. Partagez votre projet — site de marque, application web sur mesure ou refonte complète — et je vous répondrai personnellement sous 24 heures avec un plan clair."
+  },
+  "spec": {
+    "previewLabel": "APERÇU DU BRIEF EN DIRECT",
+    "directBadge": "DIRECT AU CRÉATEUR",
+    "selectedTrack": "Orientation choisie",
+    "recommendedFoundation": "Architecture recommandée",
+    "estimatedScale": "Envergure estimée",
+    "targetLaunch": "Lancement visé",
+    "tags": [
+      "Identité visuelle sur mesure",
+      "Mobile-First",
+      "SEO technique",
+      "100 % propriétaire du code"
+    ]
+  },
+  "contact": {
+    "directEmailLabel": "E-mail direct du studio",
+    "copyAria": "Copier {email}",
+    "copy": "Copier",
+    "copied": "Copié",
+    "phoneLabel": "Téléphone",
+    "whatsappLabel": "WhatsApp",
+    "whatsappCta": "Écrire sur WhatsApp ↗",
+    "regionsLabel": "Zones d’intervention",
+    "regionsValue": "Arabie saoudite · CCG · Inde · Collaboration à distance dans le monde entier",
+    "responseLabel": "Délai de réponse",
+    "responseValue": "Réponse personnelle sous 24 h · Sans intermédiaire d’agence",
+    "socialSoon": "{label} · Bientôt"
+  },
+  "interests": {
+    "brand": {
+      "label": "Site de marque ou d’entreprise",
+      "stack": "Next.js / WordPress sur mesure · UI éditoriale · Motion"
+    },
+    "webapp": {
+      "label": "Application web sur mesure",
+      "stack": "React / Next.js · Architecture API & État · Cloud"
+    },
+    "landing": {
+      "label": "Landing page & motion",
+      "stack": "Narration haute conversion · GSAP / Chorégraphie au scroll"
+    },
+    "ecommerce": {
+      "label": "Expérience e-commerce",
+      "stack": "UX boutique · Paiement rapide · Mise en récit produit"
+    },
+    "redesign": {
+      "label": "Refonte & performance",
+      "stack": "Audit UX · Refonte visuelle · Core Web Vitals"
+    },
+    "wordpress": {
+      "label": "Plateforme WordPress / CMS",
+      "stack": "Thème sur mesure · Publication structurée · Édition fluide"
+    },
+    "webMobile": {
+      "label": "Applications web & mobiles",
+      "stack": "Plateforme web unifiée + iOS & Android natifs"
+    }
+  },
+  "scales": {
+    "single": "Page phare unique",
+    "core": "3 à 6 pages clés",
+    "full": "Plateforme complète / multi-pages",
+    "unsure": "Pas encore défini"
+  },
+  "timelines": {
+    "asap": "Dès que possible",
+    "oneToThree": "1 à 3 mois",
+    "threeToSix": "3 à 6 mois",
+    "exploring": "En phase d’exploration"
+  },
+  "form": {
+    "kicker": "01 / BRIEF PROJET",
+    "title": "Démarrer une conversation web",
+    "subtitle": "Pas besoin de cahier des charges formel — choisissez un point de départ ci-dessous.",
+    "formAria": "Envoyer une demande de projet web",
+    "legend": "Votre demande de projet web",
+    "interestLabel": "Que construisons-nous ? *",
+    "scaleLabel": "Envergure estimée",
+    "timelineLabel": "Lancement visé",
+    "nameLabel": "Votre nom *",
+    "namePlaceholder": "Votre nom complet",
+    "emailLabel": "Adresse e-mail *",
+    "emailPlaceholder": "vous@entreprise.com",
+    "companyLabel": "Entreprise ou URL du site actuel",
+    "companyPlaceholder": "ex. votreentreprise.com (facultatif)",
+    "phoneLabel": "Téléphone ou WhatsApp",
+    "phonePlaceholder": "Facultatif, pour un appel rapide",
+    "messageLabel": "Parlez-moi de votre site et de vos objectifs *",
+    "messagePlaceholder": "Que fait votre entreprise, quel est l’objectif du site et quels sites vous inspirent…",
+    "honeypotLabel": "Laissez ce champ vide",
+    "submitIdle": "Envoyer la demande",
+    "submitPending": "Envoi en cours…",
+    "note": "Transmis directement dans ma boîte de réception via SMTP chiffré.",
+    "statusSending": "Envoi de votre demande en cours…",
+    "statusFallbackError": "Veuillez réessayer ou m’écrire directement par e-mail ci-dessous.",
+    "statusNetworkError": "La connexion a été interrompue. Veuillez m’écrire directement par e-mail ou réessayer dans un instant.",
+    "preferDirectEmail": "Vous préférez l’e-mail direct ? Écrivez à {email} ↗"
+  },
+  "proof": {
+    "kicker": "Projets publiés",
+    "title": "Six plateformes en ligne ",
+    "titleEmphasis": "en production",
+    "cta": "Voir les études de cas complètes",
+    "previewAlt": "Aperçu en ligne du site {title}",
+    "visitLive": "Voir le site ↗"
+  },
+  "steps": {
+    "kicker": "Rythme de collaboration",
+    "title": "Ce qui se passe ",
+    "titleEmphasis": "après votre message",
+    "items": [
+      {
+        "no": "01",
+        "phase": "Jour 1",
+        "title": "Découverte directe & direction",
+        "detail": "J’étudie personnellement vos objectifs, votre audience et vos références, puis nous alignons le périmètre, la plateforme et l’ambition visuelle en un échange ciblé."
+      },
+      {
+        "no": "02",
+        "phase": "Semaine 1–2",
+        "title": "Identité visuelle & prototype interactif",
+        "detail": "Typographie, rythme de mise en page, composants sur mesure et animations sont pensés autour de votre marque — jamais contraints dans un modèle générique."
+      },
+      {
+        "no": "03",
+        "phase": "Développement",
+        "title": "Code propre, responsive & rapide",
+        "detail": "Développé pour mobiles, tablettes et grands écrans avec un balisage accessible, des animations fluides, des bases SEO solides et des liens de prévisualisation en continu."
+      },
+      {
+        "no": "04",
+        "phase": "Lancement",
+        "title": "Domaine, SSL, mise en ligne & passation",
+        "detail": "Déploiement en production, configuration analytique et indexation, propriété totale du code et du contenu, avec accompagnement à mesure que votre activité grandit."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Questions fréquentes",
+    "title": "La clarté avant ",
+    "titleEmphasis": "de commencer",
+    "items": [
+      {
+        "q": "Développez-vous des sites sur mesure (Next.js / React) ou sous WordPress ?",
+        "a": "Les deux — je recommande la technologie qui convient réellement à votre équipe. Next.js et React excellent pour les expériences interactives ultra-rapides et les applications web ; un WordPress sur mesure est idéal lorsque votre équipe souhaite publier au quotidien dans une interface familière."
+      },
+      {
+        "q": "Pouvez-vous refondre un site existant sans perdre notre domaine ni nos e-mails ?",
+        "a": "Oui. Votre nouveau site est d’abord conçu et validé sur un lien de prévisualisation privé. Une fois approuvé, la bascule s’effectue proprement tout en préservant votre domaine, votre certificat SSL et vos adresses e-mail."
+      },
+      {
+        "q": "Et si je n’ai pas encore les textes définitifs ni les photos de marque ?",
+        "a": "C’est tout à fait normal. J’aide à structurer les messages, la hiérarchie et la direction artistique — et comme je réalise également des films et des photographies, nous pouvons planifier ensemble les visuels si besoin."
+      },
+      {
+        "q": "Sous quel délai vais-je recevoir une réponse après l’envoi du formulaire ?",
+        "a": "Généralement sous 24 heures. Chaque message arrive directement dans ma boîte de réception et je réponds personnellement avec des prochaines étapes concrètes."
+      }
+    ]
+  },
+  "footer": {
+    "bigLine1": "Pensé pour être ressenti.",
+    "bigLine2": "Conçu pour performer.",
+    "colStudio": "Studio Web",
+    "overview": "Vue d’ensemble",
+    "selectedWebsites": "Sites sélectionnés",
+    "capabilities": "Expertises",
+    "colWorlds": "Autres univers",
+    "home": "Accueil",
+    "mobileApps": "Apps mobiles",
+    "filmDoc": "Film & Documentaire",
+    "colDirect": "Contact direct",
+    "aboutMe": "À propos",
+    "tagline": "Design Web · Ingénierie Full-Stack · Motion"
+  }
+}

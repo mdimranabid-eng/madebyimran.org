@@ -8,12 +8,12 @@ import { content } from "@/content/portfolio";
 import "./mobile.css";
 
 const navLinks = [
-  { href: "/mobile-apps", label: "Overview", match: (p: string) => p === "/mobile-apps" },
-  { href: "/mobile-apps/ios", label: "iOS", match: (p: string) => p.startsWith("/mobile-apps/ios") },
-  { href: "/mobile-apps/android", label: "Android", match: (p: string) => p.startsWith("/mobile-apps/android") },
-  { href: "/mobile-apps/process", label: "Process", match: (p: string) => p.startsWith("/mobile-apps/process") },
-  { href: "/contact#contact-form", label: "Let’s Talk", match: (p: string) => p === "/contact" },
-];
+  { href: "/mobile-apps", key: "ui.nav.overview", match: (p: string) => p === "/mobile-apps" },
+  { href: "/mobile-apps/ios", key: "ui.nav.ios", match: (p: string) => p.startsWith("/mobile-apps/ios") },
+  { href: "/mobile-apps/android", key: "ui.nav.android", match: (p: string) => p.startsWith("/mobile-apps/android") },
+  { href: "/mobile-apps/process", key: "ui.nav.process", match: (p: string) => p.startsWith("/mobile-apps/process") },
+  { href: "/contact#contact-form", key: "ui.nav.letsTalk", match: (p: string) => p === "/contact" },
+] as const;
 
 function Arrow() {
   return (
@@ -45,6 +45,7 @@ export function MxButton({
 }
 
 export function MxHeader() {
+  const t = useTranslations("mobile");
   const tCommon = useTranslations("common");
   const pathname = usePathname();
   const [openPath, setOpenPath] = useState<string | null>(null);
@@ -77,7 +78,7 @@ export function MxHeader() {
   return (
     <header className={`mx-header ${scrolled ? "is-scrolled" : ""} ${open ? "is-open" : ""}`}>
       <div className="mx-header__bar">
-        <TransitionLink href="/" className="mx-brand" aria-label="Made by Imran. Home">
+        <TransitionLink href="/" className="mx-brand" aria-label={t("ui.nav.brandHome")}>
           <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true" focusable="false">
             <path
               d="M8 48V22h9v6c4-10 16-10 20 0 5-10 19-7 19 4v16h-9V34c0-7-10-7-10 0v14h-9V34c0-7-11-7-11 0v14Z"
@@ -91,10 +92,10 @@ export function MxHeader() {
           </span>
         </TransitionLink>
 
-        <nav className="mx-nav" aria-label="Mobile apps">
+        <nav className="mx-nav" aria-label={t("ui.nav.ariaMobileNav")}>
           {navLinks.map((l) => (
             <TransitionLink key={l.href} href={l.href} aria-current={l.match(pathname) ? "page" : undefined}>
-              {l.label}
+              {t(l.key)}
             </TransitionLink>
           ))}
         </nav>
@@ -109,7 +110,7 @@ export function MxHeader() {
             className="mx-burger"
             aria-expanded={open}
             aria-controls="mx-menu"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? t("ui.nav.closeMenu") : t("ui.nav.openMenu")}
             onClick={() => setOpenPath((p) => (p === pathname ? null : pathname))}
           >
             <span />
@@ -119,11 +120,11 @@ export function MxHeader() {
       </div>
 
       <div id="mx-menu" className="mx-menu" hidden={!open}>
-        <nav aria-label="Mobile apps menu">
+        <nav aria-label={t("ui.nav.ariaMobileMenu")}>
           {[
-            ...navLinks,
-            { href: "/film", label: "Film work" },
-            { href: "/digital", label: "Website work" },
+            ...navLinks.map((l) => ({ href: l.href, label: t(l.key) })),
+            { href: "/film", label: t("ui.nav.filmWork") },
+            { href: "/digital", label: t("ui.nav.websiteWork") },
           ].map((l, i) => (
             <TransitionLink
               key={l.href}
@@ -145,35 +146,36 @@ export function MxHeader() {
 }
 
 export function MxFooter() {
+  const t = useTranslations("mobile");
   return (
     <footer className="mx-footer">
       <div className="mx-footer__top">
         <p className="mx-footer__big">
-          Have an app idea?
+          {t("ui.footer.prompt")}
           <br />
-          <TransitionLink href="/contact">Let’s build it.</TransitionLink>
+          <TransitionLink href="/contact">{t("ui.footer.cta")}</TransitionLink>
         </p>
         <div className="mx-footer__cols">
           <div>
-            <h2>Mobile</h2>
-            <TransitionLink href="/mobile-apps">Overview</TransitionLink>
-            <TransitionLink href="/mobile-apps/ios">iOS</TransitionLink>
-            <TransitionLink href="/mobile-apps/android">Android</TransitionLink>
-            <TransitionLink href="/mobile-apps/process">Process</TransitionLink>
+            <h2>{t("ui.footer.colMobile")}</h2>
+            <TransitionLink href="/mobile-apps">{t("ui.nav.overview")}</TransitionLink>
+            <TransitionLink href="/mobile-apps/ios">{t("ui.nav.ios")}</TransitionLink>
+            <TransitionLink href="/mobile-apps/android">{t("ui.nav.android")}</TransitionLink>
+            <TransitionLink href="/mobile-apps/process">{t("ui.nav.process")}</TransitionLink>
           </div>
           <div>
-            <h2>Studio</h2>
-            <TransitionLink href="/contact#contact-form">Let’s Talk</TransitionLink>
-            <TransitionLink href="/film">Film work</TransitionLink>
-            <TransitionLink href="/digital">Websites</TransitionLink>
+            <h2>{t("ui.footer.colStudio")}</h2>
+            <TransitionLink href="/contact#contact-form">{t("ui.nav.letsTalk")}</TransitionLink>
+            <TransitionLink href="/film">{t("ui.nav.filmWork")}</TransitionLink>
+            <TransitionLink href="/digital">{t("ui.nav.websites")}</TransitionLink>
           </div>
           <div>
-            <h2>Write</h2>
+            <h2>{t("ui.footer.colWrite")}</h2>
             <a href={`mailto:${content.email}`}>{content.email}</a>
             {content.phone && <a href={`tel:${content.phone.replace(/\s/g, "")}`}>{content.phone}</a>}
             {content.whatsapp && (
               <a href={`https://wa.me/${content.whatsapp}`} target="_blank" rel="noopener noreferrer">
-                WhatsApp ↗
+                {t("ui.footer.whatsapp")}
               </a>
             )}
           </div>
@@ -183,7 +185,7 @@ export function MxFooter() {
         <span>
           © {new Date().getFullYear()} {content.brand}
         </span>
-        <span>iOS · Android · Product Design · Launch</span>
+        <span>{t("ui.footer.tagline")}</span>
       </div>
     </footer>
   );

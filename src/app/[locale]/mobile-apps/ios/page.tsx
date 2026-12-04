@@ -34,6 +34,7 @@ export default async function IosPage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "mobile" });
   const iosFeatures = t.raw("iosFeatures") as { title: string; detail: string }[];
+  const whyCards = t.raw("ui.ios.whyCards") as { title: string; detail: string }[];
   return (
     <div className="mx">
       <MxHeader />
@@ -50,21 +51,19 @@ export default async function IosPage({
             <div className="mx-subhero__grid">
               <div>
                 <p className="mx-eyebrow">
-                  <span>iOS development</span>
-                  Swift · SwiftUI · UIKit
+                  <span>{t("ui.ios.eyebrowLabel")}</span>
+                  {t("ui.ios.eyebrowStack")}
                 </p>
                 <h1 id="ios-title" className="mx-display">
-                  iPhone &amp; iPad apps, <em>built natively.</em>
+                  {t("ui.ios.heroTitleLead")} <em>{t("ui.ios.heroTitleEm")}</em>
                 </h1>
                 <p className="mx-lede" style={{ marginTop: 22 }}>
-                  Apps that feel unmistakably at home on iOS — built with Swift and
-                  SwiftUI, shaped around Apple Human Interface Guidelines and tuned down to
-                  gesture physics, haptics and App Store review polish.
+                  {t("ui.ios.heroLede")}
                 </p>
                 <div className="mx-hero__cta">
-                  <MxButton href="/contact">Start an iOS app</MxButton>
+                  <MxButton href="/contact">{t("ui.ios.ctaStart")}</MxButton>
                   <MxButton href="/mobile-apps/android" variant="ghost">
-                    See Android work
+                    {t("ui.ios.ctaAndroid")}
                   </MxButton>
                 </div>
               </div>
@@ -81,15 +80,14 @@ export default async function IosPage({
           <header className="mx-section-head mx-section-head--split">
             <div>
               <p className="mx-kicker" data-reveal>
-                <span>01</span> Capabilities
+                <span>01</span> {t("ui.ios.capKicker")}
               </p>
               <h2 id="ios-feat-title" className="mx-h2" data-reveal>
-                Native Apple <em>frameworks</em>
+                {t("ui.ios.capTitleLead")} <em>{t("ui.ios.capTitleEm")}</em>
               </h2>
             </div>
             <p className="mx-lede" data-reveal>
-              Direct access to Apple’s platform features without wrapper overhead — so
-              authentication, payments, widgets and animations feel crisp.
+              {t("ui.ios.capLede")}
             </p>
           </header>
 
@@ -115,32 +113,19 @@ export default async function IosPage({
         <section className="mx-principles mx-wrap" aria-labelledby="why-ios-title">
           <header className="mx-section-head">
             <p className="mx-kicker" data-reveal>
-              <span>02</span> Why native iOS
+              <span>02</span> {t("ui.ios.whyKicker")}
             </p>
             <h2 id="why-ios-title" className="mx-h2" data-reveal>
-              Built for the <em>ecosystem</em>
+              {t("ui.ios.whyTitleLead")} <em>{t("ui.ios.whyTitleEm")}</em>
             </h2>
           </header>
           <div className="mx-principles__grid">
-            {[
-              [
-                "Fluid 120Hz performance",
-                "ProMotion scrolling, spring physics and instant startup with Swift and SwiftUI.",
-              ],
-              [
-                "Deep Apple integration",
-                "Seamless support for Face ID, Apple Pay, iCloud sync, Widgets and Dynamic Island.",
-              ],
-              [
-                "Strong regional reach",
-                "In Saudi Arabia and across the GCC, iPhone is a primary platform for consumer, fintech and lifestyle audiences.",
-              ],
-            ].map(([title, detail], i) => (
-              <article key={title} className="mx-bezel" data-reveal>
+            {whyCards.map((card, i) => (
+              <article key={card.title} className="mx-bezel" data-reveal>
                 <div className="mx-bezel__core mx-info-card">
                   <span>0{i + 1}</span>
-                  <h3>{title}</h3>
-                  <p>{detail}</p>
+                  <h3>{card.title}</h3>
+                  <p>{card.detail}</p>
                 </div>
               </article>
             ))}
@@ -154,7 +139,7 @@ export default async function IosPage({
               <div className="mx-bezel__core mx-band__img">
                 <Image
                   src="/images/mobile/testing-devices.jpg"
-                  alt="Collection of smartphones and tablets running the same mobile app layout across screen sizes"
+                  alt={t("ui.ios.testingDevicesAlt")}
                   fill
                   sizes="(max-width: 900px) 100vw, 48vw"
                 />
@@ -162,23 +147,21 @@ export default async function IosPage({
             </div>
             <div data-reveal>
               <p className="mx-kicker">
-                <span>03</span> Hardware QA &amp; TestFlight
+                <span>03</span> {t("ui.ios.qaKicker")}
               </p>
               <h2 id="ios-test-title" className="mx-h2" style={{ marginBottom: 20 }}>
-                Tested on real devices, <em>shipped via TestFlight</em>
+                {t("ui.ios.qaTitleLead")} <em>{t("ui.ios.qaTitleEm")}</em>
               </h2>
               <p className="mx-body">
-                Every weekly sprint is delivered directly to your iPhone via TestFlight so you
-                can feel the pacing, typography and interactions yourself before launch.
+                {t("ui.ios.qaBody1")}
               </p>
               <p className="mx-body">
-                Final builds are tested across compact and Pro Max displays, Dynamic Type text
-                sizes, VoiceOver and App Store Connect review guidelines.
+                {t("ui.ios.qaBody2")}
               </p>
               <div className="mx-hero__cta">
-                <MxButton href="/contact">Discuss your iOS app</MxButton>
+                <MxButton href="/contact">{t("ui.ios.qaCta")}</MxButton>
                 <MxButton href="/mobile-apps/process" variant="ghost">
-                  See full process
+                  {t("ui.ios.qaProcessCta")}
                 </MxButton>
               </div>
             </div>
@@ -192,15 +175,15 @@ export default async function IosPage({
           </div>
           <div className="mx-wrap mx-closing__inner">
             <p className="mx-kicker">
-              <span>04</span> Next step
+              <span>04</span> {t("ui.ios.closingKicker")}
             </p>
             <h2 id="ios-close-title" className="mx-display" data-reveal>
-              Launch on the <em>App Store.</em>
+              {t("ui.ios.closingTitleLead")} <em>{t("ui.ios.closingTitleEm")}</em>
             </h2>
             <div className="mx-closing__cta" data-reveal>
-              <MxButton href="/contact">Start a project</MxButton>
+              <MxButton href="/contact">{t("ui.ios.closingStartCta")}</MxButton>
               <MxButton href="/mobile-apps/android" variant="ghost">
-                Explore Android development
+                {t("ui.ios.closingAndroidCta")}
               </MxButton>
             </div>
           </div>

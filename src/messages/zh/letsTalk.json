@@ -1,1 +1,199 @@
-{}
+{
+  "header": {
+    "wordmarkAria": "Made by Imran. 首页",
+    "navAria": "网站工作室导航",
+    "backToStudio": "← 网站工作室",
+    "selectedWebsites": "精选网站",
+    "services": "服务项目",
+    "mobileApps": "移动应用",
+    "film": "影视作品",
+    "cta": "开始沟通",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "mobileMenuAria": "移动端菜单",
+    "mobileWebsiteStudio": "网站工作室",
+    "mobileFilmDoc": "影视与纪录片",
+    "mobileHome": "首页"
+  },
+  "hero": {
+    "statusPill": "开放承接网站设计与开发项目",
+    "title": "一起打造令人 ",
+    "titleEmphasis": "过目难忘的网站。",
+    "lede": "设计直击人心，工程追求卓越性能。告诉我你的计划——品牌官网、定制 Web 应用或全面改版——我将在 24 小时内亲自回复并给出清晰方案。"
+  },
+  "spec": {
+    "previewLabel": "实时需求预览",
+    "directBadge": "直达创作者",
+    "selectedTrack": "已选方向",
+    "recommendedFoundation": "推荐技术架构",
+    "estimatedScale": "预计规模",
+    "targetLaunch": "目标上线时间",
+    "tags": [
+      "定制视觉识别",
+      "移动优先",
+      "技术 SEO",
+      "100% 代码所有权"
+    ]
+  },
+  "contact": {
+    "directEmailLabel": "工作室直连邮箱",
+    "copyAria": "复制 {email}",
+    "copy": "复制",
+    "copied": "已复制",
+    "phoneLabel": "电话",
+    "whatsappLabel": "WhatsApp",
+    "whatsappCta": "通过 WhatsApp 联系 ↗",
+    "regionsLabel": "服务区域",
+    "regionsValue": "沙特阿拉伯 · 海合会 · 印度 · 面向全球远程协作",
+    "responseLabel": "响应速度",
+    "responseValue": "24 小时内亲自回复 · 无中间代理环节",
+    "socialSoon": "{label} · 即将上线"
+  },
+  "interests": {
+    "brand": {
+      "label": "品牌或企业官网",
+      "stack": "Next.js / 定制 WordPress · 杂志感界面 · 动效交互"
+    },
+    "webapp": {
+      "label": "定制 Web 应用",
+      "stack": "React / Next.js · API 与状态架构 · 云端部署"
+    },
+    "landing": {
+      "label": "着陆页与动效体验",
+      "stack": "高转化叙事 · GSAP / 滚动编排动效"
+    },
+    "ecommerce": {
+      "label": "电商购物体验",
+      "stack": "商店 UX · 极速结账 · 产品叙事展示"
+    },
+    "redesign": {
+      "label": "网站改版与提速",
+      "stack": "UX 诊断 · 视觉焕新 · Core Web Vitals 优化"
+    },
+    "wordpress": {
+      "label": "WordPress / CMS 平台",
+      "stack": "定制主题 · 结构化发布 · 轻松维护"
+    },
+    "webMobile": {
+      "label": "Web 与移动应用",
+      "stack": "统一 Web 平台 + 原生 iOS 与 Android"
+    }
+  },
+  "scales": {
+    "single": "单页旗舰展示",
+    "core": "3–6 个核心页面",
+    "full": "完整平台 / 多页面",
+    "unsure": "暂不确定"
+  },
+  "timelines": {
+    "asap": "尽快启动",
+    "oneToThree": "1–3 个月",
+    "threeToSix": "3–6 个月",
+    "exploring": "先了解一下"
+  },
+  "form": {
+    "kicker": "01 / 项目简报",
+    "title": "开启网站合作对话",
+    "subtitle": "无需正式需求文档——先在下方选择一个起点即可。",
+    "formAria": "发送网站项目咨询",
+    "legend": "你的网站项目咨询",
+    "interestLabel": "我们要一起打造什么？ *",
+    "scaleLabel": "预计规模",
+    "timelineLabel": "目标上线时间",
+    "nameLabel": "你的姓名 *",
+    "namePlaceholder": "请输入你的全名",
+    "emailLabel": "电子邮箱 *",
+    "emailPlaceholder": "you@company.com",
+    "companyLabel": "公司名称或现有网站链接",
+    "companyPlaceholder": "例如：yourcompany.com（选填）",
+    "phoneLabel": "电话或 WhatsApp",
+    "phonePlaceholder": "选填，方便快速沟通",
+    "messageLabel": "介绍一下你的网站与目标 *",
+    "messagePlaceholder": "你的业务是什么、网站希望达成什么目标，以及你欣赏的参考网站…",
+    "honeypotLabel": "请留空此字段",
+    "submitIdle": "发送网站咨询",
+    "submitPending": "正在发送咨询…",
+    "note": "通过加密 SMTP 直达我的收件箱。",
+    "statusSending": "正在发送你的网站咨询…",
+    "statusFallbackError": "请重试，或直接通过下方邮箱联系我。",
+    "statusNetworkError": "连接中断。请直接发送邮件给我，或稍后再试。",
+    "preferDirectEmail": "更习惯直接发邮件？写信至 {email} ↗"
+  },
+  "proof": {
+    "kicker": "已上线作品",
+    "title": "六个已上线的 ",
+    "titleEmphasis": "真实平台",
+    "cta": "查看完整案例研究",
+    "previewAlt": "{title} 在线网站预览",
+    "visitLive": "访问网站 ↗"
+  },
+  "steps": {
+    "kicker": "协作节奏",
+    "title": "提交需求之后 ",
+    "titleEmphasis": "接下来会发生什么",
+    "items": [
+      {
+        "no": "01",
+        "phase": "第 1 天",
+        "title": "直接沟通与方向对齐",
+        "detail": "我会亲自审阅你的目标、受众和参考案例，随后通过一次高效对话对齐项目范围、技术选型与视觉标准。"
+      },
+      {
+        "no": "02",
+        "phase": "第 1–2 周",
+        "title": "视觉识别与交互原型",
+        "detail": "围绕你的品牌定制字体、版面节奏、专属组件与动效细节，绝不套用千篇一律的通用模板。"
+      },
+      {
+        "no": "03",
+        "phase": "开发构建",
+        "title": "整洁代码、全端适配与极速体验",
+        "detail": "针对手机、平板和宽屏桌面精心工程化实现，兼顾无障碍语义、流畅动效、SEO 基础，并在过程中提供实时测试链接。"
+      },
+      {
+        "no": "04",
+        "phase": "上线交付",
+        "title": "域名、SSL、部署与完整交接",
+        "detail": "完成生产环境部署、分析与搜索就绪配置，移交全部代码与内容所有权，并伴随你的业务成长提供支持。"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "常见问题",
+    "title": "动工之前 ",
+    "titleEmphasis": "先把关键问题讲清",
+    "items": [
+      {
+        "q": "你是做定制代码网站（Next.js / React）还是 WordPress？",
+        "a": "两者都做——我会推荐真正适合你团队的技术栈。Next.js 和 React 适合极速交互体验与 Web 应用；如果你的团队希望用熟悉的后台日常发布内容，定制 WordPress 会非常顺手。"
+      },
+      {
+        "q": "能否在改版现有网站时不丢失我们的域名和企业邮箱？",
+        "a": "可以。新网站会先在私密测试链接上完成开发与验收；确认无误后再平滑切换上线，完整保留你的域名、SSL 证书与邮箱配置。"
+      },
+      {
+        "q": "如果我目前还没有定稿文案或品牌摄影素材怎么办？",
+        "a": "这非常常见。我可以协助梳理页面文案结构、信息层级与美术指导——而且我也从事影视导演与摄影，如有需要我们可以一起规划视觉素材。"
+      },
+      {
+        "q": "提交表单后多久会收到回复？",
+        "a": "通常在 24 小时以内。每一条消息都会直达我的收件箱，我会亲自回复并给出明确的下一步建议。"
+      }
+    ]
+  },
+  "footer": {
+    "bigLine1": "设计直击人心。",
+    "bigLine2": "工程追求卓越。",
+    "colStudio": "网站工作室",
+    "overview": "概览",
+    "selectedWebsites": "精选网站",
+    "capabilities": "核心能力",
+    "colWorlds": "更多领域",
+    "home": "首页",
+    "mobileApps": "移动应用",
+    "filmDoc": "影视与纪录片",
+    "colDirect": "直接联系",
+    "aboutMe": "关于我",
+    "tagline": "网站设计 · 全栈工程 · 动效交互"
+  }
+}

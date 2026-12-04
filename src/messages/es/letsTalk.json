@@ -1,1 +1,199 @@
-{}
+{
+  "header": {
+    "wordmarkAria": "Made by Imran. Inicio",
+    "navAria": "Navegación del estudio web",
+    "backToStudio": "← Estudio Web",
+    "selectedWebsites": "Sitios seleccionados",
+    "services": "Servicios",
+    "mobileApps": "Apps móviles",
+    "film": "Cine",
+    "cta": "Iniciar brief",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "mobileMenuAria": "Menú móvil",
+    "mobileWebsiteStudio": "Estudio Web",
+    "mobileFilmDoc": "Cine y Documental",
+    "mobileHome": "Inicio"
+  },
+  "hero": {
+    "statusPill": "Disponible para diseño y desarrollo web",
+    "title": "Construyamos un sitio web ",
+    "titleEmphasis": "que la gente recuerde.",
+    "lede": "Diseñado para sentirse, desarrollado para rendir. Cuéntame qué estás planeando — un sitio de marca, una aplicación web a medida o un rediseño completo — y te responderé personalmente en menos de 24 horas con un plan claro."
+  },
+  "spec": {
+    "previewLabel": "VISTA PREVIA DEL BRIEF",
+    "directBadge": "DIRECTO AL CREADOR",
+    "selectedTrack": "Enfoque seleccionado",
+    "recommendedFoundation": "Base recomendada",
+    "estimatedScale": "Escala estimada",
+    "targetLaunch": "Lanzamiento objetivo",
+    "tags": [
+      "Identidad visual a medida",
+      "Mobile-First",
+      "SEO técnico",
+      "100 % propiedad del código"
+    ]
+  },
+  "contact": {
+    "directEmailLabel": "Correo directo del estudio",
+    "copyAria": "Copiar {email}",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "phoneLabel": "Teléfono",
+    "whatsappLabel": "WhatsApp",
+    "whatsappCta": "Escribir por WhatsApp ↗",
+    "regionsLabel": "Regiones atendidas",
+    "regionsValue": "Arabia Saudita · CCG · India · Colaboración remota en todo el mundo",
+    "responseLabel": "Tiempo de respuesta",
+    "responseValue": "Respuesta personal en menos de 24 horas · Sin intermediarios de agencia",
+    "socialSoon": "{label} · Próximamente"
+  },
+  "interests": {
+    "brand": {
+      "label": "Sitio web de marca o empresa",
+      "stack": "Next.js / WordPress a medida · UI editorial · Motion"
+    },
+    "webapp": {
+      "label": "Aplicación web a medida",
+      "stack": "React / Next.js · Arquitectura de API y Estado · Cloud"
+    },
+    "landing": {
+      "label": "Landing page y motion",
+      "stack": "Narrativa de alta conversión · GSAP / Coreografía de scroll"
+    },
+    "ecommerce": {
+      "label": "Experiencia e-commerce",
+      "stack": "UX de tienda · Checkout rápido · Narrativa de producto"
+    },
+    "redesign": {
+      "label": "Rediseño web y velocidad",
+      "stack": "Auditoría UX · Renovación visual · Core Web Vitals"
+    },
+    "wordpress": {
+      "label": "Plataforma WordPress / CMS",
+      "stack": "Tema a medida · Publicación estructurada · Edición sencilla"
+    },
+    "webMobile": {
+      "label": "Apps web y móviles",
+      "stack": "Plataforma web unificada + iOS y Android nativos"
+    }
+  },
+  "scales": {
+    "single": "Una página insignia",
+    "core": "3–6 páginas clave",
+    "full": "Plataforma completa / multipágina",
+    "unsure": "Aún no lo sé"
+  },
+  "timelines": {
+    "asap": "Lo antes posible",
+    "oneToThree": "1–3 meses",
+    "threeToSix": "3–6 meses",
+    "exploring": "Solo explorando"
+  },
+  "form": {
+    "kicker": "01 / BRIEF DE PROYECTO",
+    "title": "Inicia una conversación web",
+    "subtitle": "No hace falta una especificación formal: elige un punto de partida abajo.",
+    "formAria": "Enviar una consulta de proyecto web",
+    "legend": "Tu consulta de proyecto web",
+    "interestLabel": "¿Qué vamos a construir? *",
+    "scaleLabel": "Escala estimada",
+    "timelineLabel": "Lanzamiento objetivo",
+    "nameLabel": "Tu nombre *",
+    "namePlaceholder": "Tu nombre completo",
+    "emailLabel": "Correo electrónico *",
+    "emailPlaceholder": "tu@empresa.com",
+    "companyLabel": "Empresa o URL del sitio actual",
+    "companyPlaceholder": "ej. tuempresa.com (opcional)",
+    "phoneLabel": "Teléfono o WhatsApp",
+    "phonePlaceholder": "Opcional, para una llamada rápida",
+    "messageLabel": "Cuéntame sobre tu sitio web y objetivos *",
+    "messagePlaceholder": "A qué se dedica tu negocio, qué debería lograr el sitio y qué sitios admiras…",
+    "honeypotLabel": "Deja este campo vacío",
+    "submitIdle": "Enviar consulta web",
+    "submitPending": "Enviando consulta…",
+    "note": "Entregado directamente en mi bandeja mediante SMTP cifrado.",
+    "statusSending": "Enviando tu consulta web…",
+    "statusFallbackError": "Por favor, inténtalo de nuevo o escríbeme directamente por correo abajo.",
+    "statusNetworkError": "Se interrumpió la conexión. Por favor, escríbeme directamente por correo o vuelve a intentarlo en un momento.",
+    "preferDirectEmail": "¿Prefieres correo directo? Escribe a {email} ↗"
+  },
+  "proof": {
+    "kicker": "Trabajo publicado",
+    "title": "Seis plataformas activas ",
+    "titleEmphasis": "en producción",
+    "cta": "Ver casos de estudio completos",
+    "previewAlt": "Vista previa del sitio web en vivo de {title}",
+    "visitLive": "Visitar sitio ↗"
+  },
+  "steps": {
+    "kicker": "Ritmo de colaboración",
+    "title": "Qué ocurre ",
+    "titleEmphasis": "después de escribir",
+    "items": [
+      {
+        "no": "01",
+        "phase": "Día 1",
+        "title": "Descubrimiento directo y dirección",
+        "detail": "Reviso personalmente tus objetivos, audiencia y referencias, y luego alineamos alcance, plataforma y ambición visual en una conversación enfocada."
+      },
+      {
+        "no": "02",
+        "phase": "Semana 1–2",
+        "title": "Identidad visual y prototipo interactivo",
+        "detail": "La tipografía, el ritmo de diseño, los componentes a medida y la animación se diseñan en torno a tu marca, nunca forzados en una plantilla genérica."
+      },
+      {
+        "no": "03",
+        "phase": "Desarrollo",
+        "title": "Código limpio, adaptable y rápido",
+        "detail": "Desarrollado para móviles, tabletas y pantallas anchas con marcado accesible, movimiento preciso, bases de SEO y enlaces de prueba en vivo."
+      },
+      {
+        "no": "04",
+        "phase": "Lanzamiento",
+        "title": "Dominio, SSL, despliegue y entrega",
+        "detail": "Despliegue en producción, preparación de analítica y buscadores, propiedad total de tu código y contenido, y soporte a medida que crece tu negocio."
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Preguntas frecuentes",
+    "title": "Claridad antes ",
+    "titleEmphasis": "de empezar",
+    "items": [
+      {
+        "q": "¿Construyes sitios con código a medida (Next.js / React) o con WordPress?",
+        "a": "Ambos: recomiendo la tecnología que mejor encaja con tu equipo. Next.js y React son ideales para experiencias interactivas ultrarrápidas y aplicaciones web; WordPress a medida funciona muy bien cuando tu equipo busca publicar contenido a diario con facilidad."
+      },
+      {
+        "q": "¿Puedes rediseñar un sitio existente sin perder nuestro dominio ni correos?",
+        "a": "Sí. Tu nuevo sitio se desarrolla y revisa primero en un enlace privado de pruebas. Una vez aprobado, lo publicamos de forma limpia conservando tu dominio, SSL y configuración de correo."
+      },
+      {
+        "q": "¿Qué pasa si todavía no tengo los textos finales o fotos de marca?",
+        "a": "Es completamente normal. Ayudo a estructurar el mensaje, la jerarquía y la dirección de arte; además, como también dirijo cine y fotografía, podemos planificar juntos los recursos visuales si hace falta."
+      },
+      {
+        "q": "¿Qué tan rápido recibiré respuesta tras enviar el formulario?",
+        "a": "Normalmente en menos de 24 horas. Cada mensaje llega directamente a mi bandeja de entrada y respondo personalmente con próximos pasos concretos."
+      }
+    ]
+  },
+  "footer": {
+    "bigLine1": "Diseñado para sentirse.",
+    "bigLine2": "Construido para rendir.",
+    "colStudio": "Estudio Web",
+    "overview": "Resumen",
+    "selectedWebsites": "Sitios seleccionados",
+    "capabilities": "Capacidades",
+    "colWorlds": "Más mundos",
+    "home": "Inicio",
+    "mobileApps": "Apps móviles",
+    "filmDoc": "Cine y Documental",
+    "colDirect": "Directo",
+    "aboutMe": "Sobre mí",
+    "tagline": "Diseño Web · Ingeniería Full-Stack · Motion"
+  }
+}

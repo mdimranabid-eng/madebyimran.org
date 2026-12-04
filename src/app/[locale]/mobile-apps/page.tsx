@@ -91,17 +91,17 @@ export default async function MobileAppsPage({
                   <span>{mobileProfile.title}</span>
                 </p>
                 <h1 id="mx-hero-title" className="mx-display">
-                  Apps people keep on their <em>home screen.</em>
+                  {t("ui.overview.heroTitleLead")} <em>{t("ui.overview.heroTitleEm")}</em>
                 </h1>
                 <p className="mx-lede">{mobileProfile.intro}</p>
                 <div className="mx-hero__cta">
-                  <MxButton href="/contact">Start your app</MxButton>
+                  <MxButton href="/contact">{t("ui.overview.ctaStart")}</MxButton>
                   <MxButton href="/mobile-apps/process" variant="ghost">
-                    See how I work
+                    {t("ui.overview.ctaWork")}
                   </MxButton>
                 </div>
                 <p className="mx-hero__trust">
-                  Native iOS · Native Android · Cross-platform · App Store &amp; Google Play launch
+                  {t("ui.overview.heroTrust")}
                 </p>
               </div>
               <HeroScene />
@@ -109,13 +109,13 @@ export default async function MobileAppsPage({
 
             <a href="#mx-statement" className="mx-scroll-cue">
               <span aria-hidden="true" />
-              Scroll to explore
+              {t("ui.overview.scrollCue")}
             </a>
           </div>
         </section>
 
         {/* ---------- 2. Tech Marquee ---------- */}
-        <section className="mx-marquee" aria-label="Mobile technologies">
+        <section className="mx-marquee" aria-label={t("ui.overview.marqueeAria")}>
           <div className="mx-marquee__row">
             {[0, 1].map((k) => (
               <ul key={k} aria-hidden={k === 1 ? true : undefined}>
@@ -139,24 +139,23 @@ export default async function MobileAppsPage({
         {/* ---------- 3. Statement ---------- */}
         <section id="mx-statement" className="mx-statement mx-wrap">
           <p className="mx-kicker" data-reveal>
-            <span>01</span> The craft
+            <span>01</span> {t("ui.overview.craftKicker")}
           </p>
           <p className="mx-statement__text" data-reveal>
-            I turn ideas into <em>fast, beautiful, reliable</em> mobile products — designed
-            with intention and engineered to scale.
+            {t("ui.overview.craftLead")} <em>{t("ui.overview.craftEm")}</em> {t("ui.overview.craftTail")}
           </p>
           <dl className="mx-facts" data-reveal>
             <div>
-              <dt>Platforms</dt>
-              <dd>iOS + Android</dd>
+              <dt>{t("ui.overview.factPlatformsLabel")}</dt>
+              <dd>{t("ui.overview.factPlatformsValue")}</dd>
             </div>
             <div>
-              <dt>Scope</dt>
-              <dd>Design → Code → Store</dd>
+              <dt>{t("ui.overview.factScopeLabel")}</dt>
+              <dd>{t("ui.overview.factScopeValue")}</dd>
             </div>
             <div>
-              <dt>Ownership</dt>
-              <dd>One accountable developer</dd>
+              <dt>{t("ui.overview.factOwnershipLabel")}</dt>
+              <dd>{t("ui.overview.factOwnershipValue")}</dd>
             </div>
           </dl>
         </section>
@@ -166,15 +165,14 @@ export default async function MobileAppsPage({
           <header className="mx-section-head mx-section-head--split">
             <div>
               <p className="mx-kicker" data-reveal>
-                <span>02</span> Capabilities
+                <span>02</span> {t("ui.overview.servicesKicker")}
               </p>
               <h2 id="mx-services-title" className="mx-h2" data-reveal>
-                What I <em>design &amp; build</em>
+                {t("ui.overview.servicesTitleLead")} <em>{t("ui.overview.servicesTitleEm")}</em>
               </h2>
             </div>
             <p className="mx-lede" data-reveal>
-              Native iOS, native Android, cross-platform builds and everything surrounding
-              them — from UX prototypes to backend APIs and App Store releases.
+              {t("ui.overview.servicesLede")}
             </p>
           </header>
 
@@ -187,8 +185,8 @@ export default async function MobileAppsPage({
                   : "/images/mobile/android-device.jpg";
               const alt =
                 idx === 0
-                  ? "Titanium smartphone displaying an abstract fintech interface"
-                  : "Android smartphone on a glass pedestal displaying a colourful interface";
+                  ? t("ui.overview.iosDeviceAlt")
+                  : t("ui.overview.androidDeviceAlt");
 
               return (
                 <TransitionLink
@@ -214,7 +212,11 @@ export default async function MobileAppsPage({
                             <small>{s.short}</small>
                             <h3>{s.title}</h3>
                             <p>{s.detail}</p>
-                            <span className="mx-bento__go">Explore {s.id === "ios" ? "iOS" : "Android"} ↗</span>
+                            <span className="mx-bento__go">
+                              {s.id === "ios"
+                                ? t("ui.overview.exploreIos")
+                                : t("ui.overview.exploreAndroid")}
+                            </span>
                           </div>
                         </>
                       ) : (
@@ -224,7 +226,7 @@ export default async function MobileAppsPage({
                             <h3 style={{ marginTop: 10, marginBottom: 12 }}>{s.title}</h3>
                             <p>{s.detail}</p>
                           </div>
-                          <span className="mx-bento__go">See process ↗</span>
+                          <span className="mx-bento__go">{t("ui.overview.seeProcess")}</span>
                         </>
                       )}
                     </div>
@@ -240,15 +242,14 @@ export default async function MobileAppsPage({
           <header className="mx-section-head mx-section-head--split">
             <div>
               <p className="mx-kicker" data-reveal>
-                <span>03</span> Experience first
+                <span>03</span> {t("ui.overview.showcaseKicker")}
               </p>
               <h2 id="mx-showcase-title" className="mx-h2" data-reveal>
-                From first tap to <em>lasting habit</em>
+                {t("ui.overview.showcaseTitleLead")} <em>{t("ui.overview.showcaseTitleEm")}</em>
               </h2>
             </div>
             <p className="mx-lede" data-reveal>
-              Every detail — typography, gesture physics, data sync and store compliance —
-              works together so your app feels effortless from day one.
+              {t("ui.overview.showcaseLede")}
             </p>
           </header>
           <Showcase />
@@ -258,10 +259,10 @@ export default async function MobileAppsPage({
         <section className="mx-cats mx-wrap" aria-labelledby="mx-cats-title">
           <header className="mx-section-head">
             <p className="mx-kicker" data-reveal>
-              <span>04</span> Domains
+              <span>04</span> {t("ui.overview.domainsKicker")}
             </p>
             <h2 id="mx-cats-title" className="mx-h2" data-reveal>
-              Apps I <em>build</em>
+              {t("ui.overview.domainsTitleLead")} <em>{t("ui.overview.domainsTitleEm")}</em>
             </h2>
           </header>
           <div className="mx-cats__grid">
@@ -299,10 +300,10 @@ export default async function MobileAppsPage({
         <section className="mx-band mx-wrap" aria-labelledby="mx-band-title">
           <header className="mx-section-head">
             <p className="mx-kicker" data-reveal>
-              <span>05</span> Studio
+              <span>05</span> {t("ui.overview.studioKicker")}
             </p>
             <h2 id="mx-band-title" className="mx-h2" data-reveal>
-              Design and engineering <em>under one roof</em>
+              {t("ui.overview.studioTitleLead")} <em>{t("ui.overview.studioTitleEm")}</em>
             </h2>
           </header>
 
@@ -311,7 +312,7 @@ export default async function MobileAppsPage({
               <div className="mx-bezel__core mx-band__img">
                 <Image
                   src="/images/mobile/design-workspace.jpg"
-                  alt="Designer workstation displaying a mobile UI design system and device prototypes"
+                  alt={t("ui.overview.designWorkspaceAlt")}
                   fill
                   sizes="(max-width: 900px) 100vw, 48vw"
                 />
@@ -321,7 +322,7 @@ export default async function MobileAppsPage({
               <div className="mx-bezel__core mx-band__img">
                 <Image
                   src="/images/mobile/code-workspace.jpg"
-                  alt="Developer workstation with code editor, simulator and connected smartphone"
+                  alt={t("ui.overview.codeWorkspaceAlt")}
                   fill
                   sizes="(max-width: 900px) 100vw, 48vw"
                 />
@@ -331,11 +332,10 @@ export default async function MobileAppsPage({
 
           <div className="mx-band__foot" data-reveal>
             <p className="mx-lede">
-              Nothing gets lost in translation between designer and engineer because one
-              person shapes the interface and writes the production code.
+              {t("ui.overview.studioLede")}
             </p>
             <MxButton href="/mobile-apps/process" variant="ghost">
-              Explore the process
+              {t("ui.overview.exploreProcess")}
             </MxButton>
           </div>
         </section>
@@ -345,15 +345,15 @@ export default async function MobileAppsPage({
           <header className="mx-section-head mx-section-head--split">
             <div>
               <p className="mx-kicker" data-reveal>
-                <span>06</span> Workflow
+                <span>06</span> {t("ui.overview.workflowKicker")}
               </p>
               <h2 id="mx-teaser-title" className="mx-h2" data-reveal>
-                How a project <em>ships</em>
+                {t("ui.overview.workflowTitleLead")} <em>{t("ui.overview.workflowTitleEm")}</em>
               </h2>
             </div>
             <div data-reveal>
               <MxButton href="/mobile-apps/process" variant="ghost">
-                See the full 9-step process
+                {t("ui.overview.fullProcessCta")}
               </MxButton>
             </div>
           </header>
@@ -361,14 +361,14 @@ export default async function MobileAppsPage({
           <div className="mx-teaser-grid">
             {mobileProcess.slice(0, 5).map((step, i) => (
               <div
-                key={step.step}
+                key={step.step ?? step.title}
                 className="mx-bezel"
                 style={{ "--i": i } as React.CSSProperties}
                 data-reveal
               >
                 <div className="mx-bezel__core mx-teaser-card">
                   <small>
-                    {step.step} · {step.duration}
+                    {step.step ?? `0${i + 1}`} · {step.duration}
                   </small>
                   <h3>{step.title}</h3>
                   <p>{step.detail}</p>
@@ -382,10 +382,10 @@ export default async function MobileAppsPage({
         <section className="mx-principles mx-wrap" aria-labelledby="mx-prin-title">
           <header className="mx-section-head">
             <p className="mx-kicker" data-reveal>
-              <span>07</span> Standards
+              <span>07</span> {t("ui.overview.standardsKicker")}
             </p>
             <h2 id="mx-prin-title" className="mx-h2" data-reveal>
-              Built to <em>last</em>
+              {t("ui.overview.standardsTitleLead")} <em>{t("ui.overview.standardsTitleEm")}</em>
             </h2>
           </header>
           <div className="mx-principles__grid">
@@ -410,10 +410,10 @@ export default async function MobileAppsPage({
         <section className="mx-faq mx-wrap" aria-labelledby="mx-faq-title">
           <header className="mx-section-head">
             <p className="mx-kicker" data-reveal>
-              <span>08</span> Questions
+              <span>08</span> {t("ui.overview.questionsKicker")}
             </p>
             <h2 id="mx-faq-title" className="mx-h2" data-reveal>
-              Common <em>questions</em>
+              {t("ui.overview.questionsTitleLead")} <em>{t("ui.overview.questionsTitleEm")}</em>
             </h2>
           </header>
           <div className="mx-faq__list">
@@ -436,13 +436,13 @@ export default async function MobileAppsPage({
           </div>
           <div className="mx-wrap mx-closing__inner">
             <p className="mx-kicker">
-              <span>09</span> Ready to launch
+              <span>09</span> {t("ui.overview.closingKicker")}
             </p>
             <h2 id="mx-close-title" className="mx-display" data-reveal>
-              Ready to build <em>your app?</em>
+              {t("ui.overview.closingTitleLead")} <em>{t("ui.overview.closingTitleEm")}</em>
             </h2>
             <div className="mx-closing__cta" data-reveal>
-              <MxButton href="/contact">Start a project</MxButton>
+              <MxButton href="/contact">{t("ui.overview.startProject")}</MxButton>
               <a className="mx-btn mx-btn--ghost" href={`mailto:${content.email}`}>
                 <span>{content.email}</span>
                 <i aria-hidden="true">

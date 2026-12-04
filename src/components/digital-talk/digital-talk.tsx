@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { TransitionLink } from "@/components/navigation";
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -9,99 +10,40 @@ import { BlueprintCanvas } from "./blueprint-canvas";
 import "./digital-talk.css";
 
 const webInterests = [
-  {
-    value: "Brand or company website",
-    stack: "Next.js / Custom WordPress · Editorial UI · Motion",
-  },
-  {
-    value: "Custom web application",
-    stack: "React / Next.js · API & State Architecture · Cloud",
-  },
-  {
-    value: "Landing page & motion",
-    stack: "High-Conversion Story · GSAP / Scroll Choreography",
-  },
-  {
-    value: "E-commerce experience",
-    stack: "Storefront UX · Fast Checkout · Product Storytelling",
-  },
-  {
-    value: "Website redesign & speed",
-    stack: "UX Audit · Visual Overhaul · Core Web Vitals",
-  },
-  {
-    value: "WordPress / CMS platform",
-    stack: "Custom Theme · Structured Publishing · Easy Editing",
-  },
-  {
-    value: "Web & mobile apps",
-    stack: "Unified Web Platform + Native iOS & Android",
-  },
+  { key: "brand", value: "Brand or company website" },
+  { key: "webapp", value: "Custom web application" },
+  { key: "landing", value: "Landing page & motion" },
+  { key: "ecommerce", value: "E-commerce experience" },
+  { key: "redesign", value: "Website redesign & speed" },
+  { key: "wordpress", value: "WordPress / CMS platform" },
+  { key: "webMobile", value: "Web & mobile apps" },
 ] as const;
 
 const scaleOptions = [
-  "Single flagship page",
-  "3–6 core pages",
-  "Full platform / multi-page",
-  "Not sure yet",
+  { key: "single", value: "Single flagship page" },
+  { key: "core", value: "3–6 core pages" },
+  { key: "full", value: "Full platform / multi-page" },
+  { key: "unsure", value: "Not sure yet" },
 ] as const;
 
 const timelineOptions = [
-  "ASAP",
-  "1–3 months",
-  "3–6 months",
-  "Just exploring",
+  { key: "asap", value: "ASAP" },
+  { key: "oneToThree", value: "1–3 months" },
+  { key: "threeToSix", value: "3–6 months" },
+  { key: "exploring", value: "Just exploring" },
 ] as const;
 
-const studioSteps = [
-  {
-    no: "01",
-    phase: "Day 1",
-    title: "Direct discovery & direction",
-    detail:
-      "I review your goals, audience and references personally, then we align on scope, platform choice and visual ambition in one focused conversation.",
-  },
-  {
-    no: "02",
-    phase: "Week 1–2",
-    title: "Visual identity & interactive prototype",
-    detail:
-      "Typography, layout rhythm, custom components and motion cues are designed around your brand — never forced into a generic template.",
-  },
-  {
-    no: "03",
-    phase: "Build",
-    title: "Clean code, responsive & fast",
-    detail:
-      "Engineered for phones, tablets and wide desktops with accessible markup, crisp motion, SEO foundations and live staging links as we progress.",
-  },
-  {
-    no: "04",
-    phase: "Launch",
-    title: "Domain, SSL, deployment & handover",
-    detail:
-      "Production deployment, analytics/search readiness, full ownership of your code and content, plus support as your business grows.",
-  },
-];
+type StudioStep = {
+  no: string;
+  phase: string;
+  title: string;
+  detail: string;
+};
 
-const webFaqs = [
-  {
-    q: "Do you build custom-coded websites (Next.js / React) or WordPress?",
-    a: "Both — I recommend the stack that genuinely fits your team. Next.js and React are ideal for ultra-fast interactive experiences and web applications; custom WordPress builds work great when your team wants familiar day-to-day content publishing.",
-  },
-  {
-    q: "Can you redesign an existing website without losing our domain or emails?",
-    a: "Yes. Your new site is built and reviewed on a private staging link first. When approved, we switch it live cleanly while preserving your domain, SSL and email setup.",
-  },
-  {
-    q: "What if I don’t have final copy or brand photos ready yet?",
-    a: "That’s completely normal. I help structure page messaging, hierarchy and art direction — and because I also direct films and photography, we can plan visual assets together if needed.",
-  },
-  {
-    q: "How quickly will I hear back after submitting the form?",
-    a: "Usually within 24 hours. Every message goes directly to my inbox and I reply personally with concrete next steps.",
-  },
-];
+type WebFaq = {
+  q: string;
+  a: string;
+};
 
 function ArrowUpRight() {
   return (
@@ -117,9 +59,12 @@ function ArrowUpRight() {
 }
 
 export function DigitalLetsTalk() {
+  const t = useTranslations("letsTalk");
+  const tCases = useTranslations("cases");
+
   const [selectedInterest, setSelectedInterest] = useState<string>(webInterests[0].value);
-  const [selectedScale, setSelectedScale] = useState<string>(scaleOptions[1]);
-  const [selectedTimeline, setSelectedTimeline] = useState<string>(timelineOptions[1]);
+  const [selectedScale, setSelectedScale] = useState<string>(scaleOptions[1].value);
+  const [selectedTimeline, setSelectedTimeline] = useState<string>(timelineOptions[1].value);
 
   const [copied, setCopied] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -194,7 +139,7 @@ export function DigitalLetsTalk() {
     const data = new FormData(form);
     setPending(true);
     setSent(false);
-    setStatus("Sending your website enquiry…");
+    setStatus(t("form.statusSending"));
     try {
       const result = await fetch("/api/contact", {
         method: "POST",
@@ -203,18 +148,16 @@ export function DigitalLetsTalk() {
         signal: AbortSignal.timeout(30000),
       });
       const payload = await result.json();
-      setStatus(payload.message || "Please try again or email me directly below.");
+      setStatus(payload.message || t("form.statusFallbackError"));
       if (result.ok) {
         setSent(true);
         form.reset();
         setSelectedInterest(webInterests[0].value);
-        setSelectedScale(scaleOptions[1]);
-        setSelectedTimeline(timelineOptions[1]);
+        setSelectedScale(scaleOptions[1].value);
+        setSelectedTimeline(timelineOptions[1].value);
       }
     } catch {
-      setStatus(
-        "The connection was interrupted. Please email me directly, or try again in a moment.",
-      );
+      setStatus(t("form.statusNetworkError"));
     } finally {
       setPending(false);
       turnstileRef.current?.reset();
@@ -222,30 +165,38 @@ export function DigitalLetsTalk() {
     }
   }
 
-  const activeSpec =
+  const activeInterest =
     webInterests.find((item) => item.value === selectedInterest) || webInterests[0];
+  const activeScale =
+    scaleOptions.find((item) => item.value === selectedScale) || scaleOptions[1];
+  const activeTimeline =
+    timelineOptions.find((item) => item.value === selectedTimeline) || timelineOptions[1];
+
+  const specTags = t.raw("spec.tags") as string[];
+  const studioSteps = t.raw("steps.items") as StudioStep[];
+  const webFaqs = t.raw("faq.items") as WebFaq[];
 
   return (
     <div className="dt">
       {/* ---------- Floating Architectural Header ---------- */}
       <header className={`dt-header ${scrolled ? "is-scrolled" : ""} ${menuOpen ? "is-open" : ""}`}>
         <div className="dt-header__bar">
-          <TransitionLink href="/" className="dt-wordmark" aria-label="Made by Imran. Home">
+          <TransitionLink href="/" className="dt-wordmark" aria-label={t("header.wordmarkAria")}>
             madeby<span>imran.</span>
           </TransitionLink>
 
-          <nav className="dt-nav" aria-label="Website studio navigation">
-            <TransitionLink href="/digital">← Website Studio</TransitionLink>
-            <TransitionLink href="/digital#selected-work">Selected Websites</TransitionLink>
-            <TransitionLink href="/digital#services">Services</TransitionLink>
-            <TransitionLink href="/mobile-apps">Mobile Apps</TransitionLink>
-            <TransitionLink href="/film">Film</TransitionLink>
+          <nav className="dt-nav" aria-label={t("header.navAria")}>
+            <TransitionLink href="/digital">{t("header.backToStudio")}</TransitionLink>
+            <TransitionLink href="/digital#selected-work">{t("header.selectedWebsites")}</TransitionLink>
+            <TransitionLink href="/digital#services">{t("header.services")}</TransitionLink>
+            <TransitionLink href="/mobile-apps">{t("header.mobileApps")}</TransitionLink>
+            <TransitionLink href="/film">{t("header.film")}</TransitionLink>
           </nav>
 
           <div className="dt-header__end">
             <LanguageSwitcher />
             <a href="#lets-talk-form" className="dt-btn dt-btn--solid dt-header__cta">
-              <span>Start Brief</span>
+              <span>{t("header.cta")}</span>
               <i aria-hidden="true">
                 <ArrowUpRight />
               </i>
@@ -255,7 +206,7 @@ export function DigitalLetsTalk() {
               className="dt-burger"
               aria-expanded={menuOpen}
               aria-controls="dt-mobile-menu"
-              aria-label={menuOpen ? "Close menu" : "Open menu"}
+              aria-label={menuOpen ? t("header.closeMenu") : t("header.openMenu")}
               onClick={() => setMenuOpen((v) => !v)}
             >
               <span />
@@ -265,14 +216,14 @@ export function DigitalLetsTalk() {
         </div>
 
         <div id="dt-mobile-menu" className="dt-menu" hidden={!menuOpen}>
-          <nav aria-label="Mobile menu">
+          <nav aria-label={t("header.mobileMenuAria")}>
             {[
-              { href: "/digital", label: "Website Studio" },
-              { href: "/digital#selected-work", label: "Selected Websites" },
-              { href: "/digital#services", label: "Services" },
-              { href: "/mobile-apps", label: "Mobile Apps" },
-              { href: "/film", label: "Film & Documentary" },
-              { href: "/", label: "Home" },
+              { href: "/digital", label: t("header.mobileWebsiteStudio") },
+              { href: "/digital#selected-work", label: t("header.selectedWebsites") },
+              { href: "/digital#services", label: t("header.services") },
+              { href: "/mobile-apps", label: t("header.mobileApps") },
+              { href: "/film", label: t("header.mobileFilmDoc") },
+              { href: "/", label: t("header.mobileHome") },
             ].map((item, idx) => (
               <TransitionLink
                 key={item.href}
@@ -301,51 +252,47 @@ export function DigitalLetsTalk() {
             <div className="dt-intro">
               <p className="dt-status-pill">
                 <i className="dt-status-dot" aria-hidden="true" />
-                Available for Website Design &amp; Development
+                {t("hero.statusPill")}
               </p>
 
               <h1 id="dt-hero-heading" className="dt-display">
-                Let’s build a website <em>people remember.</em>
+                {t("hero.title")}
+                <em>{t("hero.titleEmphasis")}</em>
               </h1>
 
-              <p className="dt-lede">
-                Designed to be felt, engineered to perform. Share what you are planning — a
-                brand website, custom web app, or full redesign — and I will reply personally
-                within 24 hours with a clear plan.
-              </p>
+              <p className="dt-lede">{t("hero.lede")}</p>
 
               {/* Live Interactive Spec Ticket */}
               <div className="dt-bezel dt-spec-wrap">
                 <div className="dt-bezel__core dt-spec" aria-live="polite">
                   <div className="dt-spec__top">
-                    <span>LIVE BRIEF PREVIEW</span>
-                    <b>DIRECT TO MAKER</b>
+                    <span>{t("spec.previewLabel")}</span>
+                    <b>{t("spec.directBadge")}</b>
                   </div>
                   <div className="dt-spec__rows">
                     <div>
-                      <small>Selected track</small>
-                      <strong>{selectedInterest}</strong>
+                      <small>{t("spec.selectedTrack")}</small>
+                      <strong>{t(`interests.${activeInterest.key}.label`)}</strong>
                     </div>
                     <div>
-                      <small>Recommended foundation</small>
-                      <p>{activeSpec.stack}</p>
+                      <small>{t("spec.recommendedFoundation")}</small>
+                      <p>{t(`interests.${activeInterest.key}.stack`)}</p>
                     </div>
                     <div className="dt-spec__pair">
                       <div>
-                        <small>Estimated scale</small>
-                        <span>{selectedScale}</span>
+                        <small>{t("spec.estimatedScale")}</small>
+                        <span>{t(`scales.${activeScale.key}`)}</span>
                       </div>
                       <div>
-                        <small>Target launch</small>
-                        <span>{selectedTimeline}</span>
+                        <small>{t("spec.targetLaunch")}</small>
+                        <span>{t(`timelines.${activeTimeline.key}`)}</span>
                       </div>
                     </div>
                   </div>
                   <div className="dt-spec__tags">
-                    <span>Custom Visual Identity</span>
-                    <span>Mobile-First</span>
-                    <span>Technical SEO</span>
-                    <span>100% Code Ownership</span>
+                    {specTags.map((tag) => (
+                      <span key={tag}>{tag}</span>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -355,7 +302,7 @@ export function DigitalLetsTalk() {
                 <div className="dt-bezel">
                   <div className="dt-bezel__core dt-contact-card">
                     <div>
-                      <small>Direct studio email</small>
+                      <small>{t("contact.directEmailLabel")}</small>
                       <a className="dt-contact-card__mail" href={`mailto:${content.email}`}>
                         {content.email}
                       </a>
@@ -364,9 +311,9 @@ export function DigitalLetsTalk() {
                       type="button"
                       className={`dt-copy ${copied ? "is-copied" : ""}`}
                       onClick={copyEmail}
-                      aria-label={`Copy ${content.email}`}
+                      aria-label={t("contact.copyAria", { email: content.email })}
                     >
-                      {copied ? "Copied" : "Copy"}
+                      {copied ? t("contact.copied") : t("contact.copy")}
                     </button>
                   </div>
                 </div>
@@ -375,7 +322,7 @@ export function DigitalLetsTalk() {
                   <div className="dt-bezel">
                     <div className="dt-bezel__core dt-contact-card">
                       <div>
-                        <small>Phone</small>
+                        <small>{t("contact.phoneLabel")}</small>
                         <a
                           className="dt-contact-card__mail"
                           href={`tel:${content.phone.replace(/\s/g, "")}`}
@@ -391,14 +338,14 @@ export function DigitalLetsTalk() {
                   <div className="dt-bezel">
                     <div className="dt-bezel__core dt-contact-card">
                       <div>
-                        <small>WhatsApp</small>
+                        <small>{t("contact.whatsappLabel")}</small>
                         <a
                           className="dt-contact-card__mail"
                           href={`https://wa.me/${content.whatsapp}`}
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          Message on WhatsApp ↗
+                          {t("contact.whatsappCta")}
                         </a>
                       </div>
                     </div>
@@ -407,12 +354,12 @@ export function DigitalLetsTalk() {
 
                 <div className="dt-contact-meta">
                   <div>
-                    <small>Regions served</small>
-                    <p>Saudi Arabia · GCC · India · Worldwide remote collaboration</p>
+                    <small>{t("contact.regionsLabel")}</small>
+                    <p>{t("contact.regionsValue")}</p>
                   </div>
                   <div>
-                    <small>Response window</small>
-                    <p>Personal reply within 24 hours · No agency middlemen</p>
+                    <small>{t("contact.responseLabel")}</small>
+                    <p>{t("contact.responseValue")}</p>
                   </div>
                 </div>
               </div>
@@ -429,7 +376,7 @@ export function DigitalLetsTalk() {
                       {s.label} ↗
                     </a>
                   ) : (
-                    <span key={s.label}>{s.label} · Soon</span>
+                    <span key={s.label}>{t("contact.socialSoon", { label: s.label })}</span>
                   ),
                 )}
               </div>
@@ -446,23 +393,23 @@ export function DigitalLetsTalk() {
                 <div className="dt-bezel__core dt-console">
                   <div className="dt-console__head">
                     <div>
-                      <span className="dt-console__kicker">01 / PROJECT BRIEF</span>
-                      <h2 id="dt-form-title">Start a website conversation</h2>
+                      <span className="dt-console__kicker">{t("form.kicker")}</span>
+                      <h2 id="dt-form-title">{t("form.title")}</h2>
                     </div>
-                    <p>No formal specification needed — pick a starting point below.</p>
+                    <p>{t("form.subtitle")}</p>
                   </div>
 
                   <form
                     onSubmit={handleSubmit}
                     className="dt-form"
-                    aria-label="Send a website project enquiry"
+                    aria-label={t("form.formAria")}
                     aria-busy={pending}
                   >
                     <fieldset disabled={pending}>
-                      <legend className="sr-only">Your website project enquiry</legend>
+                      <legend className="sr-only">{t("form.legend")}</legend>
 
                       <div className="dt-field">
-                        <span id="dt-interest-label">What are we building? *</span>
+                        <span id="dt-interest-label">{t("form.interestLabel")}</span>
                         <div
                           className="dt-chips"
                           role="radiogroup"
@@ -478,7 +425,7 @@ export function DigitalLetsTalk() {
                                 onChange={() => setSelectedInterest(item.value)}
                                 required
                               />
-                              <span>{item.value}</span>
+                              <span>{t(`interests.${item.key}.label`)}</span>
                             </label>
                           ))}
                         </div>
@@ -486,44 +433,44 @@ export function DigitalLetsTalk() {
 
                       <div className="dt-form__split">
                         <div className="dt-field">
-                          <span id="dt-scale-label">Estimated scale</span>
+                          <span id="dt-scale-label">{t("form.scaleLabel")}</span>
                           <div
                             className="dt-chips"
                             role="radiogroup"
                             aria-labelledby="dt-scale-label"
                           >
                             {scaleOptions.map((opt) => (
-                              <label key={opt} className="dt-chip">
+                              <label key={opt.value} className="dt-chip">
                                 <input
                                   type="radio"
                                   name="scale"
-                                  value={opt}
-                                  checked={selectedScale === opt}
-                                  onChange={() => setSelectedScale(opt)}
+                                  value={opt.value}
+                                  checked={selectedScale === opt.value}
+                                  onChange={() => setSelectedScale(opt.value)}
                                 />
-                                <span>{opt}</span>
+                                <span>{t(`scales.${opt.key}`)}</span>
                               </label>
                             ))}
                           </div>
                         </div>
 
                         <div className="dt-field">
-                          <span id="dt-timeline-label">Target launch</span>
+                          <span id="dt-timeline-label">{t("form.timelineLabel")}</span>
                           <div
                             className="dt-chips"
                             role="radiogroup"
                             aria-labelledby="dt-timeline-label"
                           >
                             {timelineOptions.map((opt) => (
-                              <label key={opt} className="dt-chip">
+                              <label key={opt.value} className="dt-chip">
                                 <input
                                   type="radio"
                                   name="timeline"
-                                  value={opt}
-                                  checked={selectedTimeline === opt}
-                                  onChange={() => setSelectedTimeline(opt)}
+                                  value={opt.value}
+                                  checked={selectedTimeline === opt.value}
+                                  onChange={() => setSelectedTimeline(opt.value)}
                                 />
-                                <span>{opt}</span>
+                                <span>{t(`timelines.${opt.key}`)}</span>
                               </label>
                             ))}
                           </div>
@@ -532,65 +479,65 @@ export function DigitalLetsTalk() {
 
                       <div className="dt-form__row">
                         <label className="dt-field">
-                          <span>Your name *</span>
+                          <span>{t("form.nameLabel")}</span>
                           <input
                             name="name"
                             autoComplete="name"
                             required
                             maxLength={100}
-                            placeholder="Your full name"
+                            placeholder={t("form.namePlaceholder")}
                           />
                         </label>
                         <label className="dt-field">
-                          <span>Email address *</span>
+                          <span>{t("form.emailLabel")}</span>
                           <input
                             name="email"
                             type="email"
                             autoComplete="email"
                             required
                             maxLength={254}
-                            placeholder="you@company.com"
+                            placeholder={t("form.emailPlaceholder")}
                           />
                         </label>
                       </div>
 
                       <div className="dt-form__row">
                         <label className="dt-field">
-                          <span>Company or current website URL</span>
+                          <span>{t("form.companyLabel")}</span>
                           <input
                             name="company"
                             autoComplete="organization"
                             maxLength={120}
-                            placeholder="e.g. yourcompany.com (optional)"
+                            placeholder={t("form.companyPlaceholder")}
                           />
                         </label>
                         <label className="dt-field">
-                          <span>Phone or WhatsApp</span>
+                          <span>{t("form.phoneLabel")}</span>
                           <input
                             name="phone"
                             type="tel"
                             autoComplete="tel"
                             maxLength={40}
-                            placeholder="Optional, for a quick call"
+                            placeholder={t("form.phonePlaceholder")}
                           />
                         </label>
                       </div>
 
                       <label className="dt-field">
-                        <span>Tell me about your website &amp; goals *</span>
+                        <span>{t("form.messageLabel")}</span>
                         <textarea
                           name="message"
                           required
                           minLength={10}
                           maxLength={5000}
                           rows={4}
-                          placeholder="What does your business do, what should the website achieve, and any sites you admire…"
+                          placeholder={t("form.messagePlaceholder")}
                         />
                       </label>
 
                       <div className="form-honeypot" aria-hidden="true">
                         <label>
-                          Leave this field empty
+                          {t("form.honeypotLabel")}
                           <input name="website" tabIndex={-1} autoComplete="off" />
                         </label>
                       </div>
@@ -602,14 +549,12 @@ export function DigitalLetsTalk() {
                           type="submit"
                           className="dt-btn dt-btn--crimson dt-submit"
                         >
-                          <span>{pending ? "Sending enquiry…" : "Send website enquiry"}</span>
+                          <span>{pending ? t("form.submitPending") : t("form.submitIdle")}</span>
                           <i aria-hidden="true">
                             <ArrowUpRight />
                           </i>
                         </button>
-                        <p className="dt-form__note">
-                          Delivered straight to my inbox via encrypted SMTP.
-                        </p>
+                        <p className="dt-form__note">{t("form.note")}</p>
                       </div>
                     </fieldset>
 
@@ -634,7 +579,7 @@ export function DigitalLetsTalk() {
                     </p>
 
                     <a className="dt-form__direct" href={`mailto:${content.email}`}>
-                      Prefer direct email? Write to {content.email} ↗
+                      {t("form.preferDirectEmail", { email: content.email })}
                     </a>
                   </form>
                 </div>
@@ -648,14 +593,15 @@ export function DigitalLetsTalk() {
           <header className="dt-section-head dt-section-head--split">
             <div>
               <p className="dt-kicker" data-dt-reveal>
-                <span>02</span> Published work
+                <span>02</span> {t("proof.kicker")}
               </p>
               <h2 id="dt-proof-title" className="dt-h2" data-dt-reveal>
-                Six live platforms <em>in the wild</em>
+                {t("proof.title")}
+                <em>{t("proof.titleEmphasis")}</em>
               </h2>
             </div>
             <TransitionLink href="/digital#selected-work" className="dt-btn dt-btn--ghost" data-dt-reveal>
-              <span>Inspect full case studies</span>
+              <span>{t("proof.cta")}</span>
               <i aria-hidden="true">
                 <ArrowUpRight />
               </i>
@@ -676,16 +622,16 @@ export function DigitalLetsTalk() {
                 <div className="dt-proof-card__img">
                   <Image
                     src={websitePreviews[project.slug][0].src}
-                    alt={`${project.title} live website preview`}
+                    alt={t("proof.previewAlt", { title: project.title })}
                     fill
                     sizes="(max-width: 900px) 100vw, 32vw"
                   />
-                  <span>Visit live ↗</span>
+                  <span>{t("proof.visitLive")}</span>
                 </div>
                 <div className="dt-proof-card__body">
                   <small>{project.stack.join(" · ")}</small>
                   <strong>{project.title}</strong>
-                  <p>{project.category}</p>
+                  <p>{tCases(`projects.${project.slug}.category`)}</p>
                 </div>
               </a>
             ))}
@@ -696,10 +642,11 @@ export function DigitalLetsTalk() {
         <section className="dt-steps dt-wrap" aria-labelledby="dt-steps-title">
           <header className="dt-section-head">
             <p className="dt-kicker" data-dt-reveal>
-              <span>03</span> Collaboration rhythm
+              <span>03</span> {t("steps.kicker")}
             </p>
             <h2 id="dt-steps-title" className="dt-h2" data-dt-reveal>
-              What happens <em>after you write</em>
+              {t("steps.title")}
+              <em>{t("steps.titleEmphasis")}</em>
             </h2>
           </header>
 
@@ -728,10 +675,11 @@ export function DigitalLetsTalk() {
         <section className="dt-faq dt-wrap" aria-labelledby="dt-faq-title">
           <header className="dt-section-head">
             <p className="dt-kicker" data-dt-reveal>
-              <span>04</span> Common questions
+              <span>04</span> {t("faq.kicker")}
             </p>
             <h2 id="dt-faq-title" className="dt-h2" data-dt-reveal>
-              Clarity before <em>we start</em>
+              {t("faq.title")}
+              <em>{t("faq.titleEmphasis")}</em>
             </h2>
           </header>
 
@@ -753,27 +701,27 @@ export function DigitalLetsTalk() {
       <footer className="dt-footer">
         <div className="dt-footer__top">
           <p className="dt-footer__big">
-            Designed to be felt.
+            {t("footer.bigLine1")}
             <br />
-            <a href="#lets-talk-form">Built to perform.</a>
+            <a href="#lets-talk-form">{t("footer.bigLine2")}</a>
           </p>
           <div className="dt-footer__cols">
             <div>
-              <h2>Website Studio</h2>
-              <TransitionLink href="/digital">Overview</TransitionLink>
-              <TransitionLink href="/digital#selected-work">Selected Websites</TransitionLink>
-              <TransitionLink href="/digital#services">Capabilities</TransitionLink>
+              <h2>{t("footer.colStudio")}</h2>
+              <TransitionLink href="/digital">{t("footer.overview")}</TransitionLink>
+              <TransitionLink href="/digital#selected-work">{t("footer.selectedWebsites")}</TransitionLink>
+              <TransitionLink href="/digital#services">{t("footer.capabilities")}</TransitionLink>
             </div>
             <div>
-              <h2>More Worlds</h2>
-              <TransitionLink href="/">Home</TransitionLink>
-              <TransitionLink href="/mobile-apps">Mobile Apps</TransitionLink>
-              <TransitionLink href="/film">Film &amp; Documentary</TransitionLink>
+              <h2>{t("footer.colWorlds")}</h2>
+              <TransitionLink href="/">{t("footer.home")}</TransitionLink>
+              <TransitionLink href="/mobile-apps">{t("footer.mobileApps")}</TransitionLink>
+              <TransitionLink href="/film">{t("footer.filmDoc")}</TransitionLink>
             </div>
             <div>
-              <h2>Direct</h2>
+              <h2>{t("footer.colDirect")}</h2>
               <a href={`mailto:${content.email}`}>{content.email}</a>
-              <TransitionLink href="/about">About Me</TransitionLink>
+              <TransitionLink href="/about">{t("footer.aboutMe")}</TransitionLink>
             </div>
           </div>
         </div>
@@ -781,7 +729,7 @@ export function DigitalLetsTalk() {
           <span>
             © {new Date().getFullYear()} {content.brand}
           </span>
-          <span>Website Design · Full-Stack Engineering · Motion</span>
+          <span>{t("footer.tagline")}</span>
         </div>
       </footer>
     </div>

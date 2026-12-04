@@ -37,6 +37,7 @@ export default async function AndroidPage({
     title: string;
     detail: string;
   }[];
+  const whyCards = t.raw("ui.android.whyCards") as { title: string; detail: string }[];
   return (
     <div className="mx">
       <MxHeader />
@@ -53,21 +54,19 @@ export default async function AndroidPage({
             <div className="mx-subhero__grid">
               <div>
                 <p className="mx-eyebrow">
-                  <span>Android development</span>
-                  Kotlin · Jetpack Compose · Material 3
+                  <span>{t("ui.android.eyebrowLabel")}</span>
+                  {t("ui.android.eyebrowStack")}
                 </p>
                 <h1 id="and-title" className="mx-display">
-                  Android apps for <em>every device.</em>
+                  {t("ui.android.heroTitleLead")} <em>{t("ui.android.heroTitleEm")}</em>
                 </h1>
                 <p className="mx-lede" style={{ marginTop: 22 }}>
-                  Clean Kotlin architecture and Jetpack Compose interfaces — responsive across
-                  compact phones, large flagships, tablets and foldables, and engineered for
-                  speed even on mid-range hardware.
+                  {t("ui.android.heroLede")}
                 </p>
                 <div className="mx-hero__cta">
-                  <MxButton href="/contact">Start an Android app</MxButton>
+                  <MxButton href="/contact">{t("ui.android.ctaStart")}</MxButton>
                   <MxButton href="/mobile-apps/ios" variant="ghost">
-                    See iOS work
+                    {t("ui.android.ctaIos")}
                   </MxButton>
                 </div>
               </div>
@@ -84,15 +83,14 @@ export default async function AndroidPage({
           <header className="mx-section-head mx-section-head--split">
             <div>
               <p className="mx-kicker" data-reveal>
-                <span>01</span> Capabilities
+                <span>01</span> {t("ui.android.capKicker")}
               </p>
               <h2 id="and-feat-title" className="mx-h2" data-reveal>
-                Modern Android <em>engineering</em>
+                {t("ui.android.capTitleLead")} <em>{t("ui.android.capTitleEm")}</em>
               </h2>
             </div>
             <p className="mx-lede" data-reveal>
-              Built with Jetpack libraries, Material Design 3 and offline-ready local storage
-              so your app works reliably everywhere.
+              {t("ui.android.capLede")}
             </p>
           </header>
 
@@ -118,32 +116,19 @@ export default async function AndroidPage({
         <section className="mx-principles mx-wrap" aria-labelledby="why-and-title">
           <header className="mx-section-head">
             <p className="mx-kicker" data-reveal>
-              <span>02</span> Why native Android
+              <span>02</span> {t("ui.android.whyKicker")}
             </p>
             <h2 id="why-and-title" className="mx-h2" data-reveal>
-              Built for <em>global scale</em>
+              {t("ui.android.whyTitleLead")} <em>{t("ui.android.whyTitleEm")}</em>
             </h2>
           </header>
           <div className="mx-principles__grid">
-            {[
-              [
-                "Broad market reach",
-                "Reach Android users across India, the Middle East and global markets with an app tuned for diverse hardware.",
-              ],
-              [
-                "Adaptive layouts",
-                "Jetpack Compose adapts cleanly across phones, tablets, foldables and varying screen densities.",
-              ],
-              [
-                "Google services & offline",
-                "Seamless integration with Google Pay, Maps, Firebase, Room local databases and background WorkManager sync.",
-              ],
-            ].map(([title, detail], i) => (
-              <article key={title} className="mx-bezel" data-reveal>
+            {whyCards.map((card, i) => (
+              <article key={card.title} className="mx-bezel" data-reveal>
                 <div className="mx-bezel__core mx-info-card">
                   <span>0{i + 1}</span>
-                  <h3>{title}</h3>
-                  <p>{detail}</p>
+                  <h3>{card.title}</h3>
+                  <p>{card.detail}</p>
                 </div>
               </article>
             ))}
@@ -157,7 +142,7 @@ export default async function AndroidPage({
               <div className="mx-bezel__core mx-band__img">
                 <Image
                   src="/images/mobile/testing-devices.jpg"
-                  alt="Multiple Android phones and tablets displaying responsive layouts"
+                  alt={t("ui.android.testingDevicesAlt")}
                   fill
                   sizes="(max-width: 900px) 100vw, 48vw"
                 />
@@ -165,23 +150,21 @@ export default async function AndroidPage({
             </div>
             <div data-reveal>
               <p className="mx-kicker">
-                <span>03</span> Device matrix &amp; Google Play
+                <span>03</span> {t("ui.android.qaKicker")}
               </p>
               <h2 id="and-test-title" className="mx-h2" style={{ marginBottom: 20 }}>
-                Verified across screens, <em>staged on Google Play</em>
+                {t("ui.android.qaTitleLead")} <em>{t("ui.android.qaTitleEm")}</em>
               </h2>
               <p className="mx-body">
-                Android fragmentation is solved through disciplined testing across display
-                densities, OS API levels, dark/light themes and battery-saver states.
+                {t("ui.android.qaBody1")}
               </p>
               <p className="mx-body">
-                Releases roll out smoothly through Play Console internal testing tracks,
-                followed by staged production rollouts with Crashlytics monitoring.
+                {t("ui.android.qaBody2")}
               </p>
               <div className="mx-hero__cta">
-                <MxButton href="/contact">Discuss your Android app</MxButton>
+                <MxButton href="/contact">{t("ui.android.qaCta")}</MxButton>
                 <MxButton href="/mobile-apps/process" variant="ghost">
-                  See full process
+                  {t("ui.android.qaProcessCta")}
                 </MxButton>
               </div>
             </div>
@@ -195,15 +178,15 @@ export default async function AndroidPage({
           </div>
           <div className="mx-wrap mx-closing__inner">
             <p className="mx-kicker">
-              <span>04</span> Next step
+              <span>04</span> {t("ui.android.closingKicker")}
             </p>
             <h2 id="and-close-title" className="mx-display" data-reveal>
-              Ship on <em>Google Play.</em>
+              {t("ui.android.closingTitleLead")} <em>{t("ui.android.closingTitleEm")}</em>
             </h2>
             <div className="mx-closing__cta" data-reveal>
-              <MxButton href="/contact">Start a project</MxButton>
+              <MxButton href="/contact">{t("ui.android.closingStartCta")}</MxButton>
               <MxButton href="/mobile-apps/ios" variant="ghost">
-                Explore iOS development
+                {t("ui.android.closingIosCta")}
               </MxButton>
             </div>
           </div>
