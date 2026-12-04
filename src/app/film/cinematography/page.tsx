@@ -133,7 +133,7 @@ export default function CinematographyPage() {
         >
           <VxSectionHead
             no="01"
-            eyebrow="What Imran Films"
+            eyebrow="What I Film"
             id="services-title"
             title={
               <>
@@ -235,7 +235,7 @@ export default function CinematographyPage() {
                 One brief. One accountable creator. <em>Zero hand-offs.</em>
               </>
             }
-            lede="You work directly with Imran from location scouting and shot design through filming, editing and final delivery."
+            lede="You work directly with me from location scouting and shot design through filming, editing and final delivery."
           />
 
           <div className="vx-rail-wrap">

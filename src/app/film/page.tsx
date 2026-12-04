@@ -99,7 +99,7 @@ export default function FilmPage() {
         {/* ---------- 2. Client & Institution Marquee ---------- */}
         <VxMarquee
           items={clientNames}
-          label="Organisations Imran has produced films for"
+          label="Organisations I have produced films for"
         />
 
         {/* ---------- 3. Practice Manifesto & Fact Tiles ---------- */}

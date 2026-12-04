@@ -350,15 +350,17 @@ export function DigitalStudio() {
   const progressFillRef = useRef<HTMLDivElement>(null);
   const [tickerPaused, setTickerPaused] = useState(false);
   const [activeLayer, setActiveLayer] = useState(0);
+  const [anatomyPaused, setAnatomyPaused] = useState(false);
 
-  // Subtle auto-cycle on the 3D Exploded Anatomy layers when reduced motion is off
+  // Horizontal auto-cycle on the Website Anatomy layers when reduced motion is off
   useEffect(() => {
+    if (anatomyPaused) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const id = window.setInterval(() => {
       setActiveLayer((prev) => (prev + 1) % anatomyLayers.length);
     }, 3600);
     return () => window.clearInterval(id);
-  }, []);
+  }, [anatomyPaused]);
 
   // GPU-composited top scroll progress bar
   useEffect(() => {
@@ -980,7 +982,11 @@ export function DigitalStudio() {
             </p>
           </div>
 
-          <div className="wx-anatomy">
+          <div
+            className="wx-anatomy"
+            onPointerEnter={() => setAnatomyPaused(true)}
+            onPointerLeave={() => setAnatomyPaused(false)}
+          >
             <div className="wx-anatomy__visual" data-wx-reveal>
               <div className="wx-bezel" onPointerMove={trackSpotlight}>
                 <div className="wx-bezel__core wx-iso-stage">
@@ -993,7 +999,7 @@ export function DigitalStudio() {
                       <button
                         key={layer.no}
                         type="button"
-                        className={`wx-iso-layer ${activeLayer === idx ? "is-active" : ""}`}
+                        className={`wx-iso-layer ${activeLayer === idx ? "is-active" : ""} ${activeLayer === idx && !anatomyPaused ? "is-ticking" : ""}`}
                         onClick={() => setActiveLayer(idx)}
                         onPointerEnter={() => setActiveLayer(idx)}
                       >

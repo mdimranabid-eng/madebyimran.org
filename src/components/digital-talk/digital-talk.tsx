@@ -766,7 +766,7 @@ export function DigitalLetsTalk() {
             <div>
               <h2>Direct</h2>
               <a href={`mailto:${content.email}`}>{content.email}</a>
-              <TransitionLink href="/about">About Imran</TransitionLink>
+              <TransitionLink href="/about">About Me</TransitionLink>
             </div>
           </div>
         </div>

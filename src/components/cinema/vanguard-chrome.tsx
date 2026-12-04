@@ -260,7 +260,7 @@ export function VxFooter() {
             </div>
             <div>
               <h2>All Worlds</h2>
-              <TransitionLink href="/about">About Imran</TransitionLink>
+              <TransitionLink href="/about">About Me</TransitionLink>
               <TransitionLink href="/digital">Website Studio</TransitionLink>
               <TransitionLink href="/mobile-apps">Mobile Apps</TransitionLink>
             </div>

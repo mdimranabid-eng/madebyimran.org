@@ -165,7 +165,7 @@ export default function PostProductionPage() {
                 Picture, colour and sound. <em>One coherent finish.</em>
               </>
             }
-            lede="Whether Imran filmed your production or you are sending raw camera media from an external crew, every project receives the same obsessive treatment across narrative rhythm, colour science and audio clarity."
+            lede="Whether I filmed your production or you are sending raw camera media from an external crew, every project receives the same obsessive treatment across narrative rhythm, colour science and audio clarity."
           />
 
           <div className="vx-pillars">
