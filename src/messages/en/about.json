@@ -1,0 +1,119 @@
+{
+  "eyebrow": "About Me",
+  "roles": "Filmmaker · Website Architect · Mobile App Developer",
+  "heading": "I’m Imran. Three crafts. <em>One obsessive standard.</em>",
+  "lede": "I’m an independent multidisciplinary creator working at the intersection of cinema and software — I direct films that command attention, engineer websites that convert, and build mobile apps people keep on their home screen.",
+  "body": "Across Saudi Arabia, the GCC, India and remote international collaborations, I partner directly with enterprise teams, universities, public heritage initiatives and ambitious founders. When you bring me a brief, nothing gets lost in translation between strategist, filmmaker, designer and developer — I stay personally accountable for the work from our first conversation to final release.",
+  "watchFilms": "Watch my 12 films",
+  "sectionsAria": "About Me page sections",
+  "jumps": [
+    "What I Create",
+    "My Track Record",
+    "How I Work",
+    "Let’s Talk"
+  ],
+  "signatureMeta": "Independent Creator · Film, Web & Mobile",
+  "portrait": {
+    "alt": "Cinema production monitor and atmospheric lighting setup on set",
+    "badge": "Open for select projects",
+    "title": "From first sketch to final master.",
+    "copy": "Whether I’m on location with a cinema rig or architecting a full-stack digital product, every detail is crafted by the same pair of hands.",
+    "grid": [
+      { "label": "On-Location Reach", "value": "Saudi Arabia · GCC · India" },
+      { "label": "Digital & Post", "value": "Worldwide Remote Delivery" },
+      { "label": "Languages", "value": "English & Arabic Delivery" },
+      { "label": "My Reply Time", "value": "Within 24 Hours" }
+    ]
+  },
+  "marqueeAria": "Organisations and platforms I have built and filmed for",
+  "worldsHead": {
+    "eyebrow": "What I Create",
+    "title": "Where my storytelling meets <em>engineering.</em>",
+    "lede": "My work spans three complete disciplines — so you can bring me in for a single flagship film, website or mobile app, or have me unify all three into one cohesive brand launch."
+  },
+  "worlds": [
+    {
+      "tag": "Direction · Cinematography · Post-Production",
+      "title": "Film & Documentary",
+      "detail": "I plan, shoot and finish corporate profiles, UNESCO Global Geopark documentaries, industrial showcases and original narrative titles — handling direction, camera, lighting, colour grading and sound under one vision.",
+      "cta": "Explore My Films",
+      "alt": "35mm director viewfinder showcase of Salma and Thadiq Geopark films"
+    },
+    {
+      "tag": "Next.js · React · Custom WordPress · GSAP",
+      "title": "Websites & Web Platforms",
+      "detail": "I design and engineer bespoke brand homes, interactive browser tools and digital platforms built for visual authority, Core Web Vitals speed and effortless conversion.",
+      "cta": "Explore My Websites",
+      "alt": "Layered studio browser showcase of Polymarph, AudioForge and The Kingdom Alliances"
+    },
+    {
+      "tag": "SwiftUI · Kotlin · Flutter · React Native",
+      "title": "iOS & Android Mobile Apps",
+      "detail": "I take mobile products from first UX wireframe and interactive prototype through weekly TestFlight and Google Play builds to polished store launches.",
+      "cta": "Explore Mobile Apps",
+      "alt": "iOS and Android mobile application screens running on flagship devices"
+    }
+  ],
+  "credentialsHead": {
+    "eyebrow": "My Track Record",
+    "title": "Trusted on serious <em>real-world briefs.</em>",
+    "lede": "From filming 4K industrial automation at SABIC and scientific expeditions with KFUPM across Saudi Arabia’s first UNESCO Global Geoparks to launching custom web platforms and applications."
+  },
+  "facts": [
+    {
+      "label": "Films Produced",
+      "value": "12 Films",
+      "detail": "Corporate profiles, geopark documentaries, CSR & title design"
+    },
+    {
+      "label": "Websites Shipped",
+      "value": "06 Live",
+      "detail": "Custom brand homes, React converters, audio & network tools"
+    },
+    {
+      "label": "Mobile Apps",
+      "value": "iOS + Android",
+      "detail": "SwiftUI, Kotlin, Flutter & React Native from UX to store launch"
+    },
+    {
+      "label": "Organisations",
+      "value": "09+ Clients",
+      "detail": "SABIC, Shapoorji Pallonji, KFUPM, Lamprell & UNESCO Geoparks"
+    }
+  ],
+  "approachHead": {
+    "eyebrow": "How I Work",
+    "title": "Creative instinct, backed by <em>delivery discipline.</em>",
+    "lede": "Great work feels effortless to your audience because I leave nothing behind the scenes to chance."
+  },
+  "principles": [
+    {
+      "title": "A director’s eye for human truth",
+      "detail": "Whether I’m interviewing a KFUPM research scientist, filming inside an active SABIC or Shapoorji Pallonji facility, or designing a flagship homepage, I look for the authentic human detail that earns immediate trust."
+    },
+    {
+      "title": "An engineer’s standard of precision",
+      "detail": "Aesthetic beauty only matters when it performs in the real world. I shape every film cut, responsive web layout and mobile gesture around clarity, speed, accessibility and real-world outcomes."
+    },
+    {
+      "title": "One vision across film, web & mobile",
+      "detail": "Most organisations split their story across a video vendor, a web agency and an app contractor who never speak to each other. Working with me gives your brand one unified visual and technical standard across every screen."
+    },
+    {
+      "title": "Direct 1-to-1 accountability",
+      "detail": "No account managers, junior hand-offs or agency layers. You speak directly with me — the person framing the lens, shaping the edit, designing the interface and writing the production code."
+    }
+  ],
+  "contact": {
+    "kicker": "Let’s Talk",
+    "title": "Tell me what <em>you’re building.</em>",
+    "lede": "Planning a corporate or documentary film, a custom website, a native mobile app — or a unified launch across all three? Share a few details below and I will reply personally within 24 hours.",
+    "emailLabel": "My Direct Email",
+    "emailNote": "I’m available for on-location shoots across Saudi Arabia, the GCC and India, and remote post-production, web & mobile development worldwide.",
+    "bullets": [
+      "Reviewed personally by me — no sales intermediaries",
+      "Clear scope, honest timeline and practical recommendations",
+      "Confidential handling of tender, research or product briefs"
+    ]
+  }
+}

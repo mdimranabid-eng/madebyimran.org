@@ -1,0 +1,67 @@
+{
+  "skipToContent": "Skip to content",
+  "nav": {
+    "homeAria": "Made by Imran. Home",
+    "exploreAria": "Explore disciplines",
+    "film": "Film",
+    "filmSuffix": "documentary",
+    "digital": "Digital",
+    "digitalSuffix": "experiences",
+    "letsTalk": "Let’s Talk"
+  },
+  "languageSwitcher": {
+    "label": "Change language"
+  },
+  "footer": {
+    "tagline": "Independent in spirit. Intentional by design.",
+    "cta": "Let’s make something"
+  },
+  "notFound": {
+    "kicker": "404 / A little off-script",
+    "titleLine1": "This scene",
+    "titleLine2": "doesn’t exist.",
+    "cta": "Choose another path ↗"
+  },
+  "form": {
+    "region": "Your project enquiry",
+    "legend": "Your project enquiry",
+    "name": "Your name",
+    "namePlaceholder": "Your full name",
+    "email": "Email address",
+    "emailPlaceholder": "you@company.com",
+    "company": "Company / project name",
+    "companyPlaceholder": "Optional",
+    "companyUrl": "Company or current website URL",
+    "companyUrlPlaceholder": "e.g. yourcompany.com (optional)",
+    "phone": "Phone or WhatsApp",
+    "phonePlaceholder": "Optional, for a quick call",
+    "interest": "I have something in mind for",
+    "interestHelp": "What can I help with?",
+    "message": "Tell me a little about it",
+    "messagePlaceholder": "Share your goals, location, target timeline, or footage details…",
+    "honeypot": "Leave this field empty",
+    "copy": "Copy",
+    "copied": "Copied",
+    "interests": {
+      "iosApp": "iOS app",
+      "androidApp": "Android app",
+      "iosAndroidApp": "iOS & Android app",
+      "uxPrototype": "UI/UX & prototype",
+      "appMaintenance": "App maintenance & updates",
+      "filmDocumentary": "Film & documentary",
+      "corporateBrandFilm": "Corporate & brand film",
+      "cinematography": "Cinematography & production",
+      "videoEditing": "Video editing & post-production",
+      "eventCsr": "Event & CSR coverage",
+      "website": "Website",
+      "brandCompanyWebsite": "Brand or company website",
+      "customWebApp": "Custom web application",
+      "ecommerce": "E-commerce experience",
+      "landingMotion": "Landing page & motion",
+      "websiteRedesign": "Website redesign & speed",
+      "wordpressCms": "WordPress / CMS platform",
+      "webMobileApps": "Web & mobile apps",
+      "littleOfBoth": "A little of both"
+    }
+  }
+}

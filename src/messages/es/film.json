@@ -1,0 +1,430 @@
+{
+  "chrome": {
+    "homeAria": "Made by Imran. Inicio",
+    "navAria": "Navegación de cine y estudio",
+    "filmNavAria": "Cine",
+    "filmMenuAria": "Menú de cine",
+    "mobileMenuAria": "Menú móvil",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "work": "Obra",
+    "film": "Cine",
+    "cinematography": "Cinematografía",
+    "postProduction": "Postproducción",
+    "about": "Sobre mí",
+    "websites": "Sitios web",
+    "mobileApps": "Apps Móviles",
+    "digitalWork": "Obra digital",
+    "filmWork": "Obra cinematográfica",
+    "websiteWork": "Obra web",
+    "letsTalk": "Hablemos",
+    "letsTalkLower": "Hablemos"
+  },
+  "vxFooter": {
+    "big": "¿Tienes una historia o producto que merezca cobrar vida?",
+    "cta": "Hablemos",
+    "studio": "Estudio de Cine",
+    "allFilms": "Las 12 Películas",
+    "cinematography": "Cinematografía",
+    "postProduction": "Postproducción",
+    "allWorlds": "Todos los Mundos",
+    "aboutMe": "Sobre mí",
+    "websiteStudio": "Estudio Web",
+    "mobileApps": "Apps Móviles",
+    "direct": "Directo",
+    "replyTime": "Respuesta personal en menos de 24 horas",
+    "base": "Imran · Cineasta, Arquitecto Web y Desarrollador de Apps Móviles"
+  },
+  "cxFooter": {
+    "big": "¿Tienes una película en mente?",
+    "cta": "Hablemos.",
+    "film": "Cine",
+    "selectedWork": "Obra seleccionada",
+    "cinematography": "Cinematografía",
+    "postProduction": "Postproducción",
+    "studio": "Estudio",
+    "about": "Sobre mí",
+    "digitalWork": "Obra digital",
+    "write": "Escribir",
+    "base": "Cinematografía · Montaje · Postproducción"
+  },
+  "reel": {
+    "nowShowing": "En pantalla",
+    "clips": "Fragmentos del showreel",
+    "pause": "Pausar showreel",
+    "play": "Reproducir showreel",
+    "pauseShort": "Pausar",
+    "playShort": "Reproducir",
+    "select": "Seleccionar fragmento del showreel",
+    "show": "Mostrar {label}",
+    "counter": "Reel {index}/{total} ·",
+    "playClip": "Reproducir fragmento: {label}"
+  },
+  "workIndex": {
+    "filtersAria": "Filtrar películas por categoría",
+    "all": "Todas las producciones",
+    "filmsShown": "{count} películas mostradas",
+    "watchBreakdown": "Ver película y desglose",
+    "playAria": "Ver {title}",
+    "stillFrom": "Fotograma de {title}",
+    "watchFull": "Ver película completa",
+    "categories": {
+      "corporate": "Corporativo y marca",
+      "educational": "Educativo y documental",
+      "events": "Eventos y RSC",
+      "titles": "Títulos y motion"
+    }
+  },
+  "player": {
+    "playFilm": "Reproducir película",
+    "play": "Reproducir {title}",
+    "browserError": "Tu navegador no puede reproducir este vídeo.",
+    "download": "Descargar la película",
+    "watch": "Ver {title}"
+  },
+  "landing": {
+    "eyebrowName": "Imran",
+    "eyebrowRoles": "Director de fotografía · Director · Editor",
+    "title": "Películas que hacen que la gente <em>sienta algo.</em>",
+    "profileIntro": "Planifico, ruedo y finalizo películas para organizaciones que necesitan que su trabajo se comprenda: desde geoparques nacionales e investigación universitaria hasta gigantes de gestión de instalaciones y automatización industrial. Una sola persona responsable de la imagen desde la primera llamada hasta el máster final.",
+    "watch": "Ver la obra",
+    "metrics": {
+      "productions": "Producciones",
+      "organisations": "Organizaciones",
+      "geoparks": "Geoparques UNESCO",
+      "delivery": "Entrega"
+    },
+    "marquee": "Organizaciones para las que he producido películas",
+    "statement": {
+      "kicker": "01 — La Práctica",
+      "text": "Las historias serias merecen algo más que cobertura. Moldeo <em>luz, interpretación, ritmo y sonido</em> en películas que vuelven inconfundible el trabajo complejo y sostienen la atención hasta el último fotograma."
+    },
+    "facts": [
+      {
+        "title": "Archivo publicado",
+        "detail": "Perfiles corporativos, documentales, eventos y diseño de títulos"
+      },
+      {
+        "title": "Organizaciones",
+        "detail": "Líderes empresariales, universidades y organismos de patrimonio público"
+      },
+      {
+        "title": "Captura",
+        "detail": "Hasta 59.94p estabilizado en tierra, estudio y captura aérea"
+      },
+      {
+        "title": "Responsabilidad",
+        "detail": "Directo del brief y la cámara al etalonaje, mezcla sonora y máster"
+      }
+    ],
+    "featured": {
+      "eyebrow": "Producciones Insignia",
+      "title": "Lugares reales. Personas reales. <em>Desafíos reales.</em>",
+      "lede": "Desde expediciones por desiertos volcánicos con científicos de KFUPM hasta instalaciones industriales en activo: pasa el cursor por cualquier fotograma para previsualizar el movimiento o abre la película completa."
+    },
+    "archive": {
+      "eyebrow": "El Archivo Completo",
+      "title": "Doce producciones. <em>Cero relleno.</em>",
+      "lede": "Filtra por categoría, pasa el cursor sobre cualquier tarjeta en escritorio para ver una vista previa silenciosa en vivo y selecciona cualquier producción para ver la película completa con su desglose creativo."
+    },
+    "disciplines": {
+      "eyebrow": "Dos Caras del Oficio",
+      "title": "Desde la primera elección de lente <em>hasta el máster final.</em>",
+      "lede": "Explora cómo la cinematografía en locación y la postproducción en diez etapas confluyen bajo un mismo techo.",
+      "production": {
+        "tag": "01 · Producción",
+        "title": "Cinematografía y Dirección",
+        "copy": "Iluminación motivada, movimiento con propósito, audio limpio en locación y ejecución de campo preparada para HSE en cinco entornos de producción.",
+        "cta": "Explorar cinematografía ↗",
+        "alt": "Director de fotografía filmando con un gimbal estabilizado en una planta industrial"
+      },
+      "post": {
+        "tag": "02 · Postproducción",
+        "title": "Edición, Color y Sonido",
+        "copy": "Un proceso transparente de acabado en diez etapas: desde la ingesta con verificación de suma y la estructura narrativa hasta el etalonaje guiado por scopes y mezclas conformes a sonoridad.",
+        "cta": "Entrar a la sala de montaje ↗",
+        "alt": "Sala oscura de postproducción con monitores dobles de línea de tiempo y pantalla de etalonaje"
+      }
+    },
+    "process": {
+      "eyebrow": "Marco de Producción",
+      "title": "Ejecución serena. <em>Hitos claros.</em>",
+      "lede": "Ya sea produciendo una pieza industrial de 70 segundos o una expedición documental de varios días, cada rodaje sigue una hoja de ruta disciplinada.",
+      "stages": [
+        { "title": "Descubrimiento", "detail": "Una llamada para entender tu audiencia, mensaje, plazo y presupuesto." },
+        { "title": "Preproducción", "detail": "Concepto, guion, lista de planos, locaciones, permisos y plan de rodaje." },
+        { "title": "Producción", "detail": "Rodaje con equipo profesional de cámara, iluminación, sonido y captura aérea." },
+        { "title": "Postproducción", "detail": "Edición, color, sonido, motion graphics y subtítulos." },
+        { "title": "Entrega", "detail": "Másteres y versiones listas para cada plataforma, a tiempo." }
+      ]
+    },
+    "closing": {
+      "kicker": "Próxima Producción",
+      "title": "Tu historia merece <em>ser vista</em> como corresponde.",
+      "seeWorkflow": "Ver el flujo de 10 etapas"
+    }
+  },
+  "cine": {
+    "eyebrow": "Producción",
+    "title": "Cinematografía y Dirección",
+    "heading": "Luz con intención. <em>Movimiento con sentido.</em>",
+    "lede": "Desde salas de juntas ejecutivas y plantas industriales activas hasta geoparques de la UNESCO y rodajes nocturnos de cortometraje: cada fotograma se diseña en torno a tu historia, entorno y objetivo comercial.",
+    "watch": "Ver obra filmada",
+    "jumpAria": "Ir a disciplina de cinematografía",
+    "specs": [
+      { "label": "Captura", "value": "4K UHD · hasta 59.94p" },
+      { "label": "Movimiento", "value": "Gimbal de 3 ejes y Slider" },
+      { "label": "Aéreo", "value": "Cine con dron autorizado" },
+      { "label": "Audio", "value": "Diálogo en doble sistema" },
+      { "label": "Seguridad en campo", "value": "Certificado HSE y de planta" }
+    ],
+    "servicesHead": {
+      "eyebrow": "Qué Filmo",
+      "title": "Un lenguaje visual construido para <em>tu mundo.</em>",
+      "lede": "Entornos distintos exigen una disciplina de cámara distinta. Una planta industrial requiere estricto cumplimiento HSE; un directivo dispone de veinte minutos; un cortometraje vive de la sombra y la atmósfera. El enfoque se adapta; el estándar permanece innegociable.",
+      "plan": "Planificar este rodaje"
+    },
+    "services": [
+      {
+        "title": "Películas corporativas y de marca",
+        "lead": "Perfiles de empresa, entrevistas de liderazgo y películas de producto o servicio que ganan confianza en consejos directivos y licitaciones.",
+        "alt": "Cámara de cine sobre trípode filmando una entrevista ejecutiva en una oficina acristalada al anochecer",
+        "points": [
+          "Iluminación de entrevista que favorece a las personas y respeta la paleta de marca",
+          "Configuraciones multicámara para conversaciones ejecutivas naturales y seguras",
+          "Sesiones de mensaje para que cada plano respalde una historia de negocio clara",
+          "Versiones para sitios web, eventos, LinkedIn y entregas de licitación"
+        ]
+      },
+      {
+        "title": "Industrial, instalaciones y tecnología",
+        "lead": "Plantas, salas de control, construcción y sistemas de automatización filmados con seguridad y presencia de clase mundial.",
+        "alt": "Director de fotografía con casco y chaleco de seguridad filmando con un gimbal en una planta industrial en la hora dorada",
+        "points": [
+          "Trabajo conforme a HSE: inducciones, EPI, permisos y escoltas de obra",
+          "Captura estabilizada con gimbal y alta tasa de cuadros para maquinaria y procesos",
+          "Captura de pantallas e interfaces integrada en acción real para explicar sistemas",
+          "Experiencia con clientes de gestión de instalaciones, automatización de parking e ingeniería"
+        ]
+      },
+      {
+        "title": "Educativo y documental",
+        "lead": "Películas de investigación, patrimonio y educación pública, como los proyectos de KFUPM y los geoparques de la UNESCO.",
+        "alt": "Dron cinematográfico sobrevolando una carretera del desierto con el perfil urbano en la hora dorada",
+        "points": [
+          "Guionización basada en investigación junto a expertos en la materia",
+          "Cinematografía aérea autorizada combinada con cobertura de campo en tierra",
+          "Dirección de entrevistas para que los especialistas suenen claros y cercanos",
+          "Subtítulos y gráficos bilingües en árabe e inglés"
+        ]
+      },
+      {
+        "title": "Cortometrajes y narrativa",
+        "lead": "Historias originales, secuencias de títulos y piezas guiadas por la música donde la atmósfera y la luz sostienen el significado.",
+        "alt": "Rodaje nocturno con monitor de dirección, siluetas del equipo, neblina y vías de travelling",
+        "points": [
+          "Diseño de lenguaje visual: listas de planos, ópticas, encuadres y esquemas de luz",
+          "Atmósfera mediante luz práctica, neblina y contraste controlado",
+          "Colaboración director–director de fotografía del storyboard al etalonaje",
+          "Diseño de títulos y efectos sonoros como parte de la narrativa"
+        ]
+      },
+      {
+        "title": "Eventos, RSC y lanzamientos",
+        "lead": "Conferencias, galas, jornadas comunitarias y lanzamientos capturados con discreción y entregados con agilidad.",
+        "alt": "Operador de cámara con soporte al hombro filmando una gala corporativa en un salón",
+        "points": [
+          "Planificación del guion de acto para no perder ningún momento clave",
+          "Cobertura discreta que respeta a invitados, VIP y beneficiarios",
+          "Resúmenes en el mismo día para redes sociales bajo petición",
+          "Versiones completas y de destacados para uso interno y público"
+        ]
+      }
+    ],
+    "principlesHead": {
+      "eyebrow": "Estándares en Rodaje",
+      "title": "Cómo funciona realmente un rodaje <em>disciplinado.</em>",
+      "lede": "El buen cine rara vez es suerte. Nace de la preiluminación, un sonido limpio en múltiples canales, rodar pensando en el montaje y proteger los originales de cámara en locación."
+    },
+    "principles": [
+      {
+        "title": "Luz con intención",
+        "detail": "Cada esquema empieza definiendo de dónde proviene la luz y qué comunica. Luz suave y motivada para las personas; contraste y textura para lugares y máquinas."
+      },
+      {
+        "title": "Composición que guía la mirada",
+        "detail": "La elección de lente, altura y movimiento responde al ritmo narrativo: abierto para establecer escala, cerrado para construir cercanía, movimiento solo cuando aporta sentido."
+      },
+      {
+        "title": "El sonido es la mitad de la imagen",
+        "detail": "Los diálogos limpios se registran con micrófonos dedicados, capturando tono de sala y ambiente en locación para la mezcla final."
+      },
+      {
+        "title": "Cobertura para el montaje",
+        "detail": "Rodar con la edición en mente: planos generales, detalles, recursos y transiciones para que la película fluya y permita nuevas versiones."
+      },
+      {
+        "title": "Seguro, respetuoso y preparado",
+        "detail": "Inducciones de acceso, permisos, privacidad y sensibilidad cultural se planifican antes del rodaje, especialmente en entornos industriales, gubernamentales y comunitarios."
+      },
+      {
+        "title": "Datos tratados como oro",
+        "detail": "El material se respalda en locación en múltiples discos antes de formatear tarjetas. Nada sale del rodaje con una sola copia."
+      }
+    ],
+    "processHead": {
+      "eyebrow": "Propiedad de Principio a Fin",
+      "title": "Un solo brief. Un creador responsable. <em>Cero traspasos.</em>",
+      "lede": "Trabajas directamente conmigo desde la localización y el diseño de planos hasta el rodaje, la edición y la entrega final."
+    },
+    "closing": {
+      "kicker": "Reservar un Rodaje",
+      "title": "Diseñemos tu <em>próximo fotograma.</em>",
+      "explore": "Explorar postproducción"
+    }
+  },
+  "post": {
+    "eyebrow": "Postproducción",
+    "roles": "Edición · Color · Sonido · Motion",
+    "heading": "La historia se forja <em>en la edición.</em>",
+    "lede": "Editar nunca es simplemente cortar planos al ritmo de una música. Es destilar horas de rodaje en una narrativa inconfundible, equilibrar el color en scopes calibrados y mezclar el sonido para que cada palabra impacte con limpieza.",
+    "watch": "Ver películas terminadas",
+    "sectionsAria": "Secciones de postproducción",
+    "jumps": ["Pilares del Oficio", "Flujo en 10 Etapas", "Entregables Máster"],
+    "timeline": {
+      "head1": "LÍNEA DE TIEMPO MÁSTER · 24.00 FPS",
+      "head2": "TC 00:02:14:08 · -14 LUFS",
+      "subtitles": "Subtítulos bilingües EN / AR",
+      "formats": "Rec.709 · ProRes y H.264"
+    },
+    "pillarsHead": {
+      "eyebrow": "Oficio de Acabado",
+      "title": "Imagen, color y sonido. <em>Un acabado coherente.</em>",
+      "lede": "Tanto si rodé tu producción como si envías material bruto de cámara de un equipo externo, cada proyecto recibe el mismo trato meticuloso en ritmo narrativo, ciencia del color y claridad sonora.",
+      "suite": "Sala Especializada"
+    },
+    "pillars": [
+      {
+        "title": "Edición",
+        "detail": "Perfiles corporativos, documentales, entrevistas, eventos, cortometrajes y contenido social.",
+        "alt": "Sala oscura de edición con una línea de tiempo multipista en monitores dobles y un fotograma cinematográfico en la pantalla de referencia"
+      },
+      {
+        "title": "Etalonaje",
+        "detail": "Igualado de planos, desarrollo de look, fidelidad en tonos de piel y material log o HDR.",
+        "alt": "Manos de colorista sobre un panel de trackballs con scopes y un fotograma etalonado al fondo"
+      },
+      {
+        "title": "Diseño y mezcla de sonido",
+        "detail": "Limpieza de diálogos, edición musical, efectos, ambientes y mezclas conformes a sonoridad.",
+        "alt": "Auriculares de estudio sobre una consola de mezclas frente a un monitor con formas de onda de audio"
+      }
+    ],
+    "workflowHead": {
+      "eyebrow": "El Flujo en Diez Etapas",
+      "title": "Nada se pierde. Nada se apresura. <em>Cada fotograma cuenta.</em>",
+      "lede": "Un flujo transparente de diez pasos protege tu material con triple copia de respaldo, define pronto la estructura narrativa, agiliza rondas de revisión con código de tiempo y entrega másteres listos para emisión.",
+      "outcome": "Resultado para el Cliente"
+    },
+    "workflow": [
+      {
+        "title": "Ingesta, respaldo y organización",
+        "detail": "Todo el material de cámara se copia con verificación por suma de comprobación y se conserva en al menos tres copias sobre dos tipos de almacenamiento, una fuera del estudio. Los clips se renombran, sincronizan con audio externo y organizan en carpetas por escena, locación y ponente.",
+        "outcome": "Cero riesgo de pérdida de material y un proyecto fácil de navegar."
+      },
+      {
+        "title": "Visionado y selección",
+        "detail": "Reviso cada toma y registro las interpretaciones, declaraciones y visuales más sólidos. Las entrevistas se transcriben para construir la historia desde lo que la gente dijo realmente.",
+        "outcome": "No se escapa nada valioso; las decisiones parten del mejor material."
+      },
+      {
+        "title": "Estructura narrativa y montaje en papel",
+        "detail": "A partir de las transcripciones y el brief, trazo el inicio, el desarrollo y el desenlace — el gancho, los mensajes clave y el cierre — antes de cortar un solo fotograma.",
+        "outcome": "Una narrativa clara acordada contigo antes de invertir tiempo en el detalle."
+      },
+      {
+        "title": "Primer montaje (Rough cut)",
+        "detail": "El primer ensamblaje ordena la historia con música temporal. Se centra en estructura y mensaje, no en pulido: el momento idóneo para ajustar el rumbo.",
+        "outcome": "Ves la forma de la película desde el principio y puedes orientarla."
+      },
+      {
+        "title": "Montaje fino y ritmo",
+        "detail": "Afino el tiempo fotograma a fotograma: recorto pausas, encadeno acciones, elijo los ángulos más expresivos y construyo ritmo con la música para sostener la atención hasta el final.",
+        "outcome": "Una película precisa y segura sin un segundo desperdiciado."
+      },
+      {
+        "title": "Corrección de color y etalonaje",
+        "detail": "Primero se equilibran exposición y balance de blancos para igualar planos; luego se aplica el etalonaje que crea la atmósfera — cálida, clínica, monocroma o cinematográfica — manteniendo pieles naturales y colores de marca fieles. Se trabaja con scopes, no a ojo.",
+        "outcome": "Una estética uniforme y de alto nivel en cada plano."
+      },
+      {
+        "title": "Diseño y mezcla de sonido",
+        "detail": "Se limpia el ruido de los diálogos y se nivelan; la música se edita al corte; el ambiente y los efectos aportan profundidad. La mezcla final cumple los estándares de sonoridad para emisión y plataformas en línea.",
+        "outcome": "Voces cristalinas y un sonido con presencia cinematográfica."
+      },
+      {
+        "title": "Motion graphics, títulos y subtítulos",
+        "detail": "Rótulos inferiores, datos animados, revelados de logotipo y animaciones de interfaz se diseñan según el manual de tu marca. Los subtítulos se preparan en inglés y árabe con tiempos cómodos de lectura.",
+        "outcome": "Información clara, coherente con la marca y accesible."
+      },
+      {
+        "title": "Rondas de revisión",
+        "detail": "Recibes enlaces privados con marca de agua y dejas comentarios con código de tiempo directamente sobre el fotograma. Cada ronda queda registrada para que nada se pierda entre versiones.",
+        "outcome": "Retroalimentación sencilla y un camino predecible hacia la aprobación."
+      },
+      {
+        "title": "Masterización y entrega",
+        "detail": "La película aprobada se exporta en un máster de alta calidad junto con versiones para cada destino — sitio web, YouTube, LinkedIn, vertical para Instagram, pantallas de eventos y presentaciones — además de miniaturas y proyecto archivado.",
+        "outcome": "El archivo exacto para cada pantalla, listo para publicar."
+      }
+    ],
+    "deliverables": {
+      "eyebrow": "Másteres Finales",
+      "title": "Masterizado para <em>cada pantalla.</em>",
+      "copy": "Cada montaje aprobado se masteriza para los espacios exactos donde mira tu audiencia: desde pantallas LED de conferencias y presentaciones ejecutivas hasta YouTube, LinkedIn y formatos sociales verticales 9:16, con paquetes bilingües de subtítulos en inglés y árabe.",
+      "ratiosAria": "Relaciones de aspecto compatibles",
+      "formats": [
+        "Archivo máster (ProRes / H.264 o H.265 de alto bitrate)",
+        "16:9 web y YouTube",
+        "1:1 y 4:5 redes sociales",
+        "9:16 vertical para Reels, TikTok y Shorts",
+        "Versiones para eventos y pantallas LED",
+        "Archivos de subtítulos en inglés y árabe (SRT)",
+        "Miniaturas y fotogramas fijos",
+        "Proyecto archivado para futuras ediciones"
+      ]
+    },
+    "closing": {
+      "kicker": "Envía Material o un Brief",
+      "title": "Tu material guarda una gran película. <em>Démosle forma.</em>",
+      "explore": "Explorar cinematografía"
+    }
+  },
+  "project": {
+    "back": "← Volver a todas las películas",
+    "client": "Cliente / Organización",
+    "role": "Rol",
+    "runtime": "Duración",
+    "location": "Ubicación",
+    "watch": "Ver {title}",
+    "sections": {
+      "about": "Sobre el cliente y el contexto",
+      "brief": "El brief",
+      "approach": "Enfoque de producción y postproducción",
+      "related": "Más en {category}"
+    },
+    "headings": {
+      "about": "Por qué este proyecto <em>importaba</em>",
+      "brief": "Qué había que <em>comunicar</em>",
+      "approach": "Cómo se <em>elaboró</em>",
+      "related": "Producciones <em>relacionadas</em>"
+    },
+    "highlights": "Aspectos clave",
+    "deliverables": "Entregables",
+    "asideCta": "¿Planeas una producción similar para tu organización?",
+    "asideButton": "Hablemos",
+    "pagerAria": "Más proyectos de cine",
+    "previous": "← Película anterior",
+    "next": "Siguiente película →"
+  }
+}

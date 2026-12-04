@@ -1,0 +1,430 @@
+{
+  "chrome": {
+    "homeAria": "Made by Imran. Home",
+    "navAria": "Film and studio navigation",
+    "filmNavAria": "Film",
+    "filmMenuAria": "Film menu",
+    "mobileMenuAria": "Mobile menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "work": "Work",
+    "film": "Film",
+    "cinematography": "Cinematography",
+    "postProduction": "Post-production",
+    "about": "About",
+    "websites": "Websites",
+    "mobileApps": "Mobile Apps",
+    "digitalWork": "Digital work",
+    "filmWork": "Film work",
+    "websiteWork": "Website work",
+    "letsTalk": "Let’s Talk",
+    "letsTalkLower": "Let’s talk"
+  },
+  "vxFooter": {
+    "big": "Have a story or product worth building?",
+    "cta": "Let’s Talk",
+    "studio": "Film Studio",
+    "allFilms": "All 12 Films",
+    "cinematography": "Cinematography",
+    "postProduction": "Post-Production",
+    "allWorlds": "All Worlds",
+    "aboutMe": "About Me",
+    "websiteStudio": "Website Studio",
+    "mobileApps": "Mobile Apps",
+    "direct": "Direct",
+    "replyTime": "Personal reply within 24 hours",
+    "base": "Imran · Filmmaker, Website Architect & Mobile App Developer"
+  },
+  "cxFooter": {
+    "big": "Have a film in mind?",
+    "cta": "Let’s talk.",
+    "film": "Film",
+    "selectedWork": "Selected work",
+    "cinematography": "Cinematography",
+    "postProduction": "Post-production",
+    "studio": "Studio",
+    "about": "About",
+    "digitalWork": "Digital work",
+    "write": "Write",
+    "base": "Cinematography · Editing · Post-production"
+  },
+  "reel": {
+    "nowShowing": "Now showing",
+    "clips": "Showreel clips",
+    "pause": "Pause showreel",
+    "play": "Play showreel",
+    "pauseShort": "Pause",
+    "playShort": "Play",
+    "select": "Select showreel clip",
+    "show": "Show {label}",
+    "counter": "Reel {index}/{total} ·",
+    "playClip": "Play clip: {label}"
+  },
+  "workIndex": {
+    "filtersAria": "Filter films by category",
+    "all": "All productions",
+    "filmsShown": "{count} films shown",
+    "watchBreakdown": "Watch film & breakdown",
+    "playAria": "Watch {title}",
+    "stillFrom": "Still from {title}",
+    "watchFull": "Watch full film",
+    "categories": {
+      "corporate": "Corporate & brand",
+      "educational": "Educational & documentary",
+      "events": "Events & CSR",
+      "titles": "Titles & motion"
+    }
+  },
+  "player": {
+    "playFilm": "Play film",
+    "play": "Play {title}",
+    "browserError": "Your browser cannot play this video.",
+    "download": "Download the film",
+    "watch": "Watch {title}"
+  },
+  "landing": {
+    "eyebrowName": "Imran",
+    "eyebrowRoles": "Cinematographer · Director · Editor",
+    "title": "Films that make people <em>feel something.</em>",
+    "profileIntro": "I plan, shoot and finish films for organisations that need their work understood — from national geoparks and university research to facility-management giants and industrial automation. One person accountable for the image from the first call to the final master.",
+    "watch": "Watch the work",
+    "metrics": {
+      "productions": "Productions",
+      "organisations": "Organisations",
+      "geoparks": "UNESCO Geoparks",
+      "delivery": "Delivery"
+    },
+    "marquee": "Organisations I have produced films for",
+    "statement": {
+      "kicker": "01 — The Practice",
+      "text": "Serious stories deserve more than coverage. I shape <em>light, performance, pace and sound</em> into films that make complex work unmistakable — and hold attention to the final frame."
+    },
+    "facts": [
+      {
+        "title": "Published Archive",
+        "detail": "Corporate profiles, documentaries, events & title craft"
+      },
+      {
+        "title": "Organisations",
+        "detail": "Enterprise leaders, universities & public heritage bodies"
+      },
+      {
+        "title": "Acquisition",
+        "detail": "Up to 59.94p stabilised ground, studio & aerial capture"
+      },
+      {
+        "title": "Accountability",
+        "detail": "Direct from brief and camera to grade, sound mix & master"
+      }
+    ],
+    "featured": {
+      "eyebrow": "Flagship Productions",
+      "title": "Real places. Real people. <em>Real stakes.</em>",
+      "lede": "From volcanic desert expeditions with KFUPM scientists to live industrial facilities — hover any frame to preview the motion, or open the full film."
+    },
+    "archive": {
+      "eyebrow": "The Complete Archive",
+      "title": "Twelve productions. <em>Zero filler.</em>",
+      "lede": "Filter by category, hover any card on desktop for a live silent preview, and select any production to watch the full film with its creative breakdown."
+    },
+    "disciplines": {
+      "eyebrow": "Two Sides of the Craft",
+      "title": "From the first lens choice <em>to the final master.</em>",
+      "lede": "Explore how on-location cinematography and ten-stage post-production come together under one roof.",
+      "production": {
+        "tag": "01 · Production",
+        "title": "Cinematography & Direction",
+        "copy": "Motivated lighting, purposeful movement, clean location audio and HSE-ready field execution across five production environments.",
+        "cta": "Explore cinematography ↗",
+        "alt": "Cinematographer filming with a stabilised gimbal in an industrial facility"
+      },
+      "post": {
+        "tag": "02 · Post-Production",
+        "title": "Editing, Colour & Sound",
+        "copy": "A transparent ten-stage finishing pipeline — from checksum ingest and story structure to scope-guided colour grading and loudness-compliant mixes.",
+        "cta": "Enter the edit suite ↗",
+        "alt": "Dark post-production suite with dual timeline monitors and colour grading display"
+      }
+    },
+    "process": {
+      "eyebrow": "Production Framework",
+      "title": "Calm execution. <em>Clear milestones.</em>",
+      "lede": "Whether producing a 70-second industrial showcase or a multi-day documentary expedition, every shoot follows one disciplined roadmap.",
+      "stages": [
+        { "title": "Discover", "detail": "A call to understand your audience, message, deadline and budget." },
+        { "title": "Pre-production", "detail": "Concept, script, shot list, locations, permits and schedule." },
+        { "title": "Production", "detail": "Filming with professional camera, lighting, sound and aerial gear." },
+        { "title": "Post-production", "detail": "Editing, colour, sound, motion graphics and subtitles." },
+        { "title": "Delivery", "detail": "Masters and platform-ready versions, on time." }
+      ]
+    },
+    "closing": {
+      "kicker": "Next Production",
+      "title": "Your story deserves <em>to be seen</em> properly.",
+      "seeWorkflow": "See the 10-stage workflow"
+    }
+  },
+  "cine": {
+    "eyebrow": "Production",
+    "title": "Cinematography & Direction",
+    "heading": "Light with intention. <em>Movement with meaning.</em>",
+    "lede": "From executive boardrooms and active industrial plants to UNESCO geoparks and night-time short film sets — every frame is engineered around your story, environment and commercial goal.",
+    "watch": "Watch filmed work",
+    "jumpAria": "Jump to cinematography discipline",
+    "specs": [
+      { "label": "Acquisition", "value": "4K UHD · up to 59.94p" },
+      { "label": "Movement", "value": "3-Axis Gimbal & Slider" },
+      { "label": "Aerials", "value": "Permitted Drone Cinema" },
+      { "label": "Audio", "value": "Dual-System Dialogue" },
+      { "label": "Field Safety", "value": "HSE & Site Certified" }
+    ],
+    "servicesHead": {
+      "eyebrow": "What I Film",
+      "title": "A visual language built for <em>your world.</em>",
+      "lede": "Different environments demand different camera discipline. An industrial plant requires strict HSE compliance; an executive has twenty minutes; a short film lives on shadow and atmosphere. The approach adapts — the standard stays uncompromising.",
+      "plan": "Plan this shoot"
+    },
+    "services": [
+      {
+        "title": "Corporate & brand films",
+        "lead": "Company profiles, leadership interviews, product and service films that win trust in boardrooms and tenders.",
+        "alt": "Cinema camera on a tripod filming an executive interview in a glass-walled office at dusk",
+        "points": [
+          "Interview lighting that flatters people and respects the brand palette",
+          "Multi-camera setups for natural, confident executive conversations",
+          "Messaging workshops so every shot supports a clear business story",
+          "Versions for websites, events, LinkedIn and tender submissions"
+        ]
+      },
+      {
+        "title": "Industrial, facility & technology",
+        "lead": "Plants, control rooms, construction and automation systems — filmed safely and made to look world-class.",
+        "alt": "Cinematographer in hard hat and safety vest filming with a gimbal in an industrial plant at golden hour",
+        "points": [
+          "HSE-compliant working: inductions, PPE, permits and site escorts",
+          "Stabilised gimbal and high-frame-rate capture for machinery and process",
+          "Screen and UI capture composited into live action to explain systems",
+          "Experience with facility-management, parking automation and engineering clients"
+        ]
+      },
+      {
+        "title": "Educational & documentary",
+        "lead": "Research, heritage and public-education films — like the KFUPM and UNESCO geopark projects.",
+        "alt": "Cinema drone hovering above a desert highway with a city skyline at golden hour",
+        "points": [
+          "Research-led scripting with subject-matter experts",
+          "Aerial cinematography where permitted, combined with grounded field coverage",
+          "Interview direction that makes experts sound clear and human",
+          "Bilingual Arabic / English subtitles and graphics"
+        ]
+      },
+      {
+        "title": "Short films & narrative",
+        "lead": "Original stories, title sequences and music-driven pieces where mood and light carry the meaning.",
+        "alt": "Night film set with a director’s monitor, crew silhouettes, haze and a dolly track",
+        "points": [
+          "Visual language design: shot lists, lenses, framing and lighting plans",
+          "Atmosphere through practical light, haze and controlled contrast",
+          "Director–cinematographer collaboration from storyboard to grade",
+          "Title design and sound effects as part of the storytelling"
+        ]
+      },
+      {
+        "title": "Events, CSR & launches",
+        "lead": "Conferences, galas, community drives and launches — captured discreetly, delivered fast.",
+        "alt": "Camera operator with a shoulder rig filming a corporate gala in a ballroom",
+        "points": [
+          "Run-of-show planning so key moments are never missed",
+          "Discreet coverage that respects guests, VIPs and beneficiaries",
+          "Same-day highlight edits for social media on request",
+          "Full-length and highlight versions for internal and public use"
+        ]
+      }
+    ],
+    "principlesHead": {
+      "eyebrow": "On-Set Standards",
+      "title": "How a disciplined set <em>actually runs.</em>",
+      "lede": "Strong cinema is rarely luck. It comes from pre-lighting, clean multi-channel sound, shooting for the edit, and protecting camera originals on location."
+    },
+    "principles": [
+      {
+        "title": "Light with intention",
+        "detail": "Every setup starts with where the light comes from and what it says. Soft, motivated light for people; contrast and texture for places and machines."
+      },
+      {
+        "title": "Composition that guides the eye",
+        "detail": "Lens choice, height and movement are decided by the story beat — wide to establish scale, close to build trust, movement only when it adds meaning."
+      },
+      {
+        "title": "Sound is half the picture",
+        "detail": "Clean dialogue is recorded on dedicated microphones, with room tone and ambience captured on location for the final mix."
+      },
+      {
+        "title": "Coverage for the edit",
+        "detail": "Shooting with the edit in mind: establishing shots, details, cutaways and transitions so the final film flows and can be re-versioned."
+      },
+      {
+        "title": "Safe, respectful, prepared",
+        "detail": "Site inductions, permits, privacy and cultural sensitivity are planned before the shoot — especially in industrial, government and community settings."
+      },
+      {
+        "title": "Data handled like gold",
+        "detail": "Footage is backed up on location to multiple drives before cards are reformatted. Nothing leaves set with a single copy."
+      }
+    ],
+    "processHead": {
+      "eyebrow": "End-to-End Ownership",
+      "title": "One brief. One accountable creator. <em>Zero hand-offs.</em>",
+      "lede": "You work directly with me from location scouting and shot design through filming, editing and final delivery."
+    },
+    "closing": {
+      "kicker": "Book a Shoot",
+      "title": "Let’s design your <em>next frame.</em>",
+      "explore": "Explore post-production"
+    }
+  },
+  "post": {
+    "eyebrow": "Post-Production",
+    "roles": "Editing · Colour · Sound · Motion",
+    "heading": "The story is forged <em>in the edit.</em>",
+    "lede": "Editing is never just cutting clips to music. It is distilling hours of footage into an unmistakable narrative, balancing colour on calibrated scopes, and mixing sound so every word lands cleanly.",
+    "watch": "Watch finished films",
+    "sectionsAria": "Post-production sections",
+    "jumps": ["Craft Pillars", "10-Stage Workflow", "Master Deliverables"],
+    "timeline": {
+      "head1": "MASTER TIMELINE · 24.00 FPS",
+      "head2": "TC 00:02:14:08 · -14 LUFS",
+      "subtitles": "Bilingual EN / AR Subtitles",
+      "formats": "Rec.709 · ProRes & H.264"
+    },
+    "pillarsHead": {
+      "eyebrow": "Finishing Craft",
+      "title": "Picture, colour and sound. <em>One coherent finish.</em>",
+      "lede": "Whether I filmed your production or you are sending raw camera media from an external crew, every project receives the same obsessive treatment across narrative rhythm, colour science and audio clarity.",
+      "suite": "Specialist Suite"
+    },
+    "pillars": [
+      {
+        "title": "Editing",
+        "detail": "Corporate profiles, documentaries, interviews, events, short films and social content.",
+        "alt": "Dark editing suite with a multi-track timeline on dual monitors and a cinematic frame on the reference display"
+      },
+      {
+        "title": "Colour grading",
+        "detail": "Shot matching, look development, skin-tone accuracy, log and HDR-sourced footage.",
+        "alt": "Colourist’s hands on a trackball grading panel with scopes and a graded frame behind"
+      },
+      {
+        "title": "Sound design & mix",
+        "detail": "Dialogue clean-up, music editing, effects, ambience and loudness-compliant mixes.",
+        "alt": "Studio headphones on a mixing console in front of a monitor showing audio waveforms"
+      }
+    ],
+    "workflowHead": {
+      "eyebrow": "The Ten-Stage Pipeline",
+      "title": "Nothing lost. Nothing rushed. <em>Every frame accounted for.</em>",
+      "lede": "A transparent ten-step workflow protects your footage with triple-copy backups, surfaces the story structure early, streamlines time-coded review rounds and delivers broadcast-clean masters.",
+      "outcome": "Client Outcome"
+    },
+    "workflow": [
+      {
+        "title": "Ingest, backup & organise",
+        "detail": "All camera media is copied with checksum verification and kept in at least three copies on two kinds of storage, one off-site. Clips are renamed, synced with external audio and organised into bins by scene, location and speaker.",
+        "outcome": "Zero risk of lost footage and a project anyone can navigate."
+      },
+      {
+        "title": "Logging & selects",
+        "detail": "I watch every take and log the strongest performances, soundbites and visuals. Interviews are transcribed so the story can be built from what people actually said.",
+        "outcome": "Nothing good is missed; decisions are based on the best material."
+      },
+      {
+        "title": "Story structure & paper edit",
+        "detail": "Using the transcripts and the brief, I outline the beginning, middle and end — the hook, the key messages and the closing call to action — before cutting a single frame.",
+        "outcome": "A clear narrative agreed with you before time is spent on detail."
+      },
+      {
+        "title": "Rough cut",
+        "detail": "The first assembly puts the story in order with temporary music. It’s about structure and message, not polish — the right moment to change direction.",
+        "outcome": "You see the film’s shape early and can steer it."
+      },
+      {
+        "title": "Fine cut & pacing",
+        "detail": "I refine timing frame by frame: trimming pauses, matching action, choosing the strongest angles and building rhythm with music so the film holds attention to the end.",
+        "outcome": "A tight, confident film with no wasted seconds."
+      },
+      {
+        "title": "Colour correction & grading",
+        "detail": "Shots are first balanced for exposure and white balance so they match, then graded to create the mood — warm, clinical, monochrome or cinematic — while keeping skin tones true and brand colours accurate. Scopes are used, not guesswork.",
+        "outcome": "A consistent, premium look across every shot."
+      },
+      {
+        "title": "Sound design & mix",
+        "detail": "Dialogue is cleaned of noise and levelled; music is edited to the cut; ambience and effects add depth. The final mix is balanced to broadcast and online loudness standards.",
+        "outcome": "Crystal-clear voices and sound that feels cinematic."
+      },
+      {
+        "title": "Motion graphics, titles & subtitles",
+        "detail": "Lower-thirds, animated data, logo reveals and UI animations are designed to your brand guidelines. Subtitles are prepared in English and Arabic and timed for comfortable reading.",
+        "outcome": "Information that is clear, on-brand and accessible."
+      },
+      {
+        "title": "Review rounds",
+        "detail": "You receive private, watermarked review links and leave time-coded comments directly on the frame. Each round is tracked so nothing is lost between versions.",
+        "outcome": "Simple feedback and a predictable path to approval."
+      },
+      {
+        "title": "Mastering & delivery",
+        "detail": "The approved film is exported as a high-quality master plus versions for every destination — website, YouTube, LinkedIn, Instagram vertical, event screens and presentations — with thumbnails and archived project files.",
+        "outcome": "The right file for every screen, ready to publish."
+      }
+    ],
+    "deliverables": {
+      "eyebrow": "Final Masters",
+      "title": "Mastered for <em>every screen.</em>",
+      "copy": "Every approved cut is mastered for the exact venues where your audience watches — from conference LED walls and executive presentations to YouTube, LinkedIn and 9:16 vertical social feeds, complete with bilingual English and Arabic subtitle packages.",
+      "ratiosAria": "Supported aspect ratios",
+      "formats": [
+        "Master file (ProRes / high-bitrate H.264 or H.265)",
+        "16:9 web & YouTube",
+        "1:1 and 4:5 social",
+        "9:16 vertical for Reels, TikTok & Shorts",
+        "Event & LED-screen versions",
+        "English & Arabic subtitle files (SRT)",
+        "Thumbnails and stills",
+        "Archived project for future edits"
+      ]
+    },
+    "closing": {
+      "kicker": "Send Footage or a Brief",
+      "title": "Your footage holds a great film. <em>Let’s shape it.</em>",
+      "explore": "Explore cinematography"
+    }
+  },
+  "project": {
+    "back": "← Back to all films",
+    "client": "Client / Organisation",
+    "role": "Role",
+    "runtime": "Runtime",
+    "location": "Location",
+    "watch": "Watch {title}",
+    "sections": {
+      "about": "About the client & context",
+      "brief": "The brief",
+      "approach": "Production & post-production approach",
+      "related": "More in {category}"
+    },
+    "headings": {
+      "about": "Why this project <em>mattered</em>",
+      "brief": "What needed to be <em>communicated</em>",
+      "approach": "How it was <em>crafted</em>",
+      "related": "Related <em>productions</em>"
+    },
+    "highlights": "Key highlights",
+    "deliverables": "Deliverables",
+    "asideCta": "Planning a similar production for your organisation?",
+    "asideButton": "Let’s talk",
+    "pagerAria": "More film projects",
+    "previous": "← Previous film",
+    "next": "Next film →"
+  }
+}

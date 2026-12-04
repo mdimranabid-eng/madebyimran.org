@@ -1,0 +1,329 @@
+{
+  "clipLabels": [
+    "Thadiq & Salma",
+    "Shapoorji Pallonji · CAFM",
+    "Géoparc de Salma · KFUPM",
+    "SABIC · Automatisation du stationnement",
+    "Géoparc de Thadiq",
+    "Alone · Séquence d’ouverture"
+  ],
+  "projects": {
+    "salma-geopark-kfupm": {
+      "title": "Géoparc de Salma — Édition KFUPM",
+      "client": "King Fahd University of Petroleum & Minerals (KFUPM)",
+      "location": "Géoparc de Salma, Ḥaʼil · Dhahran, Arabie saoudite",
+      "role": "Direction photo · Interviews · Montage · Étalonnage · Sous-titres",
+      "logline": "Les chercheurs de KFUPM ouvrent leur carnet de terrain sur l’un des tout premiers géoparcs mondiaux de l’UNESCO en Arabie saoudite.",
+      "about": [
+        "Le géoparc de Salma, dans la région de Ḥaʼil au nord de l’Arabie saoudite, dévoile un territoire de champs volcaniques, de montagnes granitiques, de vallées désertiques et de vestiges anciens. En avril 2025, il a été désigné — aux côtés du géoparc de North Riyadh autour de Thadiq — parmi les deux premiers géoparcs mondiaux de l’UNESCO du Royaume.",
+        "Fondée à Dhahran en 1963, KFUPM compte parmi les universités scientifiques et d’ingénierie les plus respectées du monde arabe. Ses équipes de recherche et d’innovation ont étudié la géologie, la flore et la faune de Salma, apportant l’assise scientifique qui fonde le récit du géoparc."
+      ],
+      "brief": "Mettre en lumière la contribution scientifique de KFUPM au géoparc de Salma dans un film qui parle autant aux chercheurs qu’aux décideurs et au grand public — assez rigoureux pour des scientifiques, assez cinématographique pour être suivi d’un bout à l’autre.",
+      "approach": [
+        "Association de vastes plans aériens et terrestres du territoire à des entretiens posés avec les chercheurs de KFUPM, filmés dans leurs propres laboratoires et bureaux par souci d’authenticité.",
+        "Construction du montage autour des disciplines d’étude — géologie, écologie et biodiversité — afin que chaque expert introduise un chapitre du paysage.",
+        "Conception de bandeaux identifiant chaque chercheur, discipline et relevé, accompagnés de sous-titres bilingues arabe et anglais tout au long du film.",
+        "Étalonnage donnant chaleur et profondeur aux reliefs tout en préservant le naturel et la fidélité des carnations en interview."
+      ],
+      "highlights": [
+        "Met en valeur l’un des premiers géoparcs mondiaux de l’UNESCO du Royaume",
+        "Entretiens avec des chercheurs scientifiques de KFUPM",
+        "Livraison intégralement bilingue arabe / anglais"
+      ],
+      "deliverables": [
+        "Film éducatif de 4 min 30 (1080p)",
+        "Sous-titres bilingues",
+        "Bandeaux et titrages habillés aux couleurs du projet"
+      ]
+    },
+    "shapoorji-pallonji-profile": {
+      "title": "Shapoorji Pallonji — Film institutionnel",
+      "client": "Shapoorji Pallonji (Arabie saoudite)",
+      "location": "Arabie saoudite",
+      "role": "Direction photo · Montage · Motion design · Étalonnage",
+      "logline": "Un portrait de référence pour un groupe d’ingénierie vieux de 160 ans et ses opérations de facility management dans le Royaume.",
+      "about": [
+        "Fondé en 1865, le groupe Shapoorji Pallonji figure parmi les plus anciens et importants conglomérats d’ingénierie et de construction de l’Inde, fort de dizaines de milliers de collaborateurs et d’activités dans des dizaines de pays.",
+        "En Arabie saoudite, le groupe est classé parmi les entrepreneurs de premier plan et a livré des ouvrages emblématiques — dont le siège de la Saudi Electricity Company, le bâtiment principal de SABIC à Jubail, les infrastructures communautaires de ROSHN et des réalisations liées à NEOM — aux côtés de services intégrés de facility management pour de vastes portefeuilles commerciaux et résidentiels."
+      ],
+      "brief": "Transmettre l’envergure, la rigueur et la maîtrise technologique des opérations de Shapoorji Pallonji dans le Royaume auprès de clients potentiels, partenaires et commissions d’appels d’offres.",
+      "approach": [
+        "Ouverture aérienne sur les infrastructures pour poser l’échelle, avant de plonger au cœur des opérations : salles de contrôle, locaux techniques et équipes de maintenance à l’œuvre.",
+        "Tournage des techniciens et ingénieurs en conditions réelles, dans le respect strict des règles HSE des sites, afin de montrer les visages qui portent le service.",
+        "Intégration de captures logicielles et d’annotations animées pour expliquer les flux de maintenance numérique sans ralentir le récit.",
+        "Équilibre entre un rythme institutionnel assuré et des informations à l’écran d’une grande lisibilité."
+      ],
+      "highlights": [
+        "Un héritage industriel remontant à 1865",
+        "De véritables équipes filmées sur des sites en exploitation",
+        "Technologie et dimension humaine réunies dans un même récit"
+      ],
+      "deliverables": [
+        "Film institutionnel de 4 minutes (1080p)",
+        "Infographies animées",
+        "Déclinaisons pour présentations et diffusion en ligne"
+      ]
+    },
+    "shapoorji-cafm": {
+      "title": "Shapoorji Pallonji — Système de gestion CAFM",
+      "client": "Shapoorji Pallonji (Arabie saoudite)",
+      "location": "Arabie saoudite",
+      "role": "Direction photo · Montage · Animation UI · Étalonnage",
+      "logline": "Expliquer le Computer-Aided Facility Management — d’un ticket d’assistance jusqu’au scan QR d’un équipement — en moins de trois minutes.",
+      "about": [
+        "L’activité facility management de Shapoorji Pallonji en Arabie saoudite assure la maintenance de vastes ensembles commerciaux, résidentiels et institutionnels. Sa plateforme CAFM (Computer-Aided Facility Management) relie en temps réel le centre d’assistance, les techniciens terrain et les clients.",
+        "Pour un opérateur de cette taille, savoir démontrer comment chaque ordre d’intervention est enregistré, suivi et clôturé constitue un atout commercial décisif en appel d’offres comme en revue client."
+      ],
+      "brief": "Transformer un processus logiciel complexe en un film limpide et convaincant qui montre le CAFM à l’œuvre aux clients et partenaires.",
+      "approach": [
+        "Scénarisation du film autour d’une intervention complète — demande, répartition, scan QR sur site, exécution et retour client — afin que le spectateur suive une histoire plutôt qu’une liste de fonctionnalités.",
+        "Tournage des opérateurs du help desk, des techniciens terrain et des représentants clients dans des bureaux et locaux techniques réels.",
+        "Incrustation d’interfaces mobiles et tablettes dans les plans filmés, avec tracés animés reliant les actions à l’écran aux équipements physiques.",
+        "Ouverture par une séquence de titre nocturne et urbaine pour situer le CAFM à l’échelle d’une ville."
+      ],
+      "highlights": [
+        "Un logiciel complexe expliqué par un cas concret complet",
+        "Incrustation d’écrans et suivi de mouvement (motion tracking)",
+        "Conçu pour les appels d’offres, l’accueil client et la formation"
+      ],
+      "deliverables": [
+        "Film explicatif de 2 min 49 (1080p)",
+        "Inserts d’interface animés",
+        "Séquence de titre d’ouverture"
+      ]
+    },
+    "shapoorji-promotional": {
+      "title": "Shapoorji Pallonji — Film promotionnel",
+      "client": "Shapoorji Pallonji (Arabie saoudite)",
+      "location": "Arabie saoudite",
+      "role": "Direction photo · Montage · Motion design",
+      "logline": "Un montage dynamique de l’offre de facility management intégré — bureaux, outils mobiles et maintenance préventive.",
+      "about": [
+        "Au-delà de la construction, Shapoorji Pallonji déploie dans le Royaume des services complets de facility management intégré (IFM) : maintenance préventive planifiée, outils mobiles de suivi d’intervention et expertises dédiées comme la gestion de l’eau.",
+        "Cette version promotionnelle a été pensée pour les salons, les réseaux sociaux et les présentations rapides où chaque seconde compte."
+      ],
+      "brief": "Créer un format court et énergique en complément du film principal, capable de présenter l’offre IFM en environ deux minutes.",
+      "approach": [
+        "Réorganisation des séquences en chapitres de services — bureaux, IFM Mobile, maintenance préventive planifiée et solutions hydrauliques — introduits chacun par un carton net.",
+        "Montage calé sur une bande-son rythmée avec transitions dynamiques, tout en maintenant la parfaite lisibilité de chaque service.",
+        "Captation d’images additionnelles de bureaux et de maintenance pour donner à ce format promotionnel sa propre identité."
+      ],
+      "highlights": [
+        "Format de deux minutes pensé pour les événements et réseaux sociaux",
+        "Chapitrage clair par domaine de service",
+        "Esthétique cohérente avec le film institutionnel principal"
+      ],
+      "deliverables": [
+        "Film promotionnel de 2 minutes (1080p)",
+        "Cartons titres par service"
+      ]
+    },
+    "sabic-parking-automation": {
+      "title": "SABIC — Automatisation du stationnement",
+      "client": "SABIC",
+      "location": "Arabie saoudite",
+      "role": "Direction photo (4K 59,94p) · Montage · Étalonnage",
+      "logline": "Une vitrine fluide en haute cadence du guidage intelligent au stationnement chez l’un des géants mondiaux de la chimie.",
+      "about": [
+        "SABIC (Saudi Basic Industries Corporation), basée à Riyad, figure parmi les plus grandes entreprises chimiques diversifiées au monde, avec des sites industriels et de recherche sur tous les continents. Saudi Aramco détient 70 % de son capital.",
+        "Les installations de SABIC s’appuient sur des technologies de bâtiment avancées — notamment un guidage automatisé au stationnement par capteurs de places, contrôle d’accès et bornes de localisation de véhicule — pour absorber des milliers d’arrivées quotidiennes."
+      ],
+      "brief": "Montrer le fonctionnement du système d’automatisation du stationnement côté conducteur et côté opérateur, avec le niveau de finition attendu sur un site SABIC.",
+      "approach": [
+        "Tournage en 4K à 59,94 images par seconde pour restituer avec une fluidité soyeuse le mouvement des véhicules, des barrières et de la signalétique de guidage, livré à partir d’un master UHD.",
+        "Suivi du parcours conducteur — entrée, guidage vers la place, borne de recherche du véhicule — mis en regard de la supervision depuis la salle de contrôle.",
+        "Mouvements de caméra lents et stabilisés associés à un étalonnage épuré et frais, en accord avec l’architecture du bâtiment."
+      ],
+      "highlights": [
+        "Captation en 4K 59,94p",
+        "Points de vue conducteur et opérateur réunis en un seul film",
+        "Finition de niveau corporate pour une marque mondiale"
+      ],
+      "deliverables": [
+        "Film vitrine de 70 secondes",
+        "Master haute fréquence d’images"
+      ]
+    },
+    "thadiq-educational": {
+      "title": "Thadiq — Film éducatif du géoparc de North Riyadh",
+      "client": "North Riyadh Geopark (Thadiq)",
+      "location": "Gouvernorat de Thadiq, région de Riyad, Arabie saoudite",
+      "role": "Direction photo · Aérien · Montage · Étalonnage",
+      "logline": "Lire les roches de Thadiq — un voyage pédagogique à travers les paysages d’un géoparc mondial de l’UNESCO.",
+      "about": [
+        "Le géoparc de North Riyadh autour de Thadiq, au nord-ouest de Riyad, est réputé pour ses escarpements spectaculaires, ses mesas, ses massifs dunaires et ses couches sédimentaires riches en fossiles, archives de centaines de millions d’années d’histoire géologique arabique.",
+        "En avril 2025, il est devenu avec le géoparc de Salma l’un des deux premiers géoparcs mondiaux de l’UNESCO en Arabie saoudite — une reconnaissance internationale pour ce patrimoine exceptionnel et les communautés qui le préservent."
+      ],
+      "brief": "Créer un film éducatif permettant aux étudiants, aux visiteurs et au grand public de comprendre ce qui fait l’importance géologique des paysages de Thadiq.",
+      "approach": [
+        "Construction du film selon l’itinéraire d’un visiteur — dunes, escarpements, plateaux tabulaires — pour expliquer la géologie là où elle se donne à voir.",
+        "Tournage de géologues en mission sur le site afin d’apporter une échelle humaine face à l’immensité minérale.",
+        "Alliance de plans par drone et au sol à l’heure dorée pour révéler les textures et stratifications de la roche.",
+        "Rythme pensé pour la transmission : temps de narration clairs, repères visuels à l’écran et respirations laissées au paysage."
+      ],
+      "highlights": [
+        "L’un des tout premiers géoparcs mondiaux de l’UNESCO en Arabie saoudite",
+        "Direction photo aérienne et terrestre sur le terrain",
+        "Conçu pour l’éducation et la médiation auprès du public"
+      ],
+      "deliverables": [
+        "Film éducatif de 3 min 30 (1080p)",
+        "Habillages et repères graphiques à l’écran"
+      ]
+    },
+    "thadiq-salma-cinematic": {
+      "title": "Thadiq & Salma — Portrait cinématographique",
+      "client": "Saudi Geoparks — North Riyadh & Salma",
+      "location": "Thadiq & Ḥaʼil, Arabie saoudite",
+      "role": "Réalisation · Direction photo · Montage · Étalonnage monochrome",
+      "logline": "Soixante millions d’années d’histoire volcanique, racontés en noir et blanc.",
+      "about": [
+        "Les deux géoparcs mondiaux de l’UNESCO d’Arabie saoudite tissent des récits complémentaires. North Riyadh (Thadiq) est sculpté par les falaises sédimentaires et les dunes ; Salma, à Ḥaʼil, par les champs volcaniques cénozoïques et les massifs granitiques — ponctués de villages de terre crue et de palmeraies témoignant d’une cohabitation millénaire avec le territoire.",
+        "Ensemble, ils incarnent l’ambition du Royaume en faveur d’un géotourisme durable et de la préservation du patrimoine naturel."
+      ],
+      "brief": "Réaliser une œuvre d’accompagnement sensible et prestigieuse qui présente les deux géoparcs comme des destinations de rang mondial, au-delà du cadre scolaire.",
+      "approach": [
+        "Choix d’un étalonnage monochrome affirmé pour exalter les formes, la matière et le temps — champs de lave, tours de grès et anciens villages traités comme de la photographie d’art.",
+        "Révélations aériennes lentes et données géologiques minimalistes (âge, formation) laissant toute la place à l’image.",
+        "Bande-son et tempo construits à la manière d’une ouverture de long-métrage plutôt que d’un film institutionnel."
+      ],
+      "highlights": [
+        "Traitement monochrome inspiré de la photographie d’art",
+        "Deux géoparcs mondiaux de l’UNESCO réunis en un seul récit",
+        "Pensé pour les festivals, expositions et la promotion touristique"
+      ],
+      "deliverables": [
+        "Film cinématographique de 3 minutes (1080p)",
+        "Master d’exposition"
+      ]
+    },
+    "lamprell-csr": {
+      "title": "Lamprell — « Semer l’espoir, un colis à la fois »",
+      "client": "Lamprell",
+      "location": "Al Khobar, Arabie saoudite · 25 février 2025",
+      "role": "Captation événementielle · Montage · Étalonnage",
+      "logline": "Une distribution solidaire de denrées essentielles, filmée avec dignité et chaleur humaine.",
+      "about": [
+        "Lamprell est un acteur majeur de l’ingénierie énergétique et de la construction maritime dans le Golfe, fort de plus de quarante ans d’histoire dans la région. L’entreprise est partenaire d’International Maritime Industries à Ras Al-Khair, l’un des plus grands chantiers navals du Moyen-Orient.",
+        "Sous sa bannière « Powering Communities », Lamprell a organisé en février 2025 une opération de distribution de colis alimentaires essentiels à Al Khobar."
+      ],
+      "brief": "Documenter cette initiative RSE de manière à honorer les bénévoles comme les bénéficiaires, tout en permettant à Lamprell de partager l’action en interne et auprès du public.",
+      "approach": [
+        "Présence discrète et respectueuse auprès des bénévoles et des familles, centrée sur les gestes, la préparation et l’entraide.",
+        "Étalonnage noir et blanc sobre pour recentrer le récit sur l’humain plutôt que sur l’apparat corporate.",
+        "Livraison d’un montage court et facile à partager, ponctué de cartons épurés et de la signature « Powering Communities »."
+      ],
+      "highlights": [
+        "Couverture événementielle respectueuse centrée sur les personnes",
+        "Livraison rapide pour diffusion interne et sociale",
+        "Narration monochrome empreinte de retenue"
+      ],
+      "deliverables": [
+        "Film RSE de 80 secondes (1080p)",
+        "Version optimisée pour les réseaux sociaux"
+      ]
+    },
+    "north-diamond-profile": {
+      "title": "North Diamond — Film institutionnel",
+      "client": "North Diamond Contracting Company",
+      "location": "Arabie saoudite",
+      "role": "Montage · Motion design · Sous-titres arabes",
+      "logline": "Un portrait affirmé, service par service, pour une entreprise saoudienne de construction et de services aux bâtiments.",
+      "about": [
+        "Fondée en Arabie saoudite en 1432 H (vers 2011), North Diamond Contracting Company intervient dans les infrastructures, le bâtiment, l’exploitation et la maintenance — des réseaux routiers, d’eau et d’assainissement jusqu’aux services généraux et au facility management.",
+        "Sur un marché très concurrentiel, une présentation claire des capacités techniques constitue un levier déterminant pour remporter des contrats publics et privés."
+      ],
+      "brief": "Présenter avec clarté et assurance un large éventail de prestations dans un film de deux minutes adapté aux clients et aux dossiers d’appels d’offres.",
+      "approach": [
+        "Structuration du film en chapitres de services portés par une typographie cinétique affirmée — « Our Services », « Soft Services », sécurité et maintenance.",
+        "Association des images à un sous-titrage arabe à l’attention des partenaires locaux.",
+        "Esthétique contemporaine et soignée grâce à un étalonnage et un système typographique homogènes."
+      ],
+      "highlights": [
+        "Structure limpide service par service",
+        "Typographie cinétique affirmée",
+        "Prise en charge de la langue arabe"
+      ],
+      "deliverables": [
+        "Film institutionnel de 2 minutes (1080p)",
+        "Système typographique et de titrage"
+      ]
+    },
+    "abridge-consulting": {
+      "title": "Abridge Consulting — Film de marque",
+      "client": "Abridge Consulting",
+      "location": "Inde",
+      "role": "Montage · Motion design · Son",
+      "logline": "Replacer l’humain au cœur du récit d’un cabinet de conseil en ressources humaines.",
+      "about": [
+        "Abridge Consulting est un cabinet indien de conseil en ressources humaines et gestion des effectifs qui accompagne les organisations en recrutement, management des talents, formation et développement.",
+        "Pour un métier fondé sur les personnes, le film de marque devait sonner juste, humain et actuel plutôt que distant et institutionnel."
+      ],
+      "brief": "Créer un film de marque qui présente les services d’Abridge et l’installe comme un partenaire moderne pour les entreprises en croissance.",
+      "approach": [
+        "Construction d’un récit vif et optimiste autour des équipes au travail — bureaux, industrie, technologie et terrain.",
+        "Intégration subtile de l’identité Abridge tout au long du film afin que la marque reste présente sans jamais être envahissante.",
+        "Conception musicale et sonore donnant son élan au film."
+      ],
+      "highlights": [
+        "Narration de marque centrée sur l’humain",
+        "Rythme et habillage sonore contemporains",
+        "Intégration fluide et cohérente de la marque"
+      ],
+      "deliverables": [
+        "Film de marque de 2 minutes (1080p)",
+        "Déclinaisons pour site web et réseaux sociaux"
+      ]
+    },
+    "alone-title-sequence": {
+      "title": "Alone — Séquence de générique de court-métrage",
+      "client": "Polymarph Media Production Studios",
+      "location": "Court-métrage",
+      "role": "Réalisation / Scénario · Direction photo · Design sonore",
+      "logline": "Un générique d’ouverture sombre et sculptural pour un court-métrage original.",
+      "about": [
+        "« Alone » est un court-métrage original de Polymarph Media Production Studios, écrit et réalisé par Imran.",
+        "La séquence d’ouverture installe la tension psychologique du film avant même que le premier mot ne soit prononcé."
+      ],
+      "brief": "Concevoir un générique d’ouverture qui possède la densité d’un début de long-métrage — tendu, tactile et mémorable.",
+      "approach": [
+        "Éclairage de formes sculpturales dans une pénombre profonde avec des mouvements lents quasi macro pour faire de la texture le véritable récit.",
+        "Composition des crédits dans une typographie fine et largement interlettrée, flottant dans l’espace négatif.",
+        "Création des effets sonores pour distiller le malaise et préparer l’entrée dans la première scène."
+      ],
+      "highlights": [
+        "Œuvre narrative originale",
+        "Savoir-faire de générique digne du long-métrage",
+        "Design sonore sur mesure"
+      ],
+      "deliverables": [
+        "Séquence de titre de 38 secondes (1080p)"
+      ]
+    },
+    "polymarph-logo-reveal": {
+      "title": "Polymarph — Révélation de logo",
+      "client": "Polymarph Media",
+      "location": "Hyderabad, Inde",
+      "role": "Motion design 3D · Éclairage · Son",
+      "logline": "Neuf secondes de métal brossé et de lumière pour la signature animée d’un studio de cinéma.",
+      "about": [
+        "Polymarph Media est un studio de production cinématographique et média basé à Hyderabad, actif dans les films de marque, l’événementiel, le documentaire et la post-production.",
+        "Sa signature animée ouvre chaque film livré par le studio : elle devait afficher le même niveau d’exigence que les œuvres qu’elle annonce."
+      ],
+      "brief": "Créer une révélation de logo courte et cinématographique capable d’ouvrir n’importe quelle production Polymarph.",
+      "approach": [
+        "Modélisation 3D de l’emblème dans une matière de métal brossé balayée par des reflets lumineux précis.",
+        "Synchronisation millimétrée sur un impact sonore sur mesure afin que la signature s’impose en moins de dix secondes."
+      ],
+      "highlights": [
+        "Animation 3D métallique du logo",
+        "Moins de dix secondes",
+        "Impact sonore sur mesure"
+      ],
+      "deliverables": [
+        "Signature animée de 9 secondes (1080p)",
+        "Versions avec couche alpha / sur fond sombre"
+      ]
+    }
+  }
+}

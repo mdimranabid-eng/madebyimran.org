@@ -1,0 +1,67 @@
+{
+  "skipToContent": "انتقل إلى المحتوى",
+  "nav": {
+    "homeAria": "made by imran. الرئيسية",
+    "exploreAria": "استكشف التخصصات",
+    "film": "الأفلام",
+    "filmSuffix": "وثائقيات",
+    "digital": "الرقمي",
+    "digitalSuffix": "تجارب ويب",
+    "letsTalk": "لنتحدّث"
+  },
+  "languageSwitcher": {
+    "label": "تغيير اللغة"
+  },
+  "footer": {
+    "tagline": "مستقل في الرؤية. متعمّد في كل تفصيل.",
+    "cta": "لنصنع شيئاً استثنائياً"
+  },
+  "notFound": {
+    "kicker": "404 / خارج النص قليلاً",
+    "titleLine1": "هذا المشهد",
+    "titleLine2": "غير موجود.",
+    "cta": "اختر مساراً آخر ↗"
+  },
+  "form": {
+    "region": "استفسارك عن المشروع",
+    "legend": "استفسارك عن المشروع",
+    "name": "اسمك",
+    "namePlaceholder": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "you@company.com",
+    "company": "اسم الشركة / المشروع",
+    "companyPlaceholder": "اختياري",
+    "companyUrl": "رابط الشركة أو الموقع الحالي",
+    "companyUrlPlaceholder": "مثال: yourcompany.com (اختياري)",
+    "phone": "الهاتف أو واتساب",
+    "phonePlaceholder": "اختياري، لمكالمة سريعة",
+    "interest": "أفكّر في مشروع يتعلق بـ",
+    "interestHelp": "بماذا يمكنني مساعدتك؟",
+    "message": "حدّثني قليلاً عن المشروع",
+    "messagePlaceholder": "شاركني أهدافك، والموقع الجغرافي، والجدول الزمني المستهدف، أو تفاصيل المواد المصوّرة…",
+    "honeypot": "اترك هذا الحقل فارغاً",
+    "copy": "نسخ",
+    "copied": "تم النسخ",
+    "interests": {
+      "iosApp": "تطبيق iOS",
+      "androidApp": "تطبيق Android",
+      "iosAndroidApp": "تطبيق iOS وAndroid",
+      "uxPrototype": "تصميم UI/UX ونموذج أولي",
+      "appMaintenance": "صيانة وتحديثات التطبيق",
+      "filmDocumentary": "فيلم وفيلم وثائقي",
+      "corporateBrandFilm": "فيلم مؤسسي وتعريفي للعلامة",
+      "cinematography": "تصوير سينمائي وإنتاج",
+      "videoEditing": "مونتاج ومعالجة ما بعد الإنتاج",
+      "eventCsr": "تغطية الفعاليات والمسؤولية الاجتماعية",
+      "website": "موقع إلكتروني",
+      "brandCompanyWebsite": "موقع علامة تجارية أو شركة",
+      "customWebApp": "تطبيق ويب مخصّص",
+      "ecommerce": "متجر إلكتروني وتجربة تسوّق",
+      "landingMotion": "صفحة هبوط وحركة تفاعلية",
+      "websiteRedesign": "إعادة تصميم الموقع وتحسين السرعة",
+      "wordpressCms": "منصة WordPress / إدارة محتوى",
+      "webMobileApps": "مواقع وتطبيقات جوال",
+      "littleOfBoth": "مزيج من التخصصات"
+    }
+  }
+}

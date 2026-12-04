@@ -1,0 +1,107 @@
+{
+  "status": "Available for new projects",
+  "heading": "Let’s build something <em>remarkable.</em>",
+  "lede": "Tell me about your app, film or website. I reply personally — usually within 24 hours.",
+  "email": "Email",
+  "phone": "Phone",
+  "whatsapp": "WhatsApp",
+  "whatsappCta": "Message on WhatsApp ↗",
+  "basedIn": "Based in",
+  "basedInValue": "Saudi Arabia · working with clients across GCC, India & worldwide",
+  "responseLabel": "Response time · Languages",
+  "responseValue": "Usually within 24 hours · English",
+  "soon": "Soon",
+  "formTitle": "Start a project",
+  "formSub": "Share a few details — no formal brief required.",
+  "nextKicker": "What happens next",
+  "nextHeading": "Simple from the <em>first message</em>",
+  "nextSteps": [
+    {
+      "title": "Personal reply within 24 hours",
+      "detail": "I read every enquiry myself and respond with clear questions or initial thoughts."
+    },
+    {
+      "title": "Free 30-minute discovery call",
+      "detail": "We walk through your goals, audience, platform options and realistic timelines."
+    },
+    {
+      "title": "Clear proposal & roadmap",
+      "detail": "You receive a structured scope, milestone schedule and fixed estimate."
+    }
+  ],
+  "faqKicker": "Quick answers",
+  "faqHeading": "Good to <em>know</em>",
+  "faqs": [
+    {
+      "q": "How quickly do you reply?",
+      "a": "Usually within 24 hours, Sunday through Thursday (and often faster for urgent enquiries)."
+    },
+    {
+      "q": "Can we sign an NDA before sharing product details?",
+      "a": "Yes — I am happy to sign a mutual or client NDA before we discuss sensitive product plans or footage."
+    },
+    {
+      "q": "Do you work remotely with international teams?",
+      "a": "Yes. I work with founders and teams across Saudi Arabia, the GCC, India and worldwide, aligning calls to your time zone."
+    }
+  ],
+  "copy": "Copy",
+  "copied": "Copied",
+  "copyAria": "Copy {email}",
+  "form": {
+    "aria": "Send a project enquiry",
+    "legend": "Your project enquiry",
+    "name": "Your name",
+    "nameReq": "Your name *",
+    "namePlaceholder": "Your full name",
+    "email": "Email address",
+    "emailReq": "Email address *",
+    "emailPlaceholder": "you@company.com",
+    "company": "Company / project name",
+    "companyPlaceholder": "Optional",
+    "phone": "Phone or WhatsApp",
+    "phonePlaceholder": "Optional, for a quick call",
+    "interest": "I have something in mind for",
+    "interestHelp": "What can I help with? *",
+    "timeline": "Target timeline",
+    "message": "Tell me a little about it",
+    "messageReq": "Tell me about your project *",
+    "messagePlaceholder": "Share your goals, location, target timeline, or footage details…",
+    "messagePlaceholderMobile": "Share your idea, key features, target users, or any links…",
+    "honeypot": "Leave this field empty",
+    "sending": "Sending…",
+    "sendEnquiry": "Send enquiry",
+    "sendMessage": "Send message",
+    "sendingStatus": "Sending your enquiry…",
+    "sendingMessageStatus": "Sending your message…",
+    "fallbackError": "Please try again or use the email link below.",
+    "networkError": "The connection was interrupted. Please email me directly, or try again in a moment.",
+    "note": "Comes straight to my inbox. Typically replied to within 24 hours.",
+    "noteShort": "Reply personally within 24 hours.",
+    "directEmail": "Prefer email? Write directly to {email} ↗",
+    "filmInterests": {
+      "film": "Film & documentary",
+      "corporate": "Corporate & brand film",
+      "cinematography": "Cinematography & production",
+      "editing": "Video editing & post-production",
+      "events": "Event & CSR coverage",
+      "webMobile": "Web & mobile apps",
+      "both": "A little of both"
+    },
+    "mobileInterests": {
+      "ios": "iOS app",
+      "android": "Android app",
+      "both": "iOS & Android app",
+      "ux": "UI/UX & prototype",
+      "maintenance": "App maintenance & updates",
+      "film": "Film & documentary",
+      "website": "Website"
+    },
+    "timelines": {
+      "asap": "ASAP",
+      "short": "1–3 months",
+      "medium": "3–6 months",
+      "exploring": "Just exploring"
+    }
+  }
+}

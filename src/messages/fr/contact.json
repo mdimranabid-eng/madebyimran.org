@@ -1,0 +1,107 @@
+{
+  "status": "Disponible pour de nouveaux projets",
+  "heading": "Construisons quelque chose de <em>remarquable.</em>",
+  "lede": "Parlez-moi de votre application, de votre film ou de votre site web. Je réponds personnellement — généralement sous 24 heures.",
+  "email": "E-mail",
+  "phone": "Téléphone",
+  "whatsapp": "WhatsApp",
+  "whatsappCta": "Écrire sur WhatsApp ↗",
+  "basedIn": "Basé en",
+  "basedInValue": "Arabie saoudite · auprès de clients dans le CCG, en Inde et dans le monde entier",
+  "responseLabel": "Délai de réponse · Langues",
+  "responseValue": "Généralement sous 24 heures · Anglais",
+  "soon": "Bientôt",
+  "formTitle": "Démarrer un projet",
+  "formSub": "Partagez quelques détails — aucun cahier des charges formel n’est requis.",
+  "nextKicker": "La suite",
+  "nextHeading": "Simple dès le <em>premier message</em>",
+  "nextSteps": [
+    {
+      "title": "Réponse personnelle sous 24 heures",
+      "detail": "Je lis chaque demande moi-même et je vous réponds avec des questions ciblées ou mes premières pistes."
+    },
+    {
+      "title": "Appel découverte gratuit de 30 minutes",
+      "detail": "Nous passons en revue vos objectifs, votre audience, les options techniques et un calendrier réaliste."
+    },
+    {
+      "title": "Proposition claire & feuille de route",
+      "detail": "Vous recevez un périmètre structuré, un planning par jalons et un devis forfaitaire précis."
+    }
+  ],
+  "faqKicker": "Réponses rapides",
+  "faqHeading": "Bon à <em>savoir</em>",
+  "faqs": [
+    {
+      "q": "Sous quel délai répondez-vous ?",
+      "a": "Généralement sous 24 heures, du dimanche au jeudi (et souvent plus rapidement pour les demandes urgentes)."
+    },
+    {
+      "q": "Pouvons-nous signer un NDA avant de partager les détails du produit ?",
+      "a": "Oui — je signe volontiers un accord de confidentialité mutuel ou client avant d’aborder des plans produit ou des images sensibles."
+    },
+    {
+      "q": "Travaillez-vous à distance avec des équipes internationales ?",
+      "a": "Oui. J’accompagne des fondateurs et des équipes en Arabie saoudite, dans le CCG, en Inde et partout dans le monde, en adaptant les appels à votre fuseau horaire."
+    }
+  ],
+  "copy": "Copier",
+  "copied": "Copié",
+  "copyAria": "Copier {email}",
+  "form": {
+    "aria": "Envoyer une demande de projet",
+    "legend": "Votre demande de projet",
+    "name": "Votre nom",
+    "nameReq": "Votre nom *",
+    "namePlaceholder": "Votre nom complet",
+    "email": "Adresse e-mail",
+    "emailReq": "Adresse e-mail *",
+    "emailPlaceholder": "vous@entreprise.com",
+    "company": "Entreprise / nom du projet",
+    "companyPlaceholder": "Optionnel",
+    "phone": "Téléphone ou WhatsApp",
+    "phonePlaceholder": "Optionnel, pour un échange rapide",
+    "interest": "J’ai un projet en tête pour",
+    "interestHelp": "Comment puis-je vous aider ? *",
+    "timeline": "Calendrier visé",
+    "message": "Parlez-moi un peu de votre projet",
+    "messageReq": "Parlez-moi de votre projet *",
+    "messagePlaceholder": "Partagez vos objectifs, le lieu, le calendrier souhaité ou les détails de vos rushs…",
+    "messagePlaceholderMobile": "Partagez votre idée, les fonctionnalités clés, le public visé ou des liens utiles…",
+    "honeypot": "Laissez ce champ vide",
+    "sending": "Envoi en cours…",
+    "sendEnquiry": "Envoyer la demande",
+    "sendMessage": "Envoyer le message",
+    "sendingStatus": "Envoi de votre demande…",
+    "sendingMessageStatus": "Envoi de votre message…",
+    "fallbackError": "Veuillez réessayer ou utiliser le lien e-mail ci-dessous.",
+    "networkError": "La connexion a été interrompue. Écrivez-moi directement par e-mail ou réessayez dans un instant.",
+    "note": "Arrive directement dans ma boîte de réception. Réponse habituelle sous 24 heures.",
+    "noteShort": "Réponse personnelle sous 24 heures.",
+    "directEmail": "Vous préférez l’e-mail ? Écrivez directement à {email} ↗",
+    "filmInterests": {
+      "film": "Film & documentaire",
+      "corporate": "Film institutionnel & de marque",
+      "cinematography": "Direction photo & production",
+      "editing": "Montage vidéo & post-production",
+      "events": "Couverture événementielle & RSE",
+      "webMobile": "Applications web & mobiles",
+      "both": "Un peu des deux"
+    },
+    "mobileInterests": {
+      "ios": "Application iOS",
+      "android": "Application Android",
+      "both": "Application iOS & Android",
+      "ux": "UI/UX & prototype",
+      "maintenance": "Maintenance & mises à jour d’app",
+      "film": "Film & documentaire",
+      "website": "Site web"
+    },
+    "timelines": {
+      "asap": "Dès que possible",
+      "short": "1 à 3 mois",
+      "medium": "3 à 6 mois",
+      "exploring": "En phase d’exploration"
+    }
+  }
+}

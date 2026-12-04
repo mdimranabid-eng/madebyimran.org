@@ -1,6 +1,6 @@
 "use client";
-import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import { useEffect, useRef, type ComponentProps } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
@@ -8,6 +8,8 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { content } from "@/content/portfolio";
+import { LanguageSwitcher } from "./language-switcher";
+
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText, ScrollToPlugin);
 function getHeaderOffset(target: HTMLElement): number {
   const explicitMargin = parseFloat(getComputedStyle(target).scrollMarginTop);
@@ -60,6 +62,7 @@ export function TransitionLink({
   ...props
 }: ComponentProps<typeof Link>) {
   const router = useRouter();
+  const pathname = usePathname();
   return (
     <Link
       href={href}
@@ -79,10 +82,14 @@ export function TransitionLink({
         if (typeof href === "string" && href.includes("#")) {
           const [rawPath, rawHash] = href.split("#");
           if (!rawHash) return;
-          const targetPath = rawPath || window.location.pathname;
+          const targetPath = rawPath || pathname;
           event.preventDefault();
-          if (targetPath === window.location.pathname) {
-            window.history.pushState(null, "", `${targetPath}#${rawHash}`);
+          if (targetPath === pathname) {
+            window.history.pushState(
+              null,
+              "",
+              `${window.location.pathname}#${rawHash}`,
+            );
             scrollToHash(rawHash);
           } else if (
             window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -107,7 +114,7 @@ export function TransitionLink({
           window.matchMedia("(prefers-reduced-motion: reduce)").matches
         )
           return;
-        if (href === window.location.pathname) return;
+        if (href === `${pathname}${window.location.search}`) return;
         event.preventDefault();
         gsap.to("#transition-veil", {
           scaleY: 1,
@@ -124,8 +131,10 @@ export function TransitionLink({
     </Link>
   );
 }
+
 export function Navigation() {
   const pathname = usePathname();
+  const t = useTranslations("common.nav");
   const isFilm = pathname.startsWith("/film");
   const isDigital = pathname.startsWith("/digital");
   useEffect(() => {
@@ -140,7 +149,7 @@ export function Navigation() {
       <TransitionLink
         href="/"
         className="brand"
-        aria-label="Made by Imran. Home"
+        aria-label={t("homeAria")}
       >
         <span className="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 64 64" width="35" height="35" focusable="false">
@@ -156,27 +165,32 @@ export function Navigation() {
           <span className="brand-dot">.</span>
         </span>
       </TransitionLink>
-      <nav className="path-switch" aria-label="Explore disciplines">
+      <nav className="path-switch" aria-label={t("exploreAria")}>
         <TransitionLink href="/film" aria-current={isFilm ? "page" : undefined}>
-          Film <span>& documentary</span>
+          {t("film")} <span>{t("filmSuffix")}</span>
         </TransitionLink>
         <TransitionLink
           href="/digital"
           aria-current={isDigital ? "page" : undefined}
         >
-          Digital <span>experiences</span>
+          {t("digital")} <span>{t("digitalSuffix")}</span>
         </TransitionLink>
       </nav>
-      <TransitionLink
-        href="/about#contact"
-        className="about-link"
-        aria-current={pathname === "/about" ? "page" : undefined}
-      >
-        Let’s Talk <span aria-hidden="true">↗</span>
-      </TransitionLink>
+      <div className="site-header__end">
+        <LanguageSwitcher />
+        <TransitionLink
+          href="/about#contact"
+          className="about-link"
+          aria-current={pathname === "/about" ? "page" : undefined}
+        >
+          {t("letsTalk")}
+          <span aria-hidden="true">↗</span>
+        </TransitionLink>
+      </div>
     </header>
   );
 }
+
 export function MotionShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const scope = useRef<HTMLDivElement>(null);
@@ -415,15 +429,18 @@ export function MotionShell({ children }: { children: React.ReactNode }) {
   );
 }
 export function Footer() {
+  const t = useTranslations("common.footer");
   return (
     <footer className="site-footer">
       <span>
         {content.brand} © {new Date().getFullYear()}
       </span>
-      <span>Independent in spirit. Intentional by design.</span>
+      <span>{t("tagline")}</span>
       <TransitionLink href="/about#contact">
-        Let’s make something <span aria-hidden="true">↗</span>
+        {t("cta")}
+        <span aria-hidden="true">↗</span>
       </TransitionLink>
     </footer>
   );
 }
+

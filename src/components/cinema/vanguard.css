@@ -35,7 +35,7 @@ body:has(.vx) > .site-header {
   min-height: 100dvh;
   position: relative;
   overflow-x: clip;
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), system-ui, sans-serif;
 }
 
 /* Fixed pointer-events-none film grain overlay (GPU-safe) */
@@ -144,7 +144,7 @@ body:has(.vx) > .site-header {
   gap: 11px;
   text-decoration: none;
   color: var(--vx-ink);
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 19px;
   font-weight: 500;
   letter-spacing: -0.03em;
@@ -247,20 +247,20 @@ body:has(.vx) > .site-header {
   gap: 16px;
   padding: 14px 12px;
   border-bottom: 1px solid var(--vx-line);
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.5rem, 6vw, 2.2rem);
   color: var(--vx-ink);
   text-decoration: none;
 }
 
 .vx-menu nav a small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--vx-gold);
 }
 
 .vx-menu__mail {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 13px;
   color: var(--vx-gold);
   text-decoration: none;
@@ -285,7 +285,7 @@ body:has(.vx) > .site-header {
   flex-wrap: wrap;
   align-items: center;
   gap: 10px 14px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.15em;
   text-transform: uppercase;
@@ -313,7 +313,7 @@ body:has(.vx) > .site-header {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid var(--vx-line);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.17em;
   text-transform: uppercase;
@@ -327,7 +327,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-display {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(2.65rem, 6vw, 5.65rem);
   line-height: 0.99;
   letter-spacing: -0.046em;
@@ -338,7 +338,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-h2 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(2.15rem, 4.4vw, 4.1rem);
   line-height: 1.03;
   letter-spacing: -0.042em;
@@ -351,7 +351,7 @@ body:has(.vx) > .site-header {
 .vx-display em,
 .vx-h2 em,
 .vx-statement em {
-  font-family: var(--font-cx-serif), Georgia, serif;
+  font-family: var(--font-cx-serif), var(--font-sans-ar), var(--font-cjk), Georgia, serif;
   font-style: normal;
   font-weight: 400;
   letter-spacing: -0.015em;
@@ -384,7 +384,7 @@ body:has(.vx) > .site-header {
   padding: 7px 7px 7px 22px;
   min-height: 48px;
   border-radius: 999px;
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 14.5px;
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -653,7 +653,7 @@ body:has(.vx) > .site-header {
 
 .vx-hero__metrics div strong {
   display: block;
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.35rem, 2vw, 1.85rem);
   font-weight: 600;
   color: var(--vx-gold-soft);
@@ -661,7 +661,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-hero__metrics div small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -687,7 +687,7 @@ body:has(.vx) > .site-header {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -840,7 +840,7 @@ body:has(.vx) > .site-header {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(246, 242, 235, 0.14);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -921,7 +921,7 @@ body:has(.vx) > .site-header {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid var(--vx-line);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -946,7 +946,7 @@ body:has(.vx) > .site-header {
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: rgba(255, 255, 255, 0.04);
   color: var(--vx-muted);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -960,7 +960,7 @@ body:has(.vx) > .site-header {
 
 /* Editorial Statement */
 .vx-statement {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.9rem, 3.8vw, 3.45rem);
   line-height: 1.12;
   letter-spacing: -0.036em;
@@ -971,7 +971,7 @@ body:has(.vx) > .site-header {
 
 .vx-statement small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -991,7 +991,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-fact-tile dt {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1001,7 +1001,7 @@ body:has(.vx) > .site-header {
 
 .vx-fact-tile dd {
   margin: 0;
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(2rem, 3.2vw, 3rem);
   font-weight: 600;
   letter-spacing: -0.04em;
@@ -1095,7 +1095,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-feature__no {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1103,7 +1103,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-feature__text h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.75rem, 2.8vw, 2.65rem);
   line-height: 1.08;
   letter-spacing: -0.038em;
@@ -1112,7 +1112,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-feature__role {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--vx-gold-soft);
   padding-top: 8px;
@@ -1137,7 +1137,7 @@ body:has(.vx) > .site-header {
   border: 1px solid var(--vx-line-strong);
   background: rgba(255, 255, 255, 0.035);
   color: var(--vx-muted);
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 13.5px;
   font-weight: 500;
   cursor: pointer;
@@ -1145,7 +1145,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-filters button sup {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   color: var(--vx-gold);
 }
@@ -1215,7 +1215,7 @@ body:has(.vx) > .site-header {
   border-radius: 999px;
   background: rgba(9, 8, 12, 0.78);
   border: 1px solid rgba(255, 255, 255, 0.14);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   color: var(--vx-ink);
 }
@@ -1257,7 +1257,7 @@ body:has(.vx) > .site-header {
   display: flex;
   justify-content: space-between;
   gap: 10px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10.5px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1265,7 +1265,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-project__info h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 20px;
   line-height: 1.18;
   letter-spacing: -0.025em;
@@ -1284,7 +1284,7 @@ body:has(.vx) > .site-header {
   margin-top: 10px;
   padding-top: 12px;
   border-top: 1px solid var(--vx-line);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1336,7 +1336,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-discipline__body small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -1344,7 +1344,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-discipline__body strong {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.75rem, 2.8vw, 2.5rem);
   font-weight: 500;
   letter-spacing: -0.035em;
@@ -1360,7 +1360,7 @@ body:has(.vx) > .site-header {
 
 .vx-discipline__body i {
   margin-top: 6px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--vx-gold-soft);
 }
@@ -1385,7 +1385,7 @@ body:has(.vx) > .site-header {
 
 .vx-spec-item small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1394,7 +1394,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-spec-item strong {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 16px;
   font-weight: 500;
   color: var(--vx-ink);
@@ -1446,7 +1446,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-service__no {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1454,7 +1454,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-service__body h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.75rem, 2.6vw, 2.45rem);
   line-height: 1.08;
   letter-spacing: -0.035em;
@@ -1512,14 +1512,14 @@ body:has(.vx) > .site-header {
 }
 
 .vx-card-no {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--vx-gold);
   letter-spacing: 0.12em;
 }
 
 .vx-card-inner h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 22px;
   line-height: 1.15;
   letter-spacing: -0.03em;
@@ -1546,7 +1546,7 @@ body:has(.vx) > .site-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   color: var(--vx-gold-soft);
 }
@@ -1593,7 +1593,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-nle__row small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   color: var(--vx-muted);
 }
@@ -1639,13 +1639,13 @@ body:has(.vx) > .site-header {
 }
 
 .vx-pillar__body span {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   color: var(--vx-gold);
 }
 
 .vx-pillar__body h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 23px;
   font-weight: 500;
   letter-spacing: -0.03em;
@@ -1706,13 +1706,13 @@ body:has(.vx) > .site-header {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--vx-gold-soft);
 }
 
 .vx-stage-card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 20px;
   font-weight: 500;
   margin: 4px 0 0;
@@ -1752,14 +1752,14 @@ body:has(.vx) > .site-header {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 14px;
   font-weight: 600;
   color: var(--vx-gold-soft);
 }
 
 .vx-step__content h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 22px;
   font-weight: 500;
   letter-spacing: -0.025em;
@@ -1782,7 +1782,7 @@ body:has(.vx) > .site-header {
 
 .vx-step__outcome small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1820,7 +1820,7 @@ body:has(.vx) > .site-header {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   color: var(--vx-gold-soft);
 }
@@ -1857,14 +1857,14 @@ body:has(.vx) > .site-header {
 }
 
 .vx-signature {
-  font-family: var(--font-cx-serif), Georgia, serif;
+  font-family: var(--font-cx-serif), var(--font-sans-ar), var(--font-cjk), Georgia, serif;
   font-size: 38px;
   color: var(--vx-gold-soft);
   letter-spacing: -0.02em;
 }
 
 .vx-signature-meta {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1905,7 +1905,7 @@ body:has(.vx) > .site-header {
   border-radius: 999px;
   background: rgba(9, 8, 12, 0.82);
   border: 1px solid rgba(91, 214, 149, 0.42);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10.5px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -1928,7 +1928,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-portrait__meta strong {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 21px;
   font-weight: 500;
 }
@@ -1943,7 +1943,7 @@ body:has(.vx) > .site-header {
 
 .vx-portrait__grid small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -1995,7 +1995,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-world-card__body small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2003,7 +2003,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-world-card__body h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 23px;
   font-weight: 500;
   margin: 0;
@@ -2021,7 +2021,7 @@ body:has(.vx) > .site-header {
   margin-top: 10px;
   padding-top: 12px;
   border-top: 1px solid var(--vx-line);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2052,7 +2052,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-direct-box small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2060,7 +2060,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-direct-box a {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.2rem, 2vw, 1.55rem);
   color: var(--vx-ink);
   text-decoration: none;
@@ -2097,7 +2097,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx .cx-field > span {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -2111,7 +2111,7 @@ body:has(.vx) > .site-header {
   background: rgba(7, 7, 10, 0.85);
   color: var(--vx-ink);
   padding: 13px 16px;
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 15px;
   transition: border-color 0.35s var(--vx-ease), box-shadow 0.35s var(--vx-ease);
 }
@@ -2141,7 +2141,7 @@ body:has(.vx) > .site-header {
   border: 0;
   background: var(--vx-gold);
   color: #09080c;
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 14.5px;
   font-weight: 600;
   cursor: pointer;
@@ -2183,7 +2183,7 @@ body:has(.vx) > .site-header {
 .vx .cx-form__direct {
   display: inline-block;
   margin-top: 12px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--vx-muted);
   text-decoration: none;
@@ -2262,7 +2262,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-footer__big {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.75rem, 3.2vw, 2.75rem);
   line-height: 1.12;
   letter-spacing: -0.035em;
@@ -2297,7 +2297,7 @@ body:has(.vx) > .site-header {
 }
 
 .vx-footer__cols h2 {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2323,7 +2323,7 @@ body:has(.vx) > .site-header {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 12px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   color: var(--vx-dim);
 }

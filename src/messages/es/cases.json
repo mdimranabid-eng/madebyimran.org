@@ -1,0 +1,294 @@
+{
+  "previews": {
+    "polymarph": [
+      "Inicio",
+      "Servicios"
+    ],
+    "utilities-online": [
+      "Inicio",
+      "PNG a WebP"
+    ],
+    "audioforge": [
+      "Inicio",
+      "Conversor de Audio"
+    ],
+    "speedtest": [
+      "Inicio",
+      "Herramientas de diagnóstico"
+    ],
+    "abridge-consulting": [
+      "Inicio",
+      "Nuestros servicios"
+    ],
+    "kingdom-alliance": [
+      "Inicio",
+      "Acerca de"
+    ]
+  },
+  "projects": {
+    "polymarph": {
+      "category": "Estudio de cine y medios",
+      "description": "Una sede digital cinematográfica para un estudio de producción audiovisual y medios de Hyderabad.",
+      "problem": "Presentar una amplia práctica de producción mediante un portafolio claro y un recorrido de servicios definido.",
+      "process": "Posicionamiento del estudio, obra seleccionada, descubrimiento de servicios y una ruta directa hacia la consulta.",
+      "decisions": "La tipografía editorial de gran formato y un ritmo guiado por la imagen trasladan a la web la identidad cinematográfica del estudio.",
+      "results": "Una experiencia digital publicada que reúne la propuesta, el contenido y los recorridos clave de usuario de la organización. Explora el proyecto en vivo para ver el diseño en contexto.",
+      "technologyNote": "Un tema a medida de WordPress da soporte al contenido del estudio, con JavaScript y GSAP para interacciones cinematográficas.",
+      "purpose": "Dotar a un estudio de producción audiovisual de una presencia digital que comunique su oficio visual y ayude a clientes potenciales a comprender sus servicios e iniciar una conversación.",
+      "audience": "Equipos de marca, empresas, agencias y clientes de eventos que buscan un socio de producción en Hyderabad y más allá.",
+      "experience": [
+        {
+          "title": "Una primera impresión distintiva",
+          "detail": "Una apertura guiada por la imagen establece la identidad cinematográfica del estudio antes de que el visitante explore la obra. El lenguaje visual refleja un oficio de producción y no un catálogo corporativo genérico."
+        },
+        {
+          "title": "Encontrar el servicio adecuado",
+          "detail": "La estructura de servicios separa cine de eventos, películas de marca y producto, documental y obra corporativa, cinematografía aérea y postproducción. Cada visitante puede conectar su brief con la especialidad pertinente."
+        },
+        {
+          "title": "Pasar del interés a la consulta",
+          "detail": "Obras seleccionadas, información del estudio y enlaces de contacto forman un recorrido de evaluación claro: comprender el estilo, explorar la capacidad y ponerse en contacto."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "WordPress y tema a medida",
+          "detail": "WordPress aporta la base de publicación. Un tema a medida otorga al estudio control total sobre su presentación en lugar de encajar el portafolio en una plantilla estándar."
+        },
+        {
+          "title": "JavaScript y GSAP",
+          "detail": "JavaScript y GSAP impulsan las transiciones cinematográficas y las interacciones al hacer scroll. El movimiento complementa la fotografía mientras la navegación y el contenido siguen siendo el centro."
+        },
+        {
+          "title": "Estructura de contenido adaptable",
+          "detail": "Las grandes imágenes y la tipografía editorial se organizan alrededor del viewport. En pantallas pequeñas, la legibilidad de los servicios y las vías claras de contacto prevalecen sobre replicar la composición de escritorio."
+        }
+      ],
+      "value": [
+        "Posicionar el estudio con una identidad visual distintiva que refleja su oficio cinematográfico.",
+        "Organizar los servicios de producción para que los futuros clientes encuentren la experiencia adecuada.",
+        "Ofrecer a los visitantes una ruta clara desde la obra seleccionada hasta la consulta."
+      ]
+    },
+    "utilities-online": {
+      "category": "Plataforma de utilidades en navegador",
+      "description": "Un espacio de trabajo cotidiano para convertir, comprimir y crear archivos.",
+      "problem": "Hacer que una amplia colección de herramientas de archivo sea fácil de encontrar y comprender.",
+      "process": "Un catálogo con búsqueda reúne herramientas de imagen, documento, vídeo, desarrollo y texto en un solo espacio de trabajo.",
+      "decisions": "Etiquetas orientadas a la tarea, categorías agrupadas y una estructura clara de entrada a salida mantienen la utilidad en primer plano.",
+      "results": "Una experiencia digital publicada que reúne la propuesta, el contenido y los recorridos clave de usuario de la organización. Explora el proyecto en vivo para ver el diseño en contexto.",
+      "technologyNote": "WordPress aporta la base de publicación, mientras que React impulsa el espacio interactivo de herramientas de archivo.",
+      "purpose": "Reunir las tareas cotidianas con archivos en un espacio en línea coherente, para que cualquier persona pueda encontrar una herramienta, entender qué hace y pasar de inmediato al flujo de conversión o edición.",
+      "audience": "Personas que trabajan con imágenes, documentos, vídeo y texto, junto con desarrolladores que necesitan herramientas rápidas de formato y utilidad.",
+      "experience": [
+        {
+          "title": "Encontrar una herramienta sin aprender el producto",
+          "detail": "Un directorio con buscador y categorías reconocibles permiten al visitante empezar por la tarea de archivo que ya tiene en mente. La interfaz agrupa operaciones relacionadas en lugar de mostrar una lista interminable sin diferenciar."
+        },
+        {
+          "title": "Comprender la operación antes de subir el archivo",
+          "detail": "Las páginas dedicadas nombran la conversión y explican el proceso de entrada a salida. La vista de PNG a WebP, por ejemplo, sitúa el área de carga y los ajustes dentro de un entorno enfocado."
+        },
+        {
+          "title": "Tener la siguiente tarea siempre a mano",
+          "detail": "Las categorías relacionadas y una interfaz uniforme facilitan pasar de una operación a otra sin reaprender el diseño. El recorrido público de las herramientas no exige crear una cuenta."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "Capa de publicación en WordPress",
+          "detail": "WordPress aloja el sitio y su contenido editorial, ofreciendo una base sólida y familiar para publicar y desplegar."
+        },
+        {
+          "title": "Aplicación en React",
+          "detail": "Una aplicación en React dentro del plugin de WordPress impulsa el espacio interactivo y las interfaces propias de cada herramienta, separando la interacción rica del producto de la capa de publicación."
+        },
+        {
+          "title": "Interacción en JavaScript",
+          "detail": "El estado de interfaz en el cliente conecta la selección de herramienta, los archivos de entrada y los ajustes. Cada herramienta presenta los controles adecuados para su operación en lugar de forzar todas las tareas en un mismo formulario."
+        }
+      ],
+      "value": [
+        "Reunir numerosas tareas cotidianas con archivos en un único destino con búsqueda.",
+        "Reducir el esfuerzo para hallar la herramienta correcta mediante categorías guiadas por la tarea.",
+        "Favorecer el uso recurrente con flujos directos y sin registro obligatorio en el recorrido público."
+      ]
+    },
+    "audioforge": {
+      "category": "Herramientas de audio · Aplicación web",
+      "description": "Un conjunto de herramientas especializado para convertir, recortar, unir y analizar audio.",
+      "problem": "Acercar tareas especializadas de audio mediante una experiencia en línea accesible.",
+      "process": "El descubrimiento de herramientas conduce a flujos dedicados para conversión, extracción, compresión y edición.",
+      "decisions": "Una jerarquía concisa de herramientas y una navegación guiada por formatos ayudan al visitante a encontrar la operación exacta con rapidez.",
+      "results": "Una experiencia digital publicada que reúne la propuesta, el contenido y los recorridos clave de usuario de la organización. Explora el proyecto en vivo para ver el diseño en contexto.",
+      "technologyNote": "Un sitio en WordPress integra un conjunto de herramientas de audio en React, uniendo contenido editorial e interfaces orientadas a tareas.",
+      "purpose": "Hacer accesibles tareas especializadas de audio mediante una selección enfocada de herramientas en línea para conversión, extracción, compresión, recorte, unión, normalización y análisis.",
+      "audience": "Creadores, editores, podcasters y usuarios cotidianos que necesitan preparar audio sin recorrer una suite de escritorio completa.",
+      "experience": [
+        {
+          "title": "Empezar por el trabajo que hay que hacer",
+          "detail": "La página principal presenta operaciones concretas con descripciones claras. Quien necesite extraer audio de un vídeo puede elegir esa tarea directamente sin adivinar qué conversor general usar."
+        },
+        {
+          "title": "Hacer comprensibles los formatos",
+          "detail": "La vista del conversor identifica los formatos de entrada y salida admitidos y sitúa los controles de trabajo en una pantalla dedicada. Una nomenclatura clara facilita decisiones informadas."
+        },
+        {
+          "title": "Usar un conjunto coherente",
+          "detail": "Las herramientas relacionadas comparten una identidad de producto y una navegación común, ayudando al visitante a moverse entre tareas de audio dentro de un entorno reconocible."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "Sitio y plugin en WordPress",
+          "detail": "WordPress aporta la base del sitio, integrando la suite de audio mediante su arquitectura de plugins."
+        },
+        {
+          "title": "Interfaz en React",
+          "detail": "El plugin sirve una interfaz basada en React para las herramientas interactivas de audio. Las pantallas modulares por componentes mantienen una disposición consistente entre operaciones."
+        },
+        {
+          "title": "Flujos en JavaScript",
+          "detail": "JavaScript conecta la operación seleccionada, la carga del archivo y el estado de la interfaz. Las páginas públicas explican el propósito de cada herramienta antes de procesar un archivo."
+        }
+      ],
+      "value": [
+        "Hacer accesibles operaciones especializadas de audio para creadores y usuarios cotidianos.",
+        "Agrupar flujos relacionados en un producto coherente en lugar de páginas sueltas desconectadas.",
+        "Ayudar al visitante a identificar el formato y la operación correctos antes de empezar."
+      ]
+    },
+    "speedtest": {
+      "category": "Diagnóstico de red · Aplicación web",
+      "description": "Una experiencia de velocidad de internet y diagnóstico de conexión construida en torno a la claridad.",
+      "problem": "Presentar mediciones técnicas de conexión de forma que cualquier persona pueda interpretarlas.",
+      "process": "Las mediciones de descarga, subida y latencia conviven con el historial de pruebas y las herramientas de diagnóstico.",
+      "decisions": "Un botón de prueba protagonista, una jerarquía legible de métricas y orientación práctica dotan de propósito a la interfaz.",
+      "results": "Una experiencia digital publicada que reúne la propuesta, el contenido y los recorridos clave de usuario de la organización. Explora el proyecto en vivo para ver el diseño en contexto.",
+      "technologyNote": "Un tema a medida de WordPress y una interfaz en JavaScript presentan mediciones procedentes de la red de Cloudflare.",
+      "purpose": "Ayudar a las personas a entender su conexión a internet mostrando mediciones de descarga, subida y latencia junto con herramientas prácticas de diagnóstico y orientación.",
+      "audience": "Usuarios domésticos, trabajadores remotos y personas que investigan incidencias de navegación, streaming, carga o tiempo de respuesta.",
+      "experience": [
+        {
+          "title": "Dar a la prueba un punto de partida claro",
+          "detail": "Una acción principal destacada acompaña a una jerarquía legible de métricas. Las etiquetas vinculan términos técnicos con actividades cotidianas como descargas, llamadas y tiempo de respuesta."
+        },
+        {
+          "title": "Hacer interpretables las mediciones",
+          "detail": "Descarga, subida y ping aparecen separados en lugar de ocultarse tras una única puntuación opaca. La guía complementaria explica cómo preparar una medición más útil."
+        },
+        {
+          "title": "Ofrecer una vía hacia el diagnóstico",
+          "detail": "El historial y las herramientas de diagnóstico amplían la experiencia más allá de una lectura puntual. La vista de herramientas ofrece una interfaz enfocada para analizar el comportamiento de la conexión."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "Tema a medida de WordPress",
+          "detail": "El sitio se sirve mediante un tema dedicado de WordPress, manteniendo la interfaz de medición de marca diferenciada de una plantilla editorial genérica."
+        },
+        {
+          "title": "Interfaz de medición en JavaScript",
+          "detail": "JavaScript gestiona la interfaz de prueba, las métricas mostradas y las vistas de apoyo, presentando la información técnica como una experiencia de producto usable."
+        },
+        {
+          "title": "Red de Cloudflare",
+          "detail": "La interfaz pública identifica la red de Cloudflare como destino de medición. Las lecturas describen la conexión y el navegador en el momento de la prueba, y no una velocidad de servicio garantizada."
+        }
+      ],
+      "value": [
+        "Traducir mediciones técnicas en datos legibles de descarga, subida y latencia.",
+        "Ayudar a los usuarios a decidir qué revisar a continuación mediante orientación práctica.",
+        "Construir un destino de marca útil capaz de sostener visitas recurrentes."
+      ]
+    },
+    "abridge-consulting": {
+      "category": "Consultoría de RR. HH. · Sitio corporativo",
+      "description": "Un sitio web centrado en los servicios para consultoría de talento, RR. HH. y crecimiento organizacional.",
+      "problem": "Hacer que la experiencia y los servicios de una firma consultora sean fáciles de explorar.",
+      "process": "La información corporativa, las soluciones de RR. HH., la formación y el desarrollo guían al visitante hacia una conversación.",
+      "decisions": "Una tipografía contundente y un contenido de servicios claramente separado crean una presentación directa orientada al negocio.",
+      "results": "Una experiencia digital publicada que reúne la propuesta, el contenido y los recorridos clave de usuario de la organización. Explora el proyecto en vivo para ver el diseño en contexto.",
+      "technologyNote": "WordPress y Elementor proporcionan una base autogestionable para presentar los servicios.",
+      "purpose": "Presentar con claridad la experiencia y los servicios de una consultora de RR. HH., brindando a las organizaciones un punto de partida sólido para conversaciones sobre talento, selección y desarrollo.",
+      "audience": "Directivos de empresas, equipos de RR. HH. y organizaciones que buscan apoyo en selección, gestión de personas o desarrollo de equipos.",
+      "experience": [
+        {
+          "title": "Establecer qué ofrece la empresa",
+          "detail": "La presentación inicial sitúa las soluciones de RR. HH. como mensaje central. Una tipografía sólida y una jerarquía organizada de servicios permiten captar de inmediato el ámbito de especialización de la firma."
+        },
+        {
+          "title": "Explorar los servicios en contexto",
+          "detail": "Una página dedicada agrupa la oferta consultora en áreas bien definidas. Los visitantes pueden vincular una necesidad de equipo con el apoyo correspondiente sin depender de una descripción genérica."
+        },
+        {
+          "title": "Facilitar el contacto",
+          "detail": "La información corporativa, el detalle de servicios y los enlaces de consulta trazan un camino directo desde la exploración inicial hasta una conversación con el equipo consultor."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "Gestión de contenidos en WordPress",
+          "detail": "WordPress ofrece la base de gestión de contenidos para páginas corporativas, información de servicios y artículos."
+        },
+        {
+          "title": "Composición de páginas con Elementor",
+          "detail": "Elementor se utiliza para la maquetación y presentación de páginas, facilitando la actualización visual de los contenidos estructurados de marketing."
+        },
+        {
+          "title": "Mejoras en JavaScript",
+          "detail": "Los scripts front-end respaldan la presentación interactiva y los componentes del sitio, manteniendo el foco en una web corporativa legible y fácil de navegar."
+        }
+      ],
+      "value": [
+        "Presentar la experiencia en RR. HH. mediante una presencia corporativa sólida y organizada.",
+        "Conectar los retos de talento con los servicios de consultoría pertinentes.",
+        "Crear una vía clara de consulta para organizaciones que evalúan un socio consultor."
+      ]
+    },
+    "kingdom-alliance": {
+      "category": "Comunidad · Plataforma de emparejamiento",
+      "description": "Una plataforma centrada en la fe para conexiones intencionales y emparejamiento cristiano.",
+      "problem": "Explicar el propósito de una plataforma de relaciones y guiar a los visitantes hacia su proceso de membresía.",
+      "process": "La experiencia pública presenta perfiles, intereses y flujos de conexión junto con ayuda e incorporación.",
+      "decisions": "Imágenes editoriales cálidas y una explicación clara del recorrido establecen un tono sereno y acogedor.",
+      "results": "Una experiencia digital publicada que reúne la propuesta, el contenido y los recorridos clave de usuario de la organización. Explora el proyecto en vivo para ver el diseño en contexto.",
+      "technologyNote": "React y Vite dan soporte a la interfaz de la aplicación, con servicios de Firebase y Tailwind CSS en el stack confirmado del proyecto.",
+      "purpose": "Presentar una plataforma de emparejamiento basada en la fe y explicar cómo las personas pueden pasar de conocer sus valores a un proceso intencional de membresía y conexión.",
+      "audience": "Solteros cristianos que valoran una plataforma de relaciones construida en torno a una fe compartida y conexiones intencionales.",
+      "experience": [
+        {
+          "title": "Explicar el propósito antes del registro",
+          "detail": "El sitio público presenta el enfoque guiado por la fe y el contexto comunitario de la plataforma antes de invitar a hacerse miembro, dando criterios claros para decidir si el servicio encaja con sus expectativas."
+        },
+        {
+          "title": "Hacer comprensible el recorrido",
+          "detail": "La experiencia explica los perfiles, intereses y conexiones en etapas claras, permitiendo entender el modelo de participación antes de crear una cuenta."
+        },
+        {
+          "title": "Mantener la ayuda cerca de la decisión",
+          "detail": "Las páginas de Acerca de, preguntas frecuentes y contacto respaldan la incorporación, permitiendo explorar el servicio sin tener que acceder antes a una zona autenticada."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "React y Vite",
+          "detail": "React sustenta la interfaz de la aplicación basada en componentes, mientras Vite aporta las herramientas de desarrollo y compilación confirmadas en el manifiesto del proyecto."
+        },
+        {
+          "title": "Servicios de Firebase",
+          "detail": "Firebase forma parte del stack confirmado de la aplicación para los servicios conectados de la plataforma, integrando la capa de servicios junto a la interfaz por componentes."
+        },
+        {
+          "title": "Tailwind CSS",
+          "detail": "Tailwind CSS respalda el estilo de la interfaz y el sistema de diseño adaptable, asegurando un lenguaje visual coherente en todas las pantallas del producto."
+        }
+      ],
+      "value": [
+        "Comunicar el propósito basado en la fe de la plataforma antes de solicitar el registro.",
+        "Explicar los pasos de membresía y conexión para que cada persona sepa qué esperar.",
+        "Integrar incorporación, ayuda e información comunitaria en una experiencia coherente."
+      ]
+    }
+  }
+}

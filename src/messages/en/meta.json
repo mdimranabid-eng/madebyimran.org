@@ -1,0 +1,70 @@
+{
+  "siteTitle": "made by imran — Film & Digital",
+  "siteDescription": "Independent filmmaker and digital designer. Stories you feel. Experiences you use.",
+  "siteOgTitle": "made by imran — I tell stories. I build experiences.",
+  "home": {
+    "title": "made by imran — Filmmaker, Website & Mobile App Developer",
+    "description": "Independent filmmaker, website developer and iOS/Android mobile app developer crafting high-end films, websites and mobile applications.",
+    "ogTitle": "made by imran — Film, Websites & Mobile Apps"
+  },
+  "film": {
+    "title": "Film — Cinematography, Direction & Post-Production",
+    "description": "Imran — cinematographer, director and video editor. Corporate films, UNESCO geopark documentaries, industrial showcases, CSR events and short films across Saudi Arabia, the GCC and India.",
+    "ogTitle": "Film — Cinematography & Post-Production | Made by Imran"
+  },
+  "cinematography": {
+    "title": "Cinematography — Corporate, Industrial & Documentary",
+    "description": "Cinematography and direction by Imran — corporate profiles, industrial facilities, UNESCO geopark documentaries, narrative short films and live events across Saudi Arabia, the GCC and India.",
+    "ogTitle": "Cinematography | Made by Imran"
+  },
+  "postProduction": {
+    "title": "Post-Production — Video Editing, Colour & Sound",
+    "description": "Post-production by Imran — video editing, scope-accurate colour grading, dialogue & sound mix, bilingual subtitles and motion graphics across a transparent ten-stage workflow.",
+    "ogTitle": "Post-Production & Video Editing Process | Made by Imran"
+  },
+  "filmProject": {
+    "titleSuffix": "Film",
+    "brandSuffix": "Made by Imran",
+    "notFound": "Film not found"
+  },
+  "digital": {
+    "title": "Website Design & Development",
+    "description": "Custom websites, interactive web applications and digital brand homes engineered for speed, motion and conversion. Explore six live platforms.",
+    "ogTitle": "Website Design & Development — Made by Imran"
+  },
+  "letsTalk": {
+    "title": "Let’s Talk — Website Design & Development",
+    "description": "Start a website design or custom web application project with Imran. Interactive brief builder and direct studio contact — personal reply within 24 hours.",
+    "ogTitle": "Let’s Talk — Website Studio | Made by Imran"
+  },
+  "mobileApps": {
+    "title": "Mobile Apps — Freelance iOS & Android Developer",
+    "description": "Freelance iOS & Android mobile app developer — native Swift, Kotlin, Flutter and React Native apps designed, engineered and launched to the App Store and Google Play.",
+    "ogTitle": "Mobile Apps — iOS & Android Development | Made by Imran"
+  },
+  "ios": {
+    "title": "iOS App Development — Swift & SwiftUI",
+    "description": "Native iOS app development for iPhone and iPad using Swift and SwiftUI — crafted to Apple Human Interface Guidelines, tested on real hardware and launched on the App Store.",
+    "ogTitle": "iOS App Development | Made by Imran"
+  },
+  "android": {
+    "title": "Android App Development — Kotlin & Jetpack Compose",
+    "description": "Native Android app development using Kotlin, Jetpack Compose and Material Design 3 — tuned for every screen size, tested on real hardware and published on Google Play.",
+    "ogTitle": "Android App Development | Made by Imran"
+  },
+  "process": {
+    "title": "App Development Process — Idea to App Store",
+    "description": "A transparent 9-step mobile app design and engineering process — from discovery call and wireframes to weekly TestFlight builds, App Store / Google Play launch and ongoing care.",
+    "ogTitle": "Mobile App Process | Made by Imran"
+  },
+  "about": {
+    "title": "About Me — Filmmaker, Website & Mobile App Creator",
+    "description": "I’m Imran — an independent filmmaker, cinematographer, website architect and iOS/Android mobile app developer working across Saudi Arabia, the GCC, India and worldwide.",
+    "ogTitle": "About Me | Made by Imran"
+  },
+  "contact": {
+    "title": "Contact — Start a Project",
+    "description": "Start an iOS, Android, film or web project with Imran. Send an enquiry directly or reach out via email — replies within 24 hours.",
+    "ogTitle": "Contact | Made by Imran"
+  }
+}

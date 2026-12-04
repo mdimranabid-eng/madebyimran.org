@@ -2,8 +2,10 @@
 
 import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useTranslations } from "next-intl";
 import { TransitionLink } from "@/components/navigation";
 import { VxBezel, VxButton } from "./vanguard-chrome";
+import { categoryKeys } from "@/lib/film-i18n";
 import {
   filmCategories,
   filmProjects,
@@ -31,6 +33,7 @@ function useReducedMotion() {
 }
 
 const CLIP_SECONDS = 7;
+
 
 export function VxReel() {
   const clips = reelClips.map((clip) => {
@@ -126,10 +129,14 @@ export function VxReel() {
 
 /** Self-contained Hero Background + Interactive HUD Bar */
 export function VxHeroStage({ children }: { children: React.ReactNode }) {
+  const t = useTranslations("film.reel");
+  const tProjects = useTranslations("filmProjects");
+  const clipLabels = tProjects.raw("clipLabels") as string[];
   const clips = reelClips.map((clip) => {
     const project = getProject(clip.slug)!;
     return {
       ...clip,
+      label: clipLabels[reelClips.indexOf(clip)] ?? clip.label,
       src: previewUrl(project.video, clip.at, CLIP_SECONDS, 1600),
       poster: posterUrl(project.video, clip.at, 1600),
     };
@@ -221,7 +228,10 @@ export function VxHeroStage({ children }: { children: React.ReactNode }) {
           <div className="vx-reel__now">
             <span className="vx-rec" aria-hidden="true" />
             <span>
-              Reel 0{index + 1}/0{clips.length} ·
+              {t("counter", {
+                index: `0${index + 1}`,
+                total: `0${clips.length}`,
+              })}
             </span>
             <strong>{clips[index].label}</strong>
           </div>
@@ -229,13 +239,13 @@ export function VxHeroStage({ children }: { children: React.ReactNode }) {
           <div
             className="vx-reel__ticks"
             role="group"
-            aria-label="Select showreel clip"
+            aria-label={t("select")}
           >
             {clips.map((clip, i) => (
               <button
                 key={clip.slug + i}
                 type="button"
-                aria-label={`Play clip: ${clip.label}`}
+                aria-label={t("playClip", { label: clip.label })}
                 aria-current={i === index ? "true" : undefined}
                 className={i === index && activePlaying ? "is-running" : ""}
                 style={{ "--d": `${CLIP_SECONDS}s` } as React.CSSProperties}
@@ -250,7 +260,7 @@ export function VxHeroStage({ children }: { children: React.ReactNode }) {
             type="button"
             className="vx-reel__toggle"
             onClick={() => setPlaying((value) => !value)}
-            aria-label={activePlaying ? "Pause showreel" : "Play showreel"}
+            aria-label={activePlaying ? t("pause") : t("play")}
           >
             {activePlaying ? (
               <svg
@@ -285,8 +295,19 @@ export function VxFeaturedProduction({
   project: FilmProject;
   index: number;
 }) {
+  const t = useTranslations("film.workIndex");
+  const tProjects = useTranslations("filmProjects");
   const videoRef = useRef<HTMLVideoElement>(null);
   const [active, setActive] = useState(false);
+
+  const title = tProjects(`projects.${project.slug}.title`) as string;
+  const logline = tProjects(`projects.${project.slug}.logline`);
+  const firstAbout = (
+    (tProjects.raw(`projects.${project.slug}.about`) as string[]) ?? []
+  )[0];
+  const role = tProjects(`projects.${project.slug}.role`);
+  const category = t(`categories.${categoryKeys[project.category]}`);
+  const location = tProjects(`projects.${project.slug}.location`);
 
   const start = () => {
     if (prefersReduced() || !window.matchMedia("(hover: hover)").matches) return;
@@ -309,7 +330,7 @@ export function VxFeaturedProduction({
           <TransitionLink
             href={`/film/${project.slug}`}
             className="vx-feature__media"
-            aria-label={`Watch ${project.title}`}
+            aria-label={t("playAria", { title })}
             onPointerEnter={start}
             onPointerLeave={stop}
             onFocus={start}
@@ -317,7 +338,7 @@ export function VxFeaturedProduction({
           >
             <Image
               src={posterUrl(project.video, project.posterAt, 1600)}
-              alt={`Still from ${project.title}`}
+              alt={t("stillFrom", { title })}
               fill
               unoptimized
               sizes="(max-width: 1080px) 100vw, 58vw"
@@ -346,15 +367,15 @@ export function VxFeaturedProduction({
 
         <div className="vx-feature__text">
           <span className="vx-feature__no">
-            0{index + 1} · {project.category} · {project.location}
+            0{index + 1} · {category} · {location}
           </span>
-          <h3>{project.title}</h3>
-          <p className="vx-body">{project.logline}</p>
-          <p className="vx-body">{project.aboutClient[0]}</p>
-          <p className="vx-feature__role">{project.role}</p>
+          <h3>{title}</h3>
+          <p className="vx-body">{logline}</p>
+          <p className="vx-body">{firstAbout}</p>
+          <p className="vx-feature__role">{role}</p>
           <div>
             <VxButton href={`/film/${project.slug}`} variant="ghost">
-              Watch full film
+              {t("watchFull")}
             </VxButton>
           </div>
         </div>
@@ -370,8 +391,17 @@ export function VxProjectCard({
   project: FilmProject;
   index?: number;
 }) {
+  const t = useTranslations("film.workIndex");
+  const tProjects = useTranslations("filmProjects");
   const video = useRef<HTMLVideoElement>(null);
   const [active, setActive] = useState(false);
+
+  const title = tProjects(`projects.${project.slug}.title`) as string;
+  const logline = tProjects(`projects.${project.slug}.logline`);
+  const client = (tProjects(`projects.${project.slug}.client`) as string).split(
+    " (",
+  )[0];
+  const category = t(`categories.${categoryKeys[project.category]}`);
 
   const start = () => {
     if (prefersReduced() || !window.matchMedia("(hover: hover)").matches) return;
@@ -402,7 +432,7 @@ export function VxProjectCard({
           <div className="vx-project__media">
             <Image
               src={posterUrl(project.video, project.posterAt, 1000)}
-              alt={`Still from ${project.title}`}
+              alt={t("stillFrom", { title })}
               fill
               unoptimized
               sizes="(max-width: 768px) 100vw, (max-width: 1080px) 50vw, 33vw"
@@ -434,13 +464,13 @@ export function VxProjectCard({
 
           <div className="vx-project__info">
             <div className="vx-project__meta">
-              <span>{project.category}</span>
-              <span>{project.client.split(" (")[0]}</span>
+              <span>{category}</span>
+              <span>{client}</span>
             </div>
-            <h3>{project.title}</h3>
-            <span className="vx-project__log">{project.logline}</span>
+            <h3>{title}</h3>
+            <span className="vx-project__log">{logline}</span>
             <span className="vx-project__go">
-              <span>Watch film &amp; breakdown</span>
+              <span>{t("watchBreakdown")}</span>
               <i>↗</i>
             </span>
           </div>
@@ -451,6 +481,7 @@ export function VxProjectCard({
 }
 
 export function VxWorkIndex() {
+  const t = useTranslations("film.workIndex");
   const [filter, setFilter] = useState<"All" | FilmCategory>("All");
   const list = filmProjects.filter(
     (project) => filter === "All" || project.category === filter,
@@ -461,7 +492,7 @@ export function VxWorkIndex() {
       <div
         className="vx-filters"
         role="group"
-        aria-label="Filter films by category"
+        aria-label={t("filtersAria")}
       >
         {(["All", ...filmCategories] as const).map((category) => {
           const count =
@@ -475,7 +506,11 @@ export function VxWorkIndex() {
               aria-pressed={filter === category}
               onClick={() => setFilter(category)}
             >
-              <span>{category === "All" ? "All productions" : category}</span>
+              <span>
+                {category === "All"
+                  ? t("all")
+                  : t(`categories.${categoryKeys[category]}`)}
+              </span>
               <sup>{count}</sup>
             </button>
           );
@@ -483,7 +518,7 @@ export function VxWorkIndex() {
       </div>
 
       <p className="sr-only" role="status">
-        {list.length} films shown
+        {t("filmsShown", { count: list.length })}
       </p>
 
       <div className="vx-work-grid">
@@ -494,3 +529,4 @@ export function VxWorkIndex() {
     </>
   );
 }
+

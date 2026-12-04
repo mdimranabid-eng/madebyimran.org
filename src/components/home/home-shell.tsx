@@ -1,186 +1,125 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { useTranslations } from "next-intl";
 import { TransitionLink } from "@/components/navigation";
+import { LanguageSwitcher } from "@/components/language-switcher";
 import { content } from "@/content/portfolio";
 import { clientNames, posterUrl, previewUrl } from "@/content/film-work";
 import { AmbientField, type WorldTone } from "./ambient-field";
 import "./home.css";
 
 const navItems = [
-  { href: "/film", label: "Film" },
-  { href: "/digital", label: "Websites" },
-  { href: "/mobile-apps", label: "Mobile Apps" },
-  { href: "/about", label: "About" },
-];
+  { href: "/film", key: "film" },
+  { href: "/digital", key: "web" },
+  { href: "/mobile-apps", key: "mobile" },
+  { href: "/about", key: "about" },
+] as const;
 
-const portals = [
-  {
-    id: "film" as const,
-    no: "01",
-    tag: "Cinematography · Directing · Editing",
-    title: "Film & Documentary",
-    summary:
-      "Corporate profiles, UNESCO geopark documentaries, industrial automation films, CSR events and studio-grade post-production.",
-    metric: "12 Productions · 9 Organisations",
-    href: "/film",
-    cta: "Enter Film Studio",
+const TAB_ORDER = ["film", "web", "mobile"] as const;
+type TabId = (typeof TAB_ORDER)[number];
+
+type PortalCopy = {
+  tag: string;
+  title: string;
+  summary: string;
+  metric: string;
+  cta: string;
+  alt: string;
+};
+
+const portalMedia: Record<
+  TabId,
+  { image: string; previewVideo: string; unoptimized: boolean }
+> = {
+  film: {
     image: "/images/home/film-showcase.jpg",
-    previewVideo: previewUrl("v1795714288/Thandiq_and_Salma_V3_Opic", 70, 6, 960),
+    previewVideo: previewUrl(
+      "v1795714288/Thandiq_and_Salma_V3_Opic",
+      70,
+      6,
+      960,
+    ),
     unoptimized: false,
-    alt: "Director viewfinder and 35mm cinema showcase of Salma and Thadiq Geopark films",
   },
-  {
-    id: "web" as const,
-    no: "02",
-    tag: "UI/UX · Full-Stack · Motion",
-    title: "Website Development",
-    summary:
-      "Custom websites, interactive web applications and digital brand homes engineered for clarity, speed and conversion.",
-    metric: "6 Live Platforms · Custom Code",
-    href: "/digital",
-    cta: "Explore Websites",
+  web: {
     image: "/images/home/web-showcase.jpg",
     previewVideo: "",
     unoptimized: false,
-    alt: "Layered browser showcase of Polymarph, AudioForge and The Kingdom Alliances live websites",
   },
-  {
-    id: "mobile" as const,
-    no: "03",
-    tag: "iOS · Android · Store Launch",
-    title: "Mobile App Development",
-    summary:
-      "Native Swift & Kotlin or cross-platform Flutter & React Native apps designed for thumb-first speed and shipped to both stores.",
-    metric: "iOS & Android · Idea to Store",
-    href: "/mobile-apps",
-    cta: "Explore Mobile Apps",
+  mobile: {
     image: "/images/home/mobile-showcase.jpg",
     previewVideo: "",
     unoptimized: false,
-    alt: "Three in-house iOS and Android app screens — commerce catalogue, wallet overview and health tracker — running on device frames",
-  },
-];
-
-const spotlights = {
-  film: {
-    eyebrow: "Cinematography & Post-production",
-    title: "Stories captured with cinema discipline.",
-    copy: "From KFUPM scientific expeditions at Salma Geopark and 4K 59.94p industrial showcases for SABIC to flagship profiles for Shapoorji Pallonji — handled from pre-production to colour grade and final mix.",
-    href: "/film",
-    cta: "Watch all 12 films",
-    secondaryHref: "/film/post-production",
-    secondaryCta: "10-stage editing workflow",
-    cards: [
-      {
-        title: "Salma Geopark — KFUPM Edition",
-        meta: "UNESCO Global Geopark · Documentary",
-        image: posterUrl("v1795714286/KFUPM_SALMA_Educational_Video_KFUPM_Edition_1", 6, 1000),
-        href: "/film/salma-geopark-kfupm",
-        unoptimized: true,
-      },
-      {
-        title: "Shapoorji Pallonji — CAFM System",
-        meta: "Corporate & Technology Explainer",
-        image: posterUrl("v1795714294/Shapoorji_Pallonji_CAFM_FIN_NW", 42, 1000),
-        href: "/film/shapoorji-cafm",
-        unoptimized: true,
-      },
-      {
-        title: "SABIC — Parking Automation",
-        meta: "4K 59.94p Industrial Showcase",
-        image: posterUrl("v1795714248/Sabic_Parking_4k_59_fps_UHD", 31, 1000),
-        href: "/film/sabic-parking-automation",
-        unoptimized: true,
-      },
-    ],
-  },
-  web: {
-    eyebrow: "Websites & Digital Platforms",
-    title: "Digital homes engineered to convert.",
-    copy: "Purpose-built websites and browser-based applications — from creative studio flagships and consulting practices to high-utility React tools and community platforms.",
-    href: "/digital",
-    cta: "Explore digital studio",
-    secondaryHref: "/digital/lets-talk",
-    secondaryCta: "Plan a website",
-    cards: [
-      {
-        title: "Polymarph Media Studio",
-        meta: "WordPress · Custom Theme · GSAP",
-        image: "/images/work/polymarph.webp",
-        href: "/digital",
-        unoptimized: false,
-      },
-      {
-        title: "The Kingdom Alliances",
-        meta: "React · Vite · Firebase · Tailwind",
-        image: "/images/work/kingdom-alliance.webp",
-        href: "/digital",
-        unoptimized: false,
-      },
-      {
-        title: "AudioForge & Utilities Online",
-        meta: "React · Web Applications",
-        image: "/images/work/audioforge.webp",
-        href: "/digital",
-        unoptimized: false,
-      },
-    ],
-  },
-  mobile: {
-    eyebrow: "iOS & Android Engineering",
-    title: "Apps people keep on their home screen.",
-    copy: "Native Swift/SwiftUI and Kotlin/Jetpack Compose or cross-platform Flutter & React Native — built in weekly TestFlight and Play Console sprints from first wireframe to store approval.",
-    href: "/mobile-apps",
-    cta: "Explore mobile apps",
-    secondaryHref: "/mobile-apps/process",
-    secondaryCta: "9-step app process",
-    cards: [
-      {
-        title: "Native iOS Development",
-        meta: "Swift · SwiftUI · Face ID · Apple Pay",
-        image: "/images/mobile/ios-device.jpg",
-        href: "/mobile-apps/ios",
-        unoptimized: false,
-      },
-      {
-        title: "Native Android Development",
-        meta: "Kotlin · Jetpack Compose · Material 3",
-        image: "/images/mobile/android-device.jpg",
-        href: "/mobile-apps/android",
-        unoptimized: false,
-      },
-      {
-        title: "Design Systems & Architecture",
-        meta: "Prototypes · Weekly Builds · Store Launch",
-        image: "/images/mobile/design-workspace.jpg",
-        href: "/mobile-apps/process",
-        unoptimized: false,
-      },
-    ],
   },
 };
 
-const edgePoints = [
-  {
-    no: "01",
-    title: "Unified brand language",
-    detail:
-      "When your launch film, website and mobile app are shaped by the same eye, every touchpoint speaks with one unmistakable level of polish.",
-  },
-  {
-    no: "02",
-    title: "Direct to the maker",
-    detail:
-      "No account managers or agency layers. You talk directly with the person framing the shot, designing the UI and writing the production code.",
-  },
-  {
-    no: "03",
-    title: "Built for real outcomes",
-    detail:
-      "From executive tenders in Saudi Arabia and the GCC to global software launches, every deliverable is engineered to earn trust and hold attention.",
-  },
-];
+const spotHrefs: Record<TabId, { href: string; secondaryHref: string }> = {
+  film: { href: "/film", secondaryHref: "/film/post-production" },
+  web: { href: "/digital", secondaryHref: "/digital/lets-talk" },
+  mobile: { href: "/mobile-apps", secondaryHref: "/mobile-apps/process" },
+};
+
+const spotCardMedia: Record<
+  TabId,
+  { image: string; href: string; unoptimized: boolean }[]
+> = {
+  film: [
+    {
+      image: posterUrl(
+        "v1795714286/KFUPM_SALMA_Educational_Video_KFUPM_Edition_1",
+        6,
+        1000,
+      ),
+      href: "/film/salma-geopark-kfupm",
+      unoptimized: true,
+    },
+    {
+      image: posterUrl("v1795714294/Shapoorji_Pallonji_CAFM_FIN_NW", 42, 1000),
+      href: "/film/shapoorji-cafm",
+      unoptimized: true,
+    },
+    {
+      image: posterUrl("v1795714248/Sabic_Parking_4k_59_fps_UHD", 31, 1000),
+      href: "/film/sabic-parking-automation",
+      unoptimized: true,
+    },
+  ],
+  web: [
+    {
+      image: "/images/work/polymarph.webp",
+      href: "/digital",
+      unoptimized: false,
+    },
+    {
+      image: "/images/work/kingdom-alliance.webp",
+      href: "/digital",
+      unoptimized: false,
+    },
+    {
+      image: "/images/work/audioforge.webp",
+      href: "/digital",
+      unoptimized: false,
+    },
+  ],
+  mobile: [
+    {
+      image: "/images/mobile/ios-device.jpg",
+      href: "/mobile-apps/ios",
+      unoptimized: false,
+    },
+    {
+      image: "/images/mobile/android-device.jpg",
+      href: "/mobile-apps/android",
+      unoptimized: false,
+    },
+    {
+      image: "/images/mobile/design-workspace.jpg",
+      href: "/mobile-apps/process",
+      unoptimized: false,
+    },
+  ],
+};
 
 const marqueeClients = [
   ...clientNames,
@@ -197,9 +136,18 @@ function ArrowIcon() {
   );
 }
 
-const TAB_ORDER = ["film", "web", "mobile"] as const;
+type SpotCopy = {
+  eyebrow: string;
+  title: string;
+  copy: string;
+  cta: string;
+  secondaryCta: string;
+};
+type CardCopy = { title: string; meta: string };
 
 export function HomeLanding() {
+  const t = useTranslations("home");
+  const tc = useTranslations("common");
   const [tone, setTone] = useState<WorldTone>("neutral");
   const [tab, setTab] = useState<"film" | "web" | "mobile">("film");
   const [spotPaused, setSpotPaused] = useState(false);
@@ -279,14 +227,36 @@ export function HomeLanding() {
     setFilmHovered(false);
   };
 
-  const activeSpot = spotlights[tab];
+  const activeSpot = {
+    ...spotHrefs[tab],
+    ...(t.raw(`spotlight.${tab}`) as SpotCopy),
+    cards: (t.raw(`spotlight.cards.${tab}`) as CardCopy[]).map(
+      (card, index) => ({ ...card, ...spotCardMedia[tab][index] }),
+    ),
+  };
+  const spotTabs = t.raw("spotTabs") as string[];
+  const portals = TAB_ORDER.map((id, index) => ({
+    id,
+    no: `0${index + 1}`,
+    href: spotHrefs[id].href,
+    ...portalMedia[id],
+    ...(t.raw("portals") as PortalCopy[])[index],
+  }));
+  const edgePoints = t.raw("edge.points") as { title: string; detail: string }[];
+  const menuItems = [
+    ...navItems.map((item) => ({
+      href: item.href,
+      label: t(`nav.${item.key}`),
+    })),
+    { href: "/contact#contact-form", label: tc("nav.letsTalk") },
+  ];
 
   return (
     <div className={`hx hx--${tone}`}>
       {/* ---------- Floating Glass Header ---------- */}
       <header className={`hx-header ${scrolled ? "is-scrolled" : ""} ${menuOpen ? "is-open" : ""}`}>
         <div className="hx-header__bar">
-          <TransitionLink href="/" className="hx-brand" aria-label="Made by Imran. Home">
+          <TransitionLink href="/" className="hx-brand" aria-label={t("nav.homeAria")}>
             <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true" focusable="false">
               <path
                 d="M8 48V22h9v6c4-10 16-10 20 0 5-10 19-7 19 4v16h-9V34c0-7-10-7-10 0v14h-9V34c0-7-11-7-11 0v14Z"
@@ -300,27 +270,28 @@ export function HomeLanding() {
             </span>
           </TransitionLink>
 
-          <nav className="hx-nav" aria-label="Primary disciplines">
+          <nav className="hx-nav" aria-label={t("nav.primaryAria")}>
             {navItems.map((item) => (
               <TransitionLink key={item.href} href={item.href}>
-                {item.label}
+                {t(`nav.${item.key}`)}
               </TransitionLink>
             ))}
           </nav>
 
           <div className="hx-header__end">
             <TransitionLink href="/contact#contact-form" className="hx-btn hx-btn--solid hx-header__cta">
-              <span>Let’s Talk</span>
+              <span>{tc("nav.letsTalk")}</span>
               <i aria-hidden="true">
                 <ArrowIcon />
               </i>
             </TransitionLink>
+            <LanguageSwitcher />
             <button
               type="button"
               className="hx-burger"
               aria-expanded={menuOpen}
               aria-controls="hx-menu"
-              aria-label={menuOpen ? "Close menu" : "Open menu"}
+              aria-label={menuOpen ? t("nav.closeMenu") : t("nav.openMenu")}
               onClick={() => setMenuOpen((v) => !v)}
             >
               <span />
@@ -330,8 +301,8 @@ export function HomeLanding() {
         </div>
 
         <div id="hx-menu" className="hx-menu" hidden={!menuOpen}>
-          <nav aria-label="Mobile menu">
-            {[...navItems, { href: "/contact#contact-form", label: "Let’s Talk" }].map((item, i) => (
+          <nav aria-label={t("nav.mobileMenuAria")}>
+            {menuItems.map((item, i) => (
               <TransitionLink
                 key={item.href}
                 href={item.href}
@@ -359,26 +330,24 @@ export function HomeLanding() {
             <div className="hx-hero__top">
               <p className="hx-pill">
                 <i className="hx-dot" aria-hidden="true" />
-                Independent Creator · Saudi Arabia, GCC &amp; Worldwide
+                {t("hero.pill")}
               </p>
               <h1 id="hx-hero-title" className="hx-display" data-entry-heading>
-                I make <em>films</em>, build <em>websites</em> &amp; develop <em>mobile apps.</em>
+                {t.rich("hero.title", {
+                  em: (chunks: React.ReactNode) => <em>{chunks}</em>,
+                })}
               </h1>
               <div className="hx-hero__subrow">
-                <p className="hx-lede">
-                  Three distinct crafts, one obsessive standard. Whether behind a cinema camera,
-                  architecting a flagship website, or shipping a native iOS &amp; Android app — I
-                  turn ambitious ideas into work people remember.
-                </p>
+                <p className="hx-lede">{t("hero.lede")}</p>
                 <div className="hx-hero__actions">
                   <TransitionLink href="/contact#contact-form" className="hx-btn hx-btn--solid">
-                    <span>Let’s Talk</span>
+                    <span>{tc("nav.letsTalk")}</span>
                     <i aria-hidden="true">
                       <ArrowIcon />
                     </i>
                   </TransitionLink>
                   <a href="#worlds" className="hx-btn hx-btn--ghost">
-                    <span>Explore selected work</span>
+                    <span>{t("hero.explore")}</span>
                     <i aria-hidden="true">
                       <ArrowIcon />
                     </i>
@@ -390,7 +359,7 @@ export function HomeLanding() {
             {/* 3-Discipline Interactive Portal Triptych */}
             <nav
               className="hx-triptych"
-              aria-label="Explore the three studios"
+              aria-label={t("portalsAria")}
               onPointerLeave={() => setTone("neutral")}
             >
               {portals.map((p) => (
@@ -452,7 +421,7 @@ export function HomeLanding() {
         </section>
 
         {/* ---------- 2. Trusted Organisations Marquee ---------- */}
-        <section className="hx-marquee" aria-label="Organisations and platforms built for">
+        <section className="hx-marquee" aria-label={t("marqueeLabel")}>
           <div className="hx-marquee__track">
             {[0, 1].map((k) => (
               <ul key={k} aria-hidden={k === 1 ? true : undefined}>
@@ -469,21 +438,17 @@ export function HomeLanding() {
           <header className="hx-section-head hx-section-head--split">
             <div>
               <p className="hx-kicker" data-reveal>
-                <span>01</span> Selected work across mediums
+                <span>01</span> {t("spotlight.kicker")}
               </p>
               <h2 id="spotlight-title" className="hx-h2" data-reveal>
-                Switch between <em>the three worlds</em>
+                {t.rich("spotlight.title", {
+                  em: (chunks: React.ReactNode) => <em>{chunks}</em>,
+                })}
               </h2>
             </div>
 
-            <div className="hx-tabs" role="tablist" aria-label="Filter showcase by discipline" data-reveal>
-              {(
-                [
-                  ["film", "Film & Cinema"],
-                  ["web", "Websites"],
-                  ["mobile", "Mobile Apps"],
-                ] as const
-              ).map(([key, label]) => (
+            <div className="hx-tabs" role="tablist" aria-label={t("spotlight.tabsAria")} data-reveal>
+              {TAB_ORDER.map((key, index) => (
                 <button
                   key={key}
                   type="button"
@@ -495,7 +460,7 @@ export function HomeLanding() {
                     setTone(key);
                   }}
                 >
-                  <span>{label}</span>
+                  <span>{spotTabs[index]}</span>
                 </button>
               ))}
             </div>
@@ -560,29 +525,29 @@ export function HomeLanding() {
           <header className="hx-section-head hx-section-head--split">
             <div>
               <p className="hx-kicker" data-reveal>
-                <span>02</span> The advantage
+                <span>02</span> {t("edge.kicker")}
               </p>
               <h2 id="edge-title" className="hx-h2" data-reveal>
-                Three crafts. <em>One accountable partner.</em>
+                {t.rich("edge.title", {
+                  em: (chunks: React.ReactNode) => <em>{chunks}</em>,
+                })}
               </h2>
             </div>
             <p className="hx-lede" data-reveal>
-              Most organisations hire a video agency, a web studio and an app freelancer who
-              never speak to each other. Working directly with one creator keeps your story,
-              visuals and engineering razor sharp across every screen.
+              {t("edge.lede")}
             </p>
           </header>
 
           <div className="hx-edge__grid">
             {edgePoints.map((pt, i) => (
               <article
-                key={pt.no}
+                key={pt.title}
                 className="hx-bezel"
                 style={{ "--i": i } as React.CSSProperties}
                 data-reveal
               >
                 <div className="hx-bezel__core hx-edge-card">
-                  <span>{pt.no}</span>
+                  <span>0{i + 1}</span>
                   <h3>{pt.title}</h3>
                   <p>{pt.detail}</p>
                 </div>
@@ -595,18 +560,19 @@ export function HomeLanding() {
         <section className="hx-closing" aria-labelledby="hx-close-title">
           <div className="hx-wrap hx-closing__inner">
             <p className="hx-kicker" data-reveal>
-              <span>03</span> Start a conversation
+              <span>03</span> {t("closing.kicker")}
             </p>
             <h2 id="hx-close-title" className="hx-display" data-reveal>
-              Ready to create something <em>unforgettable?</em>
+              {t.rich("closing.title", {
+                em: (chunks: React.ReactNode) => <em>{chunks}</em>,
+              })}
             </h2>
             <p className="hx-lede" data-reveal>
-              A flagship film, a custom website, a native mobile app — or all three working
-              together. Tell me what you are building and I will reply within 24 hours.
+              {t("closing.lede")}
             </p>
             <div className="hx-closing__cta" data-reveal>
               <TransitionLink href="/contact#contact-form" className="hx-btn hx-btn--solid">
-                <span>Let’s Talk</span>
+                <span>{tc("nav.letsTalk")}</span>
                 <i aria-hidden="true">
                   <ArrowIcon />
                 </i>
@@ -626,27 +592,27 @@ export function HomeLanding() {
       <footer className="hx-footer">
         <div className="hx-footer__top">
           <p className="hx-footer__big">
-            Film. Web. Mobile.
+            {t("footer.big")}
             <br />
-            <TransitionLink href="/contact#contact-form">Let’s Talk.</TransitionLink>
+            <TransitionLink href="/contact#contact-form">{t("footer.bigCta")}</TransitionLink>
           </p>
           <div className="hx-footer__cols">
             <div>
-              <h2>Studios</h2>
-              <TransitionLink href="/film">Film &amp; Documentary</TransitionLink>
-              <TransitionLink href="/digital">Website Development</TransitionLink>
-              <TransitionLink href="/mobile-apps">Mobile Apps</TransitionLink>
+              <h2>{t("footer.studios")}</h2>
+              <TransitionLink href="/film">{t("footer.colFilm")}</TransitionLink>
+              <TransitionLink href="/digital">{t("footer.colWeb")}</TransitionLink>
+              <TransitionLink href="/mobile-apps">{t("footer.colMobile")}</TransitionLink>
             </div>
             <div>
-              <h2>Deep Dives</h2>
-              <TransitionLink href="/film/cinematography">Cinematography</TransitionLink>
-              <TransitionLink href="/film/post-production">Editing Process</TransitionLink>
-              <TransitionLink href="/mobile-apps/process">App Process</TransitionLink>
+              <h2>{t("footer.deepDives")}</h2>
+              <TransitionLink href="/film/cinematography">{t("footer.colCinematography")}</TransitionLink>
+              <TransitionLink href="/film/post-production">{t("footer.colEditing")}</TransitionLink>
+              <TransitionLink href="/mobile-apps/process">{t("footer.colProcess")}</TransitionLink>
             </div>
             <div>
-              <h2>Connect</h2>
-              <TransitionLink href="/contact#contact-form">Let’s Talk</TransitionLink>
-              <TransitionLink href="/about">About</TransitionLink>
+              <h2>{t("footer.connect")}</h2>
+              <TransitionLink href="/contact#contact-form">{t("footer.colLetsTalk")}</TransitionLink>
+              <TransitionLink href="/about">{t("footer.colAbout")}</TransitionLink>
               <a href={`mailto:${content.email}`}>{content.email}</a>
             </div>
           </div>
@@ -655,7 +621,7 @@ export function HomeLanding() {
           <span>
             © {new Date().getFullYear()} {content.brand}
           </span>
-          <span>Filmmaker · Website Developer · Mobile App Developer</span>
+          <span>{t("footer.tagline")}</span>
         </div>
       </footer>
     </div>

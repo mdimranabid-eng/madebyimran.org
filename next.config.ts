@@ -1,4 +1,8 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
+
+const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
+
 const config: NextConfig = {
   allowedDevOrigins: ["127.0.0.1", "localhost"],
   poweredByHeader: false,
@@ -6,4 +10,5 @@ const config: NextConfig = {
   experimental: { cpus: 2 },
   images: { formats: ["image/avif", "image/webp"] },
 };
-export default config;
+
+export default withNextIntl(config);

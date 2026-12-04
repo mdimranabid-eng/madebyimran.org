@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "film": "Cinéma",
+    "web": "Sites web",
+    "mobile": "Apps mobiles",
+    "about": "À propos",
+    "homeAria": "Made by Imran. Accueil",
+    "primaryAria": "Disciplines principales",
+    "mobileMenuAria": "Menu mobile",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "hero": {
+    "pill": "Créateur indépendant · Arabie saoudite, CCG & Monde",
+    "title": "Je réalise des <em>films</em>, conçois des <em>sites web</em> et développe des <em>apps mobiles.</em>",
+    "lede": "Trois métiers distincts, une exigence obsessionnelle. Derrière une caméra cinéma, à l’architecture d’un site vitrine d’exception ou au lancement d’une application native iOS & Android — je transforme les idées ambitieuses en œuvres mémorables.",
+    "explore": "Explorer la sélection",
+    "exploreAria": "Explorer les sites web sélectionnés"
+  },
+  "portals": [
+    {
+      "tag": "Direction photo · Réalisation · Montage",
+      "title": "Cinéma & Documentaire",
+      "summary": "Films institutionnels, documentaires pour les géoparcs UNESCO, films d’automatisation industrielle, événements RSE et post-production de niveau studio.",
+      "metric": "12 productions · 9 organisations",
+      "cta": "Entrer dans le studio cinéma",
+      "alt": "Viseur de réalisateur et présentation cinéma 35 mm des films sur les géoparcs de Salma et Thadiq"
+    },
+    {
+      "tag": "UI/UX · Full-Stack · Motion",
+      "title": "Développement de sites web",
+      "summary": "Sites sur mesure, applications web interactives et vitrines digitales de marque pensés pour la clarté, la vitesse et la conversion.",
+      "metric": "6 plateformes en ligne · Code sur mesure",
+      "cta": "Explorer les sites web",
+      "alt": "Vitrines navigateur superposées des sites en ligne Polymarph, AudioForge et The Kingdom Alliances"
+    },
+    {
+      "tag": "iOS · Android · Lancement Store",
+      "title": "Développement d’apps mobiles",
+      "summary": "Applications natives Swift & Kotlin ou multiplateformes Flutter & React Native, pensées pour l’ergonomie au pouce et publiées sur les deux stores.",
+      "metric": "iOS & Android · De l’idée aux stores",
+      "cta": "Explorer les apps mobiles",
+      "alt": "Trois écrans d’applications iOS et Android maison — catalogue e-commerce, aperçu portefeuille et suivi santé — affichés sur appareils"
+    }
+  ],
+  "portalsAria": "Explorer les trois studios",
+  "marqueeLabel": "Organisations et plateformes accompagnées",
+  "spotlight": {
+    "kicker": "Sélection d’œuvres pluridisciplinaires",
+    "title": "Naviguez entre <em>les trois univers</em>",
+    "tabsAria": "Filtrer la vitrine par discipline",
+    "film": {
+      "eyebrow": "Direction photo & post-production",
+      "title": "Des récits captés avec la rigueur du cinéma.",
+      "copy": "Des expéditions scientifiques de KFUPM au géoparc de Salma et des vitrines industrielles en 4K 59,94p pour SABIC aux films phares de Shapoorji Pallonji — pris en charge de la pré-production à l’étalonnage et au mixage final.",
+      "cta": "Voir les 12 films",
+      "secondaryCta": "Workflow de montage en 10 étapes"
+    },
+    "web": {
+      "eyebrow": "Sites web & plateformes digitales",
+      "title": "Des maisons digitales conçues pour convertir.",
+      "copy": "Sites web et applications navigateur pensés sur mesure — des vitrines de studios créatifs et cabinets de conseil aux outils React spécialisés et plateformes communautaires.",
+      "cta": "Explorer le studio digital",
+      "secondaryCta": "Planifier un site web"
+    },
+    "mobile": {
+      "eyebrow": "Ingénierie iOS & Android",
+      "title": "Des apps que l’on garde sur son écran d’accueil.",
+      "copy": "Développement natif Swift/SwiftUI et Kotlin/Jetpack Compose ou multiplateforme Flutter & React Native — livré par sprints hebdomadaires sur TestFlight et Play Console, de la première maquette à la validation sur les stores.",
+      "cta": "Explorer les apps mobiles",
+      "secondaryCta": "Processus en 9 étapes"
+    },
+    "cards": {
+      "film": [
+        { "title": "Géoparc de Salma — Édition KFUPM", "meta": "Géoparc mondial UNESCO · Documentaire" },
+        { "title": "Shapoorji Pallonji — Système CAFM", "meta": "Film institutionnel & technologique" },
+        { "title": "SABIC — Automatisation du stationnement", "meta": "Vitrine industrielle 4K 59,94p" }
+      ],
+      "web": [
+        { "title": "Polymarph Media Studio", "meta": "WordPress · Thème sur mesure · GSAP" },
+        { "title": "The Kingdom Alliances", "meta": "React · Vite · Firebase · Tailwind" },
+        { "title": "AudioForge & Utilities Online", "meta": "React · Applications web" }
+      ],
+      "mobile": [
+        { "title": "Développement iOS natif", "meta": "Swift · SwiftUI · Face ID · Apple Pay" },
+        { "title": "Développement Android natif", "meta": "Kotlin · Jetpack Compose · Material 3" },
+        { "title": "Design Systems & Architecture", "meta": "Prototypes · Builds hebdomadaires · Lancement Store" }
+      ]
+    }
+  },
+  "spotTabs": ["Cinéma", "Sites web", "Apps mobiles"],
+  "edge": {
+    "kicker": "L’avantage décisif",
+    "title": "Trois savoir-faire. <em>Un seul partenaire responsable.</em>",
+    "lede": "La plupart des organisations mandatent une agence vidéo, un studio web et un freelance mobile qui ne dialoguent jamais. Collaborer en direct avec un créateur unique préserve la justesse de votre récit, de votre esthétique et de votre ingénierie sur chaque écran.",
+    "points": [
+      {
+        "title": "Langage de marque unifié",
+        "detail": "Lorsque votre film de lancement, votre site web et votre application mobile sont façonnés par le même regard, chaque point de contact exprime le même niveau de finition."
+      },
+      {
+        "title": "En direct avec le créateur",
+        "detail": "Aucun chargé de clientèle ni strate d’agence. Vous échangez directement avec la personne qui cadre l’image, dessine l’interface et écrit le code de production."
+      },
+      {
+        "title": "Conçu pour des résultats concrets",
+        "detail": "Des appels d’offres stratégiques en Arabie saoudite et dans le CCG aux lancements logiciels internationaux, chaque livrable est pensé pour inspirer confiance et capter l’attention."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Engager la conversation",
+    "title": "Prêt à créer quelque chose <em>d’inoubliable ?</em>",
+    "lede": "Un film phare, un site web sur mesure, une application mobile native — ou les trois réunis dans un même élan. Dites-moi ce que vous construisez et je vous répondrai sous 24 heures."
+  },
+  "footer": {
+    "big": "Cinéma. Web. Mobile.",
+    "bigCta": "Parlons-en.",
+    "studios": "Studios",
+    "deepDives": "Explorations",
+    "connect": "Contact",
+    "colFilm": "Cinéma & Documentaire",
+    "colWeb": "Développement web",
+    "colMobile": "Apps mobiles",
+    "colCinematography": "Direction photo",
+    "colEditing": "Processus de montage",
+    "colProcess": "Processus mobile",
+    "colLetsTalk": "Parlons-en",
+    "colAbout": "À propos",
+    "tagline": "Cinéaste · Développeur Web · Développeur d’applications mobiles"
+  }
+}

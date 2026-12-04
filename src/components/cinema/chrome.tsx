@@ -1,16 +1,19 @@
 "use client";
-import { usePathname } from "next/navigation";
+import { usePathname } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { TransitionLink } from "@/components/navigation";
+import { LanguageSwitcher } from "@/components/language-switcher";
 import { content } from "@/content/portfolio";
 import "./cinema.css";
 
 const links = [
-  { href: "/film#work", label: "Work", match: (p: string) => p === "/film" || /^\/film\/(?!cinematography|post-production)/.test(p) },
-  { href: "/film/cinematography", label: "Cinematography", match: (p: string) => p.startsWith("/film/cinematography") },
-  { href: "/film/post-production", label: "Post-production", match: (p: string) => p.startsWith("/film/post-production") },
-  { href: "/about", label: "About", match: (p: string) => p === "/about" },
-];
+  { href: "/film#work", key: "work", match: (p: string) => p === "/film" || /^\/film\/(?!cinematography|post-production)/.test(p) },
+  { href: "/film/cinematography", key: "cinematography", match: (p: string) => p.startsWith("/film/cinematography") },
+  { href: "/film/post-production", key: "postProduction", match: (p: string) => p.startsWith("/film/post-production") },
+  { href: "/about", key: "about", match: (p: string) => p === "/about" },
+] as const;
+
 
 function Arrow() {
   return (
@@ -43,6 +46,7 @@ export function CxButton({
 
 export function CxHeader() {
   const pathname = usePathname();
+  const t = useTranslations("film.chrome");
   const [openPath, setOpenPath] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
   const open = openPath === pathname;
@@ -72,7 +76,7 @@ export function CxHeader() {
   return (
     <header className={`cx-header ${scrolled ? "is-scrolled" : ""} ${open ? "is-open" : ""}`}>
       <div className="cx-header__bar">
-        <TransitionLink href="/" className="cx-brand" aria-label="Made by Imran. Home">
+        <TransitionLink href="/" className="cx-brand" aria-label={t("homeAria")}>
           <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true" focusable="false">
             <path
               d="M8 48V22h9v6c4-10 16-10 20 0 5-10 19-7 19 4v16h-9V34c0-7-10-7-10 0v14h-9V34c0-7-11-7-11 0v14Z"
@@ -85,23 +89,24 @@ export function CxHeader() {
             <b>.</b>
           </span>
         </TransitionLink>
-        <nav className="cx-nav" aria-label="Film">
+        <nav className="cx-nav" aria-label={t("filmNavAria")}>
           {links.map((l) => (
             <TransitionLink key={l.href} href={l.href} aria-current={l.match(pathname) ? "page" : undefined}>
-              {l.label}
+              {t(l.key)}
             </TransitionLink>
           ))}
         </nav>
         <div className="cx-header__end">
+          <LanguageSwitcher />
           <CxButton href="/about#contact" className="cx-header__cta">
-            Let’s talk
+            {t("letsTalkLower")}
           </CxButton>
           <button
             type="button"
             className="cx-burger"
             aria-expanded={open}
             aria-controls="cx-menu"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? t("closeMenu") : t("openMenu")}
             onClick={() => setOpenPath((p) => (p === pathname ? null : pathname))}
           >
             <span />
@@ -110,12 +115,16 @@ export function CxHeader() {
         </div>
       </div>
       <div id="cx-menu" className="cx-menu" hidden={!open}>
-        <nav aria-label="Film menu">
-          {[...links, { href: "/digital", label: "Digital work" }, { href: "/about#contact", label: "Let’s talk" }].map(
+        <nav aria-label={t("filmMenuAria")}>
+          {[
+            ...links,
+            { href: "/digital", key: "digitalWork" },
+            { href: "/about#contact", key: "letsTalkLower" },
+          ].map(
             (l, i) => (
               <TransitionLink key={l.href} href={l.href} style={{ "--i": i } as React.CSSProperties} onClick={() => setOpenPath(null)}>
                 <small>0{i + 1}</small>
-                {l.label}
+                {t(l.key)}
               </TransitionLink>
             ),
           )}
@@ -129,29 +138,31 @@ export function CxHeader() {
 }
 
 export function CxFooter() {
+  const t = useTranslations("film.cxFooter");
+  const tc = useTranslations("film.chrome");
   return (
     <footer className="cx-footer">
       <div className="cx-footer__top">
         <p className="cx-footer__big">
-          Have a film in mind?
+          {t("big")}
           <br />
-          <TransitionLink href="/about#contact">Let’s talk.</TransitionLink>
+          <TransitionLink href="/about#contact">{t("cta")}</TransitionLink>
         </p>
         <div className="cx-footer__cols">
           <div>
-            <h2>Film</h2>
-            <TransitionLink href="/film#work">Selected work</TransitionLink>
-            <TransitionLink href="/film/cinematography">Cinematography</TransitionLink>
-            <TransitionLink href="/film/post-production">Post-production</TransitionLink>
+            <h2>{t("film")}</h2>
+            <TransitionLink href="/film#work">{t("selectedWork")}</TransitionLink>
+            <TransitionLink href="/film/cinematography">{t("cinematography")}</TransitionLink>
+            <TransitionLink href="/film/post-production">{t("postProduction")}</TransitionLink>
           </div>
           <div>
-            <h2>Studio</h2>
-            <TransitionLink href="/about">About</TransitionLink>
-            <TransitionLink href="/about#contact">Let’s Talk</TransitionLink>
-            <TransitionLink href="/digital">Digital work</TransitionLink>
+            <h2>{t("studio")}</h2>
+            <TransitionLink href="/about">{tc("about")}</TransitionLink>
+            <TransitionLink href="/about#contact">{tc("letsTalk")}</TransitionLink>
+            <TransitionLink href="/digital">{t("digitalWork")}</TransitionLink>
           </div>
           <div>
-            <h2>Write</h2>
+            <h2>{t("write")}</h2>
             <a href={`mailto:${content.email}`}>{content.email}</a>
             {content.phone && <a href={`tel:${content.phone.replace(/\s/g, "")}`}>{content.phone}</a>}
           </div>
@@ -161,7 +172,7 @@ export function CxFooter() {
         <span>
           © {new Date().getFullYear()} {content.brand}
         </span>
-        <span>Cinematography · Editing · Post-production</span>
+        <span>{t("base")}</span>
       </div>
     </footer>
   );

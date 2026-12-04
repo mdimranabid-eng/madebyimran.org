@@ -1,0 +1,70 @@
+{
+  "siteTitle": "made by imran — 影视与数字体验",
+  "siteDescription": "独立电影导演与数字产品设计师。直击心灵的故事，流畅直观的体验。",
+  "siteOgTitle": "made by imran — 我讲述故事，也构建数字体验。",
+  "home": {
+    "title": "made by imran — 电影导演、网站架构师与移动应用开发者",
+    "description": "独立电影导演、定制网站开发者与 iOS/Android 移动应用工程师，专注打造高水准影视作品、品牌网站与移动应用。",
+    "ogTitle": "made by imran — 影视、网站与移动应用"
+  },
+  "film": {
+    "title": "影视作品 — 摄影指导、导演与后期制作",
+    "description": "Imran — 摄影指导、导演与剪辑师。面向沙特阿拉伯、GCC 及印度市场打造企业形象片、UNESCO 世界地质公园纪录片、工业展示片、CSR 公益影像与原创短片。",
+    "ogTitle": "影视作品 — 摄影与后期制作 | Made by Imran"
+  },
+  "cinematography": {
+    "title": "摄影指导 — 企业、工业与纪录片制作",
+    "description": "由 Imran 掌镜与执导的摄影作品——涵盖企业形象片、工业厂区影像、UNESCO 地质公园纪录片、叙事短片及大型活动纪实，服务沙特阿拉伯、GCC 与印度。",
+    "ogTitle": "摄影指导 | Made by Imran"
+  },
+  "postProduction": {
+    "title": "后期制作 — 视频剪辑、调色与声音设计",
+    "description": "Imran 后期制作服务——依托透明的十阶段工业级流程，提供精准剪辑、示波器校准调色、对白与混音、双语字幕及动态图形包装。",
+    "ogTitle": "后期制作与剪辑流程 | Made by Imran"
+  },
+  "filmProject": {
+    "titleSuffix": "影视作品",
+    "brandSuffix": "Made by Imran",
+    "notFound": "未找到该影片"
+  },
+  "digital": {
+    "title": "网站设计与工程开发",
+    "description": "兼顾极致加载速度、流畅动效与商业转化的定制网站、交互式 Web 应用及品牌数字旗舰。探索六个已上线平台。",
+    "ogTitle": "网站设计与开发 — Made by Imran"
+  },
+  "letsTalk": {
+    "title": "开启对话 — 网站设计与开发",
+    "description": "与 Imran 共同启动您的定制网站或 Web 应用项目。提供交互式需求梳理与工作室直连渠道——24 小时内亲自回复。",
+    "ogTitle": "开启对话 — 网站工作室 | Made by Imran"
+  },
+  "mobileApps": {
+    "title": "移动应用 — 独立 iOS 与 Android 开发工程师",
+    "description": "独立 iOS 与 Android 移动应用开发者——采用原生 Swift、Kotlin 或跨平台 Flutter、React Native，从设计、工程实现到上线 App Store 与 Google Play 一站式交付。",
+    "ogTitle": "移动应用 — iOS 与 Android 开发 | Made by Imran"
+  },
+  "ios": {
+    "title": "iOS 应用开发 — Swift 与 SwiftUI",
+    "description": "基于 Swift 与 SwiftUI 的 iPhone 及 iPad 原生应用开发——严格遵循 Apple Human Interface Guidelines，真机实测并稳健上架 App Store。",
+    "ogTitle": "iOS 应用开发 | Made by Imran"
+  },
+  "android": {
+    "title": "Android 应用开发 — Kotlin 与 Jetpack Compose",
+    "description": "基于 Kotlin、Jetpack Compose 与 Material Design 3 的原生 Android 应用开发——全面适配多元屏幕尺寸，真机实测并正式发布至 Google Play。",
+    "ogTitle": "Android 应用开发 | Made by Imran"
+  },
+  "process": {
+    "title": "移动应用开发流程 — 从构想到应用商店上架",
+    "description": "透明严谨的九步移动应用设计与工程开发流程——从需求探索与线框原型，到每周 TestFlight 测试包、App Store / Google Play 上架及长期运维。",
+    "ogTitle": "移动应用开发流程 | Made by Imran"
+  },
+  "about": {
+    "title": "关于我 — 电影导演、网站与移动应用创作者",
+    "description": "我是 Imran——一位独立电影导演、摄影指导、网站架构师及 iOS/Android 移动应用开发者，服务沙特阿拉伯、GCC、印度及全球客户。",
+    "ogTitle": "关于我 | Made by Imran"
+  },
+  "contact": {
+    "title": "联系合作 — 启动您的项目",
+    "description": "与 Imran 携手开启 iOS、Android、影视或网站项目。欢迎直接提交项目咨询或发送邮件——24 小时内亲自回复。",
+    "ogTitle": "联系合作 | Made by Imran"
+  }
+}

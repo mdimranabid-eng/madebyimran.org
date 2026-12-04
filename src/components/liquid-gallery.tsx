@@ -2,10 +2,12 @@
 
 import Image from "next/image";
 import { useEffect, useRef } from "react";
+import { useTranslations } from "next-intl";
 import { content, websitePreviews } from "@/content/portfolio";
 
 /** Canvas bends the imagery; real links keep the gallery keyboard/touch accessible. */
 export function LiquidGallery() {
+  const t = useTranslations("digital.hero");
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const gallery = root.current!;
@@ -383,7 +385,7 @@ export function LiquidGallery() {
       ref={root}
       className="ds-gallery ds-liquid-gallery"
       data-liquid="pending"
-      aria-label="Explore my websites"
+      aria-label={t("galleryAria")}
     >
       <canvas className="ds-liquid-canvas" aria-hidden="true" />
       <div className="ds-gallery-track">
@@ -410,7 +412,8 @@ export function LiquidGallery() {
         ))}
       </div>
       <h2 className="ds-ribbon-statement">
-        Don’t take my word for it.<br />
+        {t("ribbonLine1")}
+        <br />
         <a
           href="#selected-work"
           onClick={(event) => {
@@ -420,11 +423,15 @@ export function LiquidGallery() {
             history.replaceState(null, "", "#selected-work");
             window.scrollTo({
               top: window.scrollY + projects.getBoundingClientRect().top,
-              behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
+              behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+                ? "instant"
+                : "smooth",
             });
             projects.focus({ preventScroll: true });
           }}
-        >See what I’ve built.</a>
+        >
+          {t("ribbonLink")}
+        </a>
       </h2>
     </div>
   );

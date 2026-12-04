@@ -1,0 +1,225 @@
+{
+  "nav": {
+    "aria": "Digital navigation",
+    "projects": "Projects",
+    "services": "Services",
+    "process": "Process",
+    "film": "Film",
+    "mobileApps": "Mobile Apps",
+    "letsTalk": "Let’s Talk"
+  },
+  "hero": {
+    "aria": "Website design and development",
+    "introNote": "Website Design & Engineering Studio · Bespoke craft from first sketch to launch",
+    "accessibleTitle": "Designed to be felt. Built to perform.",
+    "bottomLeft": "Drag ribbon or scroll to explore",
+    "bottomAria": "Explore selected websites",
+    "bottomRight": "06 Live Platforms · Custom Engineered",
+    "ribbonLine1": "Don’t take my word for it.",
+    "ribbonLink": "See what I’ve built.",
+    "galleryAria": "Explore my websites"
+  },
+  "ticker": {
+    "aria": "Web studio stack and capabilities",
+    "pause": "Pause",
+    "play": "Play",
+    "pauseAria": "Pause technology marquee",
+    "playAria": "Play technology marquee",
+    "items": [
+      "Next.js App Router",
+      "React 19",
+      "TypeScript",
+      "Custom WordPress",
+      "GSAP Choreography",
+      "ScrollTrigger",
+      "Tailwind CSS",
+      "Firebase & Cloud APIs",
+      "Core Web Vitals",
+      "WCAG Accessibility",
+      "Responsive Design Systems",
+      "Zero-Downtime Launch"
+    ]
+  },
+  "manifesto": {
+    "kicker": "Digital Flagships",
+    "quote": "Designed to <em>captivate.</em> Engineered to <em>perform.</em>",
+    "lede": "Your website is the room your clients walk into before they ever speak to you. I combine editorial art direction, kinetic motion and clean full-stack code so your digital presence earns trust in seconds.",
+    "cta": "Start a website brief",
+    "stats": [
+      {
+        "label": "Published Work",
+        "value": "06",
+        "detail": "Live production websites & browser applications across industries"
+      },
+      {
+        "label": "Accountability",
+        "value": "1 : 1",
+        "detail": "Direct collaboration with the designer & engineer building your site"
+      },
+      {
+        "label": "Craft Standard",
+        "value": "60 fps",
+        "detail": "GPU-composited motion paired with full reduced-motion support"
+      },
+      {
+        "label": "Response Window",
+        "value": "< 24h",
+        "detail": "Personal project review and clear architectural next steps"
+      }
+    ]
+  },
+  "services": {
+    "kicker": "Capabilities",
+    "heading": "One creator across <em>design, motion & code</em>",
+    "lede": "No handoff gaps between a separate designer and developer. Every layout, micro-interaction and backend route is shaped with one uncompromising eye.",
+    "cards": [
+      {
+        "kicker": "01 · Flagship Presence",
+        "title": "Bespoke Brand & Studio Websites",
+        "copy": "Distinctive company homes, creative portfolios and service platforms designed from a blank canvas around your story, audience and positioning.",
+        "tags": ["Art Direction", "UI / UX Systems", "Responsive Grid", "Copy Hierarchy"]
+      },
+      {
+        "kicker": "02 · Interactive Products",
+        "title": "Web Applications & Custom Tools",
+        "copy": "Task-focused browser tools, client portals, converters, diagnostics and community platforms powered by modern React and cloud services.",
+        "tags": ["React & Next.js", "Firebase", "Custom WordPress"]
+      },
+      {
+        "kicker": "03 · Kinetic Craft",
+        "title": "Scroll Choreography & Fluid Motion",
+        "copy": "GSAP timelines, canvas ribbons and tactile hover physics that make interfaces feel alive while respecting reduced-motion accessibility.",
+        "tags": ["GSAP", "HTML5 Canvas", "Micro-Interactions"]
+      },
+      {
+        "kicker": "04 · Production Engineering",
+        "title": "Speed, Accessibility & Launch Care",
+        "copy": "Clean semantic markup, optimized imagery, search/social metadata, secure SMTP enquiry flows and smooth deployment to modern hosting.",
+        "tags": ["Technical SEO", "OpenGraph", "Security Headers", "Domain & Hosting"]
+      }
+    ]
+  },
+  "work": {
+    "kicker": "Selected Websites",
+    "heading": "Six live platforms. <em>Six distinct worlds.</em>",
+    "lede": "Switch between real captured views inside each studio browser, inspect the UX & engineering decisions, or launch any live site in a new tab.",
+    "jumpAria": "Choose a website project",
+    "discussCta": "Discuss your site",
+    "visitLive": "Visit live site",
+    "openLiveAria": "Open {title} live website (opens in a new tab)",
+    "viewsAria": "{title} page views",
+    "tabsAria": "{title} project details",
+    "tabs": {
+      "ux": "UX Journey",
+      "tech": "Architecture",
+      "value": "Impact"
+    },
+    "stackAria": "Confirmed stack"
+  },
+  "anatomy": {
+    "kicker": "Architectural Depth",
+    "heading": "Anatomy of a website <em>that converts</em>",
+    "lede": "Select any layer in the architectural stack to see how visual craft and product engineering reinforce each other on every screen.",
+    "stackAria": "Interactive website architecture layers",
+    "layerLabel": "LAYER {no}",
+    "layerPrefix": "Layer {no}",
+    "activeCaption": "Active Layer · {no} — {tag}",
+    "layers": [
+      {
+        "tag": "First 3 Seconds",
+        "title": "Unmistakable visual hook",
+        "detail": "Before a visitor reads a paragraph, atmosphere, typography and spatial rhythm establish authority. Your brand looks custom-engineered rather than pulled from a template."
+      },
+      {
+        "tag": "Story Architecture",
+        "title": "Clarity that guides decisions",
+        "detail": "Every scroll beat answers the exact question in your buyer’s mind — what you do, why it matters, and how your offering fits their brief without cognitive clutter."
+      },
+      {
+        "tag": "Interactive Proof",
+        "title": "Tactile product & work showcases",
+        "detail": "Live previews, interactive states and structured case studies let prospective clients experience your quality firsthand instead of taking claims on faith."
+      },
+      {
+        "tag": "Conversion Engine",
+        "title": "Frictionless path to enquiry",
+        "detail": "Fast load times, thumb-friendly mobile layouts and purposeful Let’s Talk touchpoints turn attention into qualified conversations."
+      }
+    ]
+  },
+  "process": {
+    "kicker": "Process",
+    "heading": "From first spark to <em>live domain</em>",
+    "lede": "A transparent, milestone-driven workflow with weekly staging previews and direct communication from day one.",
+    "steps": [
+      {
+        "phase": "Day 1",
+        "title": "Discovery & direction",
+        "detail": "We align on your business goals, audience, content structure and ideal technical stack — Next.js, React or custom WordPress — in one direct conversation.",
+        "deliverable": "Sitemap · Stack choice · Clear scope"
+      },
+      {
+        "phase": "Week 1–2",
+        "title": "Visual system & prototype",
+        "detail": "Bespoke typography, colour architecture, component states and motion cues are crafted around your identity before full engineering locks in.",
+        "deliverable": "Art direction · Interactive layouts"
+      },
+      {
+        "phase": "Build Sprints",
+        "title": "Clean code & staging previews",
+        "detail": "Responsive layouts, interactive workflows, CMS or API integrations and scroll choreography built cleanly — with a live private link to review on your own devices.",
+        "deliverable": "Live staging URL · Mobile & 4K QA"
+      },
+      {
+        "phase": "Go-Live",
+        "title": "Speed, SSL & launch handover",
+        "detail": "Performance tuning, accessibility verification, metadata/OpenGraph polish, zero-downtime domain launch and complete ownership of your codebase.",
+        "deliverable": "Production deploy · Full ownership"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Questions",
+    "heading": "Clear answers <em>before we begin</em>",
+    "lede": "Have a specific technical requirement or custom integration in mind? Send a quick note and I will advise honestly.",
+    "items": [
+      {
+        "q": "Do you build custom-coded sites (Next.js / React) or WordPress?",
+        "a": "Both — I recommend whichever genuinely serves your goals. Next.js and React are ideal for ultra-fast flagship sites, rich motion and interactive web applications; custom WordPress themes are great when your team wants familiar day-to-day content publishing without template bloat."
+      },
+      {
+        "q": "Can you redesign our existing website without disrupting email or SEO?",
+        "a": "Yes. Everything is designed, engineered and tested on a private staging link first. When you approve the final build, we cut over cleanly while preserving your domain, DNS/MX email records, SSL and URL redirects."
+      },
+      {
+        "q": "How do you handle mobile phones, tablets and large 4K displays?",
+        "a": "Responsiveness is engineered from the ground up rather than patched at the end. Complex desktop compositions adapt into clean, thumb-friendly mobile journeys with generous touch targets and fast asset loading."
+      },
+      {
+        "q": "What if we don’t have final copywriting or brand visuals ready yet?",
+        "a": "That is very common. I help structure your page hierarchy and messaging so the story reads clearly — and because I also direct films and visual media, we can coordinate custom imagery or video loops if your site needs them."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Start a Conversation",
+    "heading": "Ready to build a website <em>people remember?</em>",
+    "lede": "Launch a flagship brand home, redesign an existing site, or build an interactive web application. Share your idea and receive a personal reply within 24 hours.",
+    "cta": "Let’s Talk"
+  },
+  "footer": {
+    "tagline": "Independent Website Studio, Film Production & Native Mobile Engineering.",
+    "studio": "Website Studio",
+    "selected": "Selected Websites",
+    "capabilities": "Capabilities",
+    "process": "4-Phase Process",
+    "allWorlds": "All Worlds",
+    "home": "Home",
+    "film": "Film & Documentary",
+    "mobile": "Mobile Apps",
+    "about": "About Me",
+    "direct": "Direct",
+    "brief": "Interactive Brief",
+    "credit": "Designed to captivate · Engineered to perform"
+  }
+}

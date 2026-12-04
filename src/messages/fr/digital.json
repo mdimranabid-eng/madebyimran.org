@@ -1,0 +1,225 @@
+{
+  "nav": {
+    "aria": "Navigation digitale",
+    "projects": "Projets",
+    "services": "Services",
+    "process": "Processus",
+    "film": "Cinéma",
+    "mobileApps": "Apps mobiles",
+    "letsTalk": "Parlons-en"
+  },
+  "hero": {
+    "aria": "Design et développement de sites web",
+    "introNote": "Studio de design & d’ingénierie web · Savoir-faire sur mesure de l’esquisse au lancement",
+    "accessibleTitle": "Conçu pour être ressenti. Pensé pour performer.",
+    "bottomLeft": "Glissez le ruban ou faites défiler pour explorer",
+    "bottomAria": "Explorer les sites web sélectionnés",
+    "bottomRight": "06 plateformes en ligne · Ingénierie sur mesure",
+    "ribbonLine1": "Ne me croyez pas sur parole.",
+    "ribbonLink": "Voyez ce que j’ai construit.",
+    "galleryAria": "Explorer mes sites web"
+  },
+  "ticker": {
+    "aria": "Stack et savoir-faire du studio web",
+    "pause": "Pause",
+    "play": "Lecture",
+    "pauseAria": "Mettre en pause le bandeau technologique",
+    "playAria": "Relancer le bandeau technologique",
+    "items": [
+      "Next.js App Router",
+      "React 19",
+      "TypeScript",
+      "WordPress sur mesure",
+      "Chorégraphie GSAP",
+      "ScrollTrigger",
+      "Tailwind CSS",
+      "Firebase & API Cloud",
+      "Core Web Vitals",
+      "Accessibilité WCAG",
+      "Design Systems responsives",
+      "Mise en ligne sans interruption"
+    ]
+  },
+  "manifesto": {
+    "kicker": "Vitrines d’exception",
+    "quote": "Conçu pour <em>captiver.</em> Façonné pour <em>performer.</em>",
+    "lede": "Votre site web est le premier lieu que vos clients découvrent avant même d’échanger avec vous. J’unis direction artistique éditoriale, mouvement cinétique et code full-stack épuré pour que votre présence numérique inspire confiance en quelques secondes.",
+    "cta": "Lancer un brief de site web",
+    "stats": [
+      {
+        "label": "Réalisations publiées",
+        "value": "06",
+        "detail": "Sites en production et applications web dans des secteurs variés"
+      },
+      {
+        "label": "Responsabilité",
+        "value": "1 : 1",
+        "detail": "Collaboration directe avec le designer et l’ingénieur qui bâtit votre site"
+      },
+      {
+        "label": "Standard de fluidité",
+        "value": "60 fps",
+        "detail": "Animations accélérées GPU et prise en charge complète du mouvement réduit"
+      },
+      {
+        "label": "Délai de réponse",
+        "value": "< 24h",
+        "detail": "Étude personnelle de votre projet et prochaines étapes architecturales claires"
+      }
+    ]
+  },
+  "services": {
+    "kicker": "Savoir-faire",
+    "heading": "Un seul créateur pour le <em>design, le mouvement et le code</em>",
+    "lede": "Aucune perte d’intention entre un designer et un développeur distincts. Chaque mise en page, micro-interaction et route back-end obéit au même regard exigeant.",
+    "cards": [
+      {
+        "kicker": "01 · Présence phare",
+        "title": "Sites de marque & de studio sur mesure",
+        "copy": "Des vitrines d’entreprise singulières, des portfolios créatifs et des plateformes de services dessinés à partir d’une page blanche autour de votre histoire, de votre audience et de votre positionnement.",
+        "tags": ["Direction artistique", "Systèmes UI / UX", "Grille responsive", "Hiérarchie éditoriale"]
+      },
+      {
+        "kicker": "02 · Produits interactifs",
+        "title": "Applications web & outils sur mesure",
+        "copy": "Des utilitaires navigateur orientés usage, portails clients, convertisseurs, outils de diagnostic et plateformes communautaires propulsés par React moderne et le cloud.",
+        "tags": ["React & Next.js", "Firebase", "WordPress sur mesure"]
+      },
+      {
+        "kicker": "03 · Maîtrise cinétique",
+        "title": "Chorégraphie au scroll & mouvement fluide",
+        "copy": "Timelines GSAP, rubans sur canvas et physique tactile au survol qui rendent les interfaces vivantes tout en respectant les préférences de mouvement réduit.",
+        "tags": ["GSAP", "HTML5 Canvas", "Micro-interactions"]
+      },
+      {
+        "kicker": "04 · Ingénierie de production",
+        "title": "Vitesse, accessibilité & mise en ligne soignée",
+        "copy": "Balisage sémantique propre, images optimisées, métadonnées SEO/sociales, flux SMTP sécurisés et déploiement fluide sur un hébergement moderne.",
+        "tags": ["SEO technique", "OpenGraph", "En-têtes de sécurité", "Domaine & hébergement"]
+      }
+    ]
+  },
+  "work": {
+    "kicker": "Sites web sélectionnés",
+    "heading": "Six plateformes en ligne. <em>Six univers distincts.</em>",
+    "lede": "Naviguez entre les vues réelles capturées dans chaque navigateur de studio, examinez les choix UX et techniques, ou ouvrez chaque site en production dans un nouvel onglet.",
+    "jumpAria": "Choisir un projet web",
+    "discussCta": "Parler de votre site",
+    "visitLive": "Visiter le site en ligne",
+    "openLiveAria": "Ouvrir le site en ligne {title} (s’ouvre dans un nouvel onglet)",
+    "viewsAria": "Vues des pages de {title}",
+    "tabsAria": "Détails du projet {title}",
+    "tabs": {
+      "ux": "Parcours UX",
+      "tech": "Architecture",
+      "value": "Impact"
+    },
+    "stackAria": "Stack technique confirmée"
+  },
+  "anatomy": {
+    "kicker": "Profondeur architecturale",
+    "heading": "Anatomie d’un site web <em>qui convertit</em>",
+    "lede": "Sélectionnez n’importe quelle couche de l’architecture pour voir comment l’exigence visuelle et l’ingénierie produit se renforcent mutuellement sur chaque écran.",
+    "stackAria": "Couches interactives d’architecture web",
+    "layerLabel": "COUCHE {no}",
+    "layerPrefix": "Couche {no}",
+    "activeCaption": "Couche active · {no} — {tag}",
+    "layers": [
+      {
+        "tag": "3 premières secondes",
+        "title": "Accroche visuelle indéniable",
+        "detail": "Avant même qu’un visiteur ne lise un paragraphe, l’atmosphère, la typographie et le rythme spatial installent votre autorité. Votre marque paraît conçue sur mesure, jamais issue d’un gabarit."
+      },
+      {
+        "tag": "Architecture narrative",
+        "title": "La clarté qui guide la décision",
+        "detail": "Chaque étape du défilement répond précisément à la question que se pose votre client — ce que vous faites, pourquoi c’est essentiel et comment votre offre répond à son besoin, sans surcharge cognitive."
+      },
+      {
+        "tag": "Preuve interactive",
+        "title": "Vitrines tactiles de produits & réalisations",
+        "detail": "Aperçus en direct, états interactifs et études de cas structurées permettent aux prospects d’éprouver votre niveau d’exigence plutôt que de vous croire sur parole."
+      },
+      {
+        "tag": "Moteur de conversion",
+        "title": "Chemin fluide vers la prise de contact",
+        "detail": "Temps de chargement rapides, ergonomie mobile pensée pour le pouce et points de contact « Parlons-en » ciblés transforment l’attention en échanges qualifiés."
+      }
+    ]
+  },
+  "process": {
+    "kicker": "Processus",
+    "heading": "De la première étincelle au <em>domaine en ligne</em>",
+    "lede": "Une méthode transparente jalonnée d’étapes claires, avec des aperçus hebdomadaires sur serveur de préproduction et un échange direct dès le premier jour.",
+    "steps": [
+      {
+        "phase": "Jour 1",
+        "title": "Découverte & orientation",
+        "detail": "Nous alignons vos objectifs métier, votre audience, la structure éditoriale et la stack idéale — Next.js, React ou WordPress sur mesure — en un échange direct.",
+        "deliverable": "Arborescence · Choix technique · Périmètre clair"
+      },
+      {
+        "phase": "Semaines 1–2",
+        "title": "Système visuel & prototype",
+        "detail": "Typographie sur mesure, palette chromatique, états des composants et intentions de mouvement sont façonnés autour de votre identité avant de figer l’ingénierie.",
+        "deliverable": "Direction artistique · Maquettes interactives"
+      },
+      {
+        "phase": "Sprints de build",
+        "title": "Code propre & aperçus en préproduction",
+        "detail": "Mises en page responsives, parcours interactifs, intégrations CMS ou API et chorégraphie au défilement développés avec soin — avec un lien privé pour tester sur vos appareils.",
+        "deliverable": "URL de préproduction · QA mobile & 4K"
+      },
+      {
+        "phase": "Mise en ligne",
+        "title": "Vitesse, SSL & transfert complet",
+        "detail": "Optimisation des performances, vérification d’accessibilité, finition des métadonnées/OpenGraph, bascule de domaine sans coupure et propriété intégrale du code.",
+        "deliverable": "Déploiement production · Propriété totale"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Questions",
+    "heading": "Des réponses claires <em>avant de commencer</em>",
+    "lede": "Un besoin technique particulier ou une intégration sur mesure en tête ? Envoyez-moi quelques lignes et je vous conseillerai en toute transparence.",
+    "items": [
+      {
+        "q": "Réalisez-vous des sites codés sur mesure (Next.js / React) ou sous WordPress ?",
+        "a": "Les deux — je recommande la solution qui sert réellement vos objectifs. Next.js et React sont idéaux pour les vitrines ultrarapides, le motion riche et les applications web interactives ; un thème WordPress sur mesure excelle lorsque votre équipe souhaite publier au quotidien dans une interface familière, sans lourdeur de template."
+      },
+      {
+        "q": "Pouvez-vous refondre notre site actuel sans perturber nos e-mails ni notre SEO ?",
+        "a": "Oui. Tout est conçu, développé et testé d’abord sur un lien privé de préproduction. Une fois la version finale validée, nous basculons proprement tout en préservant votre domaine, vos enregistrements DNS/MX de messagerie, le SSL et les redirections d’URL."
+      },
+      {
+        "q": "Comment gérez-vous les smartphones, tablettes et grands écrans 4K ?",
+        "a": "Le responsive est pensé dès les fondations, jamais bricolé en fin de projet. Les compositions bureau complexes se transforment en parcours mobiles fluides, pensés pour le pouce, avec des zones tactiles généreuses et un chargement rapide des médias."
+      },
+      {
+        "q": "Que faire si nos textes définitifs ou visuels de marque ne sont pas encore prêts ?",
+        "a": "C’est très fréquent. Je vous aide à structurer la hiérarchie des pages et le discours pour que l’histoire se lise avec clarté — et comme je réalise également des films et visuels, nous pouvons produire des images ou boucles vidéo sur mesure si votre site en a besoin."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Engager la conversation",
+    "heading": "Prêt à bâtir un site web <em>dont on se souvient ?</em>",
+    "lede": "Lancez une vitrine de marque d’exception, refondez un site existant ou créez une application web interactive. Partagez votre idée et recevez une réponse personnelle sous 24 heures.",
+    "cta": "Parlons-en"
+  },
+  "footer": {
+    "tagline": "Studio Web Indépendant, Production Cinéma & Ingénierie Mobile Native.",
+    "studio": "Studio Web",
+    "selected": "Sites sélectionnés",
+    "capabilities": "Savoir-faire",
+    "process": "Processus en 4 phases",
+    "allWorlds": "Tous les univers",
+    "home": "Accueil",
+    "film": "Cinéma & Documentaire",
+    "mobile": "Applications mobiles",
+    "about": "À propos",
+    "direct": "En direct",
+    "brief": "Brief interactif",
+    "credit": "Conçu pour captiver · Façonné pour performer"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "status": "Verfügbar für neue Projekte",
+  "heading": "Lassen Sie uns etwas <em>Bemerkenswertes schaffen.</em>",
+  "lede": "Erzählen Sie mir von Ihrer App, Ihrem Film oder Ihrer Website. Ich antworte persönlich — in der Regel innerhalb von 24 Stunden.",
+  "email": "E-Mail",
+  "phone": "Telefon",
+  "whatsapp": "WhatsApp",
+  "whatsappCta": "Per WhatsApp schreiben ↗",
+  "basedIn": "Standort",
+  "basedInValue": "Saudi-Arabien · Zusammenarbeit mit Kunden im GCC, in Indien & weltweit",
+  "responseLabel": "Antwortzeit · Sprachen",
+  "responseValue": "In der Regel innerhalb von 24 Stunden · Englisch",
+  "soon": "Demnächst",
+  "formTitle": "Projekt starten",
+  "formSub": "Ein paar Eckdaten genügen — kein formelles Briefing nötig.",
+  "nextKicker": "Wie es weitergeht",
+  "nextHeading": "Unkompliziert ab der <em>ersten Nachricht</em>",
+  "nextSteps": [
+    {
+      "title": "Persönliche Antwort innerhalb von 24 Stunden",
+      "detail": "Ich lese jede Anfrage selbst und antworte mit klaren Rückfragen oder ersten Einschätzungen."
+    },
+    {
+      "title": "Kostenloses 30-Minuten-Erstgespräch",
+      "detail": "Wir besprechen Ihre Ziele, Zielgruppe, Plattform-Optionen und einen realistischen Zeitplan."
+    },
+    {
+      "title": "Klares Angebot & Fahrplan",
+      "detail": "Sie erhalten einen strukturierten Leistungsumfang, Meilensteine und ein verbindliches Angebot."
+    }
+  ],
+  "faqKicker": "Schnelle Antworten",
+  "faqHeading": "Gut zu <em>wissen</em>",
+  "faqs": [
+    {
+      "q": "Wie schnell antworten Sie?",
+      "a": "In der Regel innerhalb von 24 Stunden, von Sonntag bis Donnerstag (bei dringenden Anfragen oft noch schneller)."
+    },
+    {
+      "q": "Können wir vorab eine Geheimhaltungsvereinbarung (NDA) unterzeichnen?",
+      "a": "Ja — selbstverständlich unterzeichne ich eine gegenseitige oder kundenseitige NDA, bevor wir vertrauliche Produktpläne oder Rohmaterial besprechen."
+    },
+    {
+      "q": "Arbeiten Sie auch remote mit internationalen Teams?",
+      "a": "Ja. Ich arbeite mit Gründerinnen, Gründern und Teams in Saudi-Arabien, den Golfstaaten, Indien und weltweit und richte Termine nach Ihrer Zeitzone aus."
+    }
+  ],
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "copyAria": "{email} kopieren",
+  "form": {
+    "aria": "Projektanfrage senden",
+    "legend": "Ihre Projektanfrage",
+    "name": "Ihr Name",
+    "nameReq": "Ihr Name *",
+    "namePlaceholder": "Ihr vollständiger Name",
+    "email": "E-Mail-Adresse",
+    "emailReq": "E-Mail-Adresse *",
+    "emailPlaceholder": "sie@unternehmen.de",
+    "company": "Unternehmen / Projektname",
+    "companyPlaceholder": "Optional",
+    "phone": "Telefon oder WhatsApp",
+    "phonePlaceholder": "Optional, für ein kurzes Gespräch",
+    "interest": "Ich plane etwas im Bereich",
+    "interestHelp": "Wobei kann ich Sie unterstützen? *",
+    "timeline": "Gewünschter Zeitplan",
+    "message": "Erzählen Sie mir kurz davon",
+    "messageReq": "Erzählen Sie mir von Ihrem Projekt *",
+    "messagePlaceholder": "Teilen Sie Ihre Ziele, den Drehort, den Zeitplan oder Materialdetails…",
+    "messagePlaceholderMobile": "Teilen Sie Ihre Idee, Kernfunktionen, Zielgruppe oder Links…",
+    "honeypot": "Dieses Feld leer lassen",
+    "sending": "Wird gesendet…",
+    "sendEnquiry": "Anfrage senden",
+    "sendMessage": "Nachricht senden",
+    "sendingStatus": "Ihre Anfrage wird gesendet…",
+    "sendingMessageStatus": "Ihre Nachricht wird gesendet…",
+    "fallbackError": "Bitte versuchen Sie es erneut oder nutzen Sie den E-Mail-Link unten.",
+    "networkError": "Die Verbindung wurde unterbrochen. Bitte schreiben Sie mir direkt per E-Mail oder versuchen Sie es gleich noch einmal.",
+    "note": "Landet direkt in meinem Postfach. Antwort in der Regel innerhalb von 24 Stunden.",
+    "noteShort": "Persönliche Antwort innerhalb von 24 Stunden.",
+    "directEmail": "Lieber per E-Mail? Direkt schreiben an {email} ↗",
+    "filmInterests": {
+      "film": "Film & Dokumentation",
+      "corporate": "Unternehmens- & Markenfilm",
+      "cinematography": "Kamera & Produktion",
+      "editing": "Videoschnitt & Postproduktion",
+      "events": "Event- & CSR-Begleitung",
+      "webMobile": "Web- & Mobile-Apps",
+      "both": "Eine Kombination aus beidem"
+    },
+    "mobileInterests": {
+      "ios": "iOS-App",
+      "android": "Android-App",
+      "both": "iOS- & Android-App",
+      "ux": "UI/UX & Prototyp",
+      "maintenance": "App-Wartung & Updates",
+      "film": "Film & Dokumentation",
+      "website": "Website"
+    },
+    "timelines": {
+      "asap": "So schnell wie möglich",
+      "short": "1–3 Monate",
+      "medium": "3–6 Monate",
+      "exploring": "Erste Orientierung"
+    }
+  }
+}

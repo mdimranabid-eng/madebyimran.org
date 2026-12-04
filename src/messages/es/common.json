@@ -1,0 +1,67 @@
+{
+  "skipToContent": "Saltar al contenido",
+  "nav": {
+    "homeAria": "Made by Imran. Inicio",
+    "exploreAria": "Explorar disciplinas",
+    "film": "Cine",
+    "filmSuffix": "documental",
+    "digital": "Digital",
+    "digitalSuffix": "experiencias",
+    "letsTalk": "Hablemos"
+  },
+  "languageSwitcher": {
+    "label": "Cambiar idioma"
+  },
+  "footer": {
+    "tagline": "Independiente en espíritu. Intencional por diseño.",
+    "cta": "Creemos algo juntos"
+  },
+  "notFound": {
+    "kicker": "404 / Fuera de guion",
+    "titleLine1": "Esta escena",
+    "titleLine2": "no existe.",
+    "cta": "Elegir otro camino ↗"
+  },
+  "form": {
+    "region": "Tu consulta de proyecto",
+    "legend": "Tu consulta de proyecto",
+    "name": "Tu nombre",
+    "namePlaceholder": "Tu nombre completo",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "tu@empresa.com",
+    "company": "Empresa / nombre del proyecto",
+    "companyPlaceholder": "Opcional",
+    "companyUrl": "URL de la empresa o sitio web actual",
+    "companyUrlPlaceholder": "p. ej. tuempresa.com (opcional)",
+    "phone": "Teléfono o WhatsApp",
+    "phonePlaceholder": "Opcional, para una llamada rápida",
+    "interest": "Tengo algo en mente para",
+    "interestHelp": "¿En qué puedo ayudarte?",
+    "message": "Cuéntame un poco sobre el proyecto",
+    "messagePlaceholder": "Comparte tus objetivos, ubicación, plazos estimados o detalles del material…",
+    "honeypot": "Deja este campo vacío",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "interests": {
+      "iosApp": "App iOS",
+      "androidApp": "App Android",
+      "iosAndroidApp": "App iOS y Android",
+      "uxPrototype": "UI/UX y prototipo",
+      "appMaintenance": "Mantenimiento y actualizaciones de app",
+      "filmDocumentary": "Cine y documental",
+      "corporateBrandFilm": "Película corporativa y de marca",
+      "cinematography": "Cinematografía y producción",
+      "videoEditing": "Edición de vídeo y postproducción",
+      "eventCsr": "Cobertura de eventos y RSC",
+      "website": "Sitio web",
+      "brandCompanyWebsite": "Sitio web de marca o empresa",
+      "customWebApp": "Aplicación web a medida",
+      "ecommerce": "Experiencia e-commerce",
+      "landingMotion": "Landing page y motion",
+      "websiteRedesign": "Rediseño web y velocidad",
+      "wordpressCms": "Plataforma WordPress / CMS",
+      "webMobileApps": "Apps web y móviles",
+      "littleOfBoth": "Un poco de ambos"
+    }
+  }
+}

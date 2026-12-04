@@ -1,0 +1,67 @@
+{
+  "skipToContent": "Aller au contenu",
+  "nav": {
+    "homeAria": "Made by Imran. Accueil",
+    "exploreAria": "Explorer les disciplines",
+    "film": "Cinéma",
+    "filmSuffix": "documentaire",
+    "digital": "Digital",
+    "digitalSuffix": "expériences",
+    "letsTalk": "Parlons-en"
+  },
+  "languageSwitcher": {
+    "label": "Changer de langue"
+  },
+  "footer": {
+    "tagline": "Indépendant d’esprit. Intentionnel par design.",
+    "cta": "Créons quelque chose ensemble"
+  },
+  "notFound": {
+    "kicker": "404 / Hors scénario",
+    "titleLine1": "Cette scène",
+    "titleLine2": "n’existe pas.",
+    "cta": "Choisir un autre chemin ↗"
+  },
+  "form": {
+    "region": "Votre demande de projet",
+    "legend": "Votre demande de projet",
+    "name": "Votre nom",
+    "namePlaceholder": "Votre nom complet",
+    "email": "Adresse e-mail",
+    "emailPlaceholder": "vous@entreprise.com",
+    "company": "Entreprise / nom du projet",
+    "companyPlaceholder": "Optionnel",
+    "companyUrl": "URL de l’entreprise ou du site actuel",
+    "companyUrlPlaceholder": "ex. votreentreprise.com (optionnel)",
+    "phone": "Téléphone ou WhatsApp",
+    "phonePlaceholder": "Optionnel, pour un échange rapide",
+    "interest": "J’ai un projet en tête pour",
+    "interestHelp": "Comment puis-je vous aider ?",
+    "message": "Parlez-moi un peu de votre projet",
+    "messagePlaceholder": "Partagez vos objectifs, le lieu, le calendrier souhaité ou les détails de vos rushs…",
+    "honeypot": "Laissez ce champ vide",
+    "copy": "Copier",
+    "copied": "Copié",
+    "interests": {
+      "iosApp": "Application iOS",
+      "androidApp": "Application Android",
+      "iosAndroidApp": "Application iOS & Android",
+      "uxPrototype": "UI/UX & prototype",
+      "appMaintenance": "Maintenance & mises à jour d’app",
+      "filmDocumentary": "Film & documentaire",
+      "corporateBrandFilm": "Film institutionnel & de marque",
+      "cinematography": "Direction photo & production",
+      "videoEditing": "Montage vidéo & post-production",
+      "eventCsr": "Couverture événementielle & RSE",
+      "website": "Site web",
+      "brandCompanyWebsite": "Site de marque ou d’entreprise",
+      "customWebApp": "Application web sur mesure",
+      "ecommerce": "Expérience e-commerce",
+      "landingMotion": "Page de lancement & motion",
+      "websiteRedesign": "Refonte de site & performance",
+      "wordpressCms": "Plateforme WordPress / CMS",
+      "webMobileApps": "Applications web & mobiles",
+      "littleOfBoth": "Un peu des deux"
+    }
+  }
+}

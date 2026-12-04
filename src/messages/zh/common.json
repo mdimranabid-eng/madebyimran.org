@@ -1,0 +1,67 @@
+{
+  "skipToContent": "跳至正文内容",
+  "nav": {
+    "homeAria": "Made by Imran. 首页",
+    "exploreAria": "探索专业领域",
+    "film": "影视",
+    "filmSuffix": "纪录片",
+    "digital": "数字",
+    "digitalSuffix": "体验",
+    "letsTalk": "开启对话"
+  },
+  "languageSwitcher": {
+    "label": "切换语言"
+  },
+  "footer": {
+    "tagline": "精神独立，设计笃行。",
+    "cta": "一起创造非凡作品"
+  },
+  "notFound": {
+    "kicker": "404 / 稍稍偏离剧本",
+    "titleLine1": "这一幕",
+    "titleLine2": "尚未开拍。",
+    "cta": "选择其他路径 ↗"
+  },
+  "form": {
+    "region": "您的项目咨询",
+    "legend": "您的项目咨询",
+    "name": "您的姓名",
+    "namePlaceholder": "请输入您的姓名",
+    "email": "电子邮箱",
+    "emailPlaceholder": "you@company.com",
+    "company": "公司 / 项目名称",
+    "companyPlaceholder": "选填",
+    "companyUrl": "公司或现有网站网址",
+    "companyUrlPlaceholder": "例如 yourcompany.com（选填）",
+    "phone": "电话或 WhatsApp",
+    "phonePlaceholder": "选填，便于快速沟通",
+    "interest": "我计划筹备的项目方向",
+    "interestHelp": "我能为您效劳的领域？",
+    "message": "简单聊聊您的想法",
+    "messagePlaceholder": "请分享您的项目目标、拍摄地点、期望周期或素材详情……",
+    "honeypot": "请将此栏留空",
+    "copy": "复制",
+    "copied": "已复制",
+    "interests": {
+      "iosApp": "iOS 应用",
+      "androidApp": "Android 应用",
+      "iosAndroidApp": "iOS 与 Android 双端应用",
+      "uxPrototype": "UI/UX 与交互原型",
+      "appMaintenance": "应用维护与迭代更新",
+      "filmDocumentary": "影视与纪录片",
+      "corporateBrandFilm": "企业与品牌形象片",
+      "cinematography": "摄影指导与现场制作",
+      "videoEditing": "视频剪辑与后期制作",
+      "eventCsr": "活动纪实与 CSR 公益拍摄",
+      "website": "定制网站",
+      "brandCompanyWebsite": "品牌或企业官网",
+      "customWebApp": "定制 Web 应用",
+      "ecommerce": "电商数字体验",
+      "landingMotion": "着陆页与动效设计",
+      "websiteRedesign": "网站改版与性能优化",
+      "wordpressCms": "WordPress / CMS 平台",
+      "webMobileApps": "Web 与移动应用",
+      "littleOfBoth": "两者兼有"
+    }
+  }
+}

@@ -7,10 +7,12 @@ import {
   type HTMLAttributes,
   type PointerEvent as ReactPointerEvent,
 } from "react";
-import { usePathname } from "next/navigation";
+import { usePathname } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { TransitionLink, scrollToHash } from "@/components/navigation";
+import { LanguageSwitcher } from "@/components/language-switcher";
 import { content } from "@/content/portfolio";
 import "./vanguard.css";
 
@@ -19,36 +21,37 @@ gsap.registerPlugin(ScrollTrigger);
 const links = [
   {
     href: "/film",
-    label: "Film",
+    key: "film",
     match: (p: string) =>
       p === "/film" || /^\/film\/(?!cinematography|post-production)/.test(p),
   },
   {
     href: "/film/cinematography",
-    label: "Cinematography",
+    key: "cinematography",
     match: (p: string) => p.startsWith("/film/cinematography"),
   },
   {
     href: "/film/post-production",
-    label: "Post-production",
+    key: "postProduction",
     match: (p: string) => p.startsWith("/film/post-production"),
   },
   {
     href: "/about",
-    label: "About",
+    key: "about",
     match: (p: string) => p === "/about",
   },
   {
     href: "/digital",
-    label: "Websites",
+    key: "websites",
     match: () => false,
   },
   {
     href: "/mobile-apps",
-    label: "Mobile Apps",
+    key: "mobileApps",
     match: () => false,
   },
-];
+] as const;
+
 
 export function VxArrow({ size = 13 }: { size?: number }) {
   return (
@@ -120,6 +123,7 @@ export function VxButton({
 
 export function VxHeader() {
   const pathname = usePathname();
+  const t = useTranslations("film.chrome");
   const [openPath, setOpenPath] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
   const open = openPath === pathname;
@@ -159,7 +163,7 @@ export function VxHeader() {
         <TransitionLink
           href="/"
           className="vx-brand"
-          aria-label="Made by Imran. Home"
+          aria-label={t("homeAria")}
         >
           <svg
             viewBox="0 0 64 64"
@@ -180,28 +184,29 @@ export function VxHeader() {
           </span>
         </TransitionLink>
 
-        <nav className="vx-nav" aria-label="Film and studio navigation">
+        <nav className="vx-nav" aria-label={t("navAria")}>
           {links.map((link) => (
             <TransitionLink
               key={link.href}
               href={link.href}
               aria-current={link.match(pathname) ? "page" : undefined}
             >
-              {link.label}
+              {t(link.key)}
             </TransitionLink>
           ))}
         </nav>
 
         <div className="vx-header__end">
+          <LanguageSwitcher />
           <VxButton href="/about#contact" className="vx-header__cta">
-            Let’s Talk
+            {t("letsTalk")}
           </VxButton>
           <button
             type="button"
             className="vx-burger"
             aria-expanded={open}
             aria-controls="vx-menu"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? t("closeMenu") : t("openMenu")}
             onClick={() =>
               setOpenPath((value) => (value === pathname ? null : pathname))
             }
@@ -213,16 +218,16 @@ export function VxHeader() {
       </div>
 
       <div id="vx-menu" className="vx-menu" hidden={!open}>
-        <nav aria-label="Mobile menu">
-          {[...links, { href: "/about#contact", label: "Let’s Talk" }].map(
+        <nav aria-label={t("mobileMenuAria")}>
+          {[...links, { href: "/about#contact", key: "letsTalk" }].map(
             (link, index) => (
               <TransitionLink
-                key={link.href + link.label}
+                key={link.href + link.key}
                 href={link.href}
                 onClick={() => setOpenPath(null)}
               >
                 <small>0{index + 1}</small>
-                <span>{link.label}</span>
+                <span>{t(link.key)}</span>
               </TransitionLink>
             ),
           )}
@@ -236,39 +241,40 @@ export function VxHeader() {
 }
 
 export function VxFooter() {
+  const t = useTranslations("film.vxFooter");
   return (
     <footer className="vx-footer">
       <div className="vx-footer__inner">
         <div className="vx-footer__top">
           <p className="vx-footer__big">
-            <span>Have a story or product worth building?</span>
+            <span>{t("big")}</span>
             <TransitionLink href="/about#contact">
-              Let’s Talk <VxArrow size={16} />
+              {t("cta")} <VxArrow size={16} />
             </TransitionLink>
           </p>
 
           <div className="vx-footer__cols">
             <div>
-              <h2>Film Studio</h2>
-              <TransitionLink href="/film#work">All 12 Films</TransitionLink>
+              <h2>{t("studio")}</h2>
+              <TransitionLink href="/film#work">{t("allFilms")}</TransitionLink>
               <TransitionLink href="/film/cinematography">
-                Cinematography
+                {t("cinematography")}
               </TransitionLink>
               <TransitionLink href="/film/post-production">
-                Post-Production
+                {t("postProduction")}
               </TransitionLink>
             </div>
             <div>
-              <h2>All Worlds</h2>
-              <TransitionLink href="/about">About Me</TransitionLink>
-              <TransitionLink href="/digital">Website Studio</TransitionLink>
-              <TransitionLink href="/mobile-apps">Mobile Apps</TransitionLink>
+              <h2>{t("allWorlds")}</h2>
+              <TransitionLink href="/about">{t("aboutMe")}</TransitionLink>
+              <TransitionLink href="/digital">{t("websiteStudio")}</TransitionLink>
+              <TransitionLink href="/mobile-apps">{t("mobileApps")}</TransitionLink>
             </div>
             <div>
-              <h2>Direct</h2>
-              <TransitionLink href="/about#contact">Let’s Talk</TransitionLink>
+              <h2>{t("direct")}</h2>
+              <TransitionLink href="/about#contact">{t("cta")}</TransitionLink>
               <a href={`mailto:${content.email}`}>{content.email}</a>
-              <span>Personal reply within 24 hours</span>
+              <span>{t("replyTime")}</span>
             </div>
           </div>
         </div>
@@ -277,9 +283,7 @@ export function VxFooter() {
           <span>
             © {new Date().getFullYear()} {content.brand}
           </span>
-          <span>
-            Imran · Filmmaker, Website Architect &amp; Mobile App Developer
-          </span>
+          <span>{t("base")}</span>
         </div>
       </div>
     </footer>
@@ -293,6 +297,7 @@ export function VxMarquee({
   items: string[];
   label: string;
 }) {
+  const t = useTranslations("film.reel");
   const [paused, setPaused] = useState(false);
   return (
     <section className="vx-marquee" aria-label={label}>
@@ -312,9 +317,9 @@ export function VxMarquee({
           type="button"
           className="vx-marquee__btn"
           onClick={() => setPaused((p) => !p)}
-          aria-label={paused ? `Play ${label}` : `Pause ${label}`}
+          aria-label={paused ? t("play") : t("pause")}
         >
-          {paused ? "Play" : "Pause"}
+          {paused ? t("playShort") : t("pauseShort")}
         </button>
       </div>
     </section>

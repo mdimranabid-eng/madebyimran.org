@@ -1,0 +1,294 @@
+{
+  "previews": {
+    "polymarph": [
+      "Startseite",
+      "Leistungen"
+    ],
+    "utilities-online": [
+      "Startseite",
+      "PNG zu WebP"
+    ],
+    "audioforge": [
+      "Startseite",
+      "Audio-Konverter"
+    ],
+    "speedtest": [
+      "Startseite",
+      "Diagnose-Tools"
+    ],
+    "abridge-consulting": [
+      "Startseite",
+      "Unsere Leistungen"
+    ],
+    "kingdom-alliance": [
+      "Startseite",
+      "Über uns"
+    ]
+  },
+  "projects": {
+    "polymarph": {
+      "category": "Film- & Medienstudio",
+      "description": "Ein filmisches digitales Zuhause für ein Film- und Medienproduktionsstudio aus Hyderabad.",
+      "problem": "Eine vielseitige Produktionspraxis über ein klares Portfolio und eine strukturierte Leistungsübersicht präsentieren.",
+      "process": "Positionierung des Studios, ausgewählte Arbeiten, Leistungsfindung und ein direkter Weg zur Projektanfrage.",
+      "decisions": "Große editoriale Typografie und ein bildgeführter Rhythmus übertragen die filmische Identität des Studios ins Web.",
+      "results": "Ein veröffentlichtes digitales Erlebnis, das Angebot, Inhalte und zentrale Nutzerwege des Studios zusammenführt. Entdecken Sie das Live-Projekt im Kontext.",
+      "technologyNote": "Ein maßgeschneidertes WordPress-Theme trägt die Studio-Inhalte, ergänzt durch JavaScript und GSAP für filmische Interaktionen.",
+      "purpose": "Einem Film- und Medienproduktionsstudio eine digitale Präsenz geben, die seine visuelle Handschrift vermittelt und potenziellen Kundinnen und Kunden hilft, Leistungen zu verstehen und Kontakt aufzunehmen.",
+      "audience": "Markenteams, Unternehmen, Agenturen und Event-Veranstalter auf der Suche nach einem Produktionspartner in Hyderabad und darüber hinaus.",
+      "experience": [
+        {
+          "title": "Ein unverwechselbarer erster Eindruck",
+          "detail": "Ein bildstarker Einstieg etabliert die filmische Identität des Studios, noch bevor Besucher die einzelnen Arbeiten erkunden. Die visuelle Sprache spiegelt echte Produktionspraxis wider statt eines austauschbaren Firmenkatalogs."
+        },
+        {
+          "title": "Die passende Leistung finden",
+          "detail": "Die Leistungsstruktur trennt klar zwischen Event-Kino, Marken- und Produktfilmen, Dokumentar- und Unternehmensformaten, Luftaufnahmen sowie Postproduktion. So finden Anfragen direkt zum richtigen Bereich."
+        },
+        {
+          "title": "Vom Interesse zur Anfrage",
+          "detail": "Ausgewählte Arbeiten, Studio-Informationen und Kontaktlinks bilden einen geradlinigen Entscheidungsweg: Stil erfassen, Kompetenz prüfen und Kontakt aufnehmen."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "WordPress & individuelles Theme",
+          "detail": "WordPress bildet das redaktionelle Fundament. Ein maßgeschneidertes Theme gibt dem Studio volle Kontrolle über die Inszenierung, statt das Portfolio in ein Standard-Layout zu pressen."
+        },
+        {
+          "title": "JavaScript & GSAP",
+          "detail": "JavaScript und GSAP ermöglichen filmische Übergänge und Scroll-Interaktionen. Die Bewegung ergänzt die Bildwelt, während Navigation und Inhalte stets im Mittelpunkt bleiben."
+        },
+        {
+          "title": "Responsive Inhaltsstruktur",
+          "detail": "Großformatige Bilder und editoriale Typografie passen sich dem Viewport an. Auf kleineren Bildschirmen stehen gut lesbare Leistungsinhalte und klare Kontaktwege vor der reinen Desktop-Komposition."
+        }
+      ],
+      "value": [
+        "Das Studio mit einer markanten visuellen Identität positionieren, die sein filmisches Handwerk widerspiegelt.",
+        "Produktionsleistungen so strukturieren, dass Interessenten rasch die passende Expertise finden.",
+        "Besucherinnen und Besuchern einen klaren Weg von den Referenzen zur konkreten Anfrage bieten."
+      ]
+    },
+    "utilities-online": {
+      "category": "Browserbasierte Utility-Plattform",
+      "description": "Ein kompakter Arbeitsbereich zum Konvertieren, Komprimieren und Erstellen von Dateien.",
+      "problem": "Eine umfangreiche Sammlung an Datei-Werkzeugen leicht auffindbar und unmittelbar verständlich machen.",
+      "process": "Ein durchsuchbarer Katalog vereint Bild-, Dokument-, Video-, Entwickler- und Text-Tools in einem Arbeitsbereich.",
+      "decisions": "Aufgabenbezogene Bezeichnungen, gruppierte Kategorien und eine klare Eingabe-zu-Ausgabe-Struktur stellen den Nutzen in den Mittelpunkt.",
+      "results": "Ein veröffentlichtes digitales Erlebnis, das Angebot, Inhalte und zentrale Nutzerwege zusammenführt. Entdecken Sie das Live-Projekt im Kontext.",
+      "technologyNote": "WordPress bildet die Publishing-Basis, während React den interaktiven Arbeitsbereich der Datei-Tools antreibt.",
+      "purpose": "Alltägliche Dateiaufgaben in einem stimmigen Online-Arbeitsbereich bündeln, damit Nutzer das richtige Werkzeug sofort finden, verstehen und direkt anwenden können.",
+      "audience": "Anwenderinnen und Anwender im Umgang mit Bildern, Dokumenten, Videos und Texten sowie Entwicklerinnen und Entwickler für schnelle Formatierungen und Hilfsmittel.",
+      "experience": [
+        {
+          "title": "Werkzeuge finden, ohne das Produkt erst lernen zu müssen",
+          "detail": "Ein durchsuchbares Verzeichnis und vertraute Kategorien erlauben den direkten Einstieg über die konkrete Aufgabe. Verwandte Operationen werden sinnvoll gebündelt statt in einer langen Einheitsliste."
+        },
+        {
+          "title": "Ablauf verstehen, bevor man hochlädt",
+          "detail": "Eigene Tool-Seiten benennen die Umwandlung eindeutig und erklären den Weg von der Eingabe zur Ausgabe. Die PNG-zu-WebP-Ansicht etwa bündelt Dateiablage und Einstellungen in einem fokussierten Bereich."
+        },
+        {
+          "title": "Den nächsten Arbeitsschritt griffbereit halten",
+          "detail": "Verwandte Kategorien und eine konsistente Oberfläche erleichtern den Wechsel zwischen Werkzeugen ohne erneutes Einarbeiten. Der öffentliche Ablauf funktioniert ohne Pflicht-Konto."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "WordPress-Publishing-Ebene",
+          "detail": "WordPress trägt die Website und ihre begleitenden Inhalte und liefert ein verlässliches Fundament für Veröffentlichung und Betrieb."
+        },
+        {
+          "title": "React-Anwendung",
+          "detail": "Eine React-Anwendung im WordPress-Plugin steuert den interaktiven Arbeitsbereich und die einzelnen Tool-Ansichten — so bleiben komplexe Produktinteraktionen sauber von der Inhalts-Ebene getrennt."
+        },
+        {
+          "title": "JavaScript-Interaktion",
+          "detail": "Client-seitige Zustandslogik verbindet Tool-Auswahl, Datei-Eingabe und Einstellungen. Jedes Werkzeug bietet exakt die passenden Steuerelemente statt eines Einheitsformulars."
+        }
+      ],
+      "value": [
+        "Zahlreiche alltägliche Dateiaufgaben an einem durchsuchbaren Ort bündeln.",
+        "Den Suchaufwand durch aufgabenorientierte Kategorien spürbar senken.",
+        "Wiederkehrende Nutzung durch fokussierte Abläufe ohne Registrierungszwang unterstützen."
+      ]
+    },
+    "audioforge": {
+      "category": "Audio-Tools · Webanwendung",
+      "description": "Ein fokussiertes Toolkit zum Konvertieren, Schneiden, Zusammenfügen und Analysieren von Audio.",
+      "problem": "Spezialisierte Audio-Aufgaben in ein leicht zugängliches Online-Erlebnis überführen.",
+      "process": "Die Werkzeug-Auswahl führt direkt in dedizierte Workflows für Konvertierung, Extraktion, Komprimierung und Bearbeitung.",
+      "decisions": "Eine klare Tool-Hierarchie und formatgeführte Navigation helfen dabei, sofort die richtige Funktion zu wählen.",
+      "results": "Ein veröffentlichtes digitales Erlebnis, das Angebot, Inhalte und zentrale Nutzerwege zusammenführt. Entdecken Sie das Live-Projekt im Kontext.",
+      "technologyNote": "Eine WordPress-Website integriert ein React-basiertes Audio-Toolkit und verbindet Inhalte nahtlos mit aufgabenorientierten Oberflächen.",
+      "purpose": "Spezialisierte Audio-Bearbeitung durch ein gezieltes Set an Online-Tools für Konvertierung, Extraktion, Komprimierung, Zuschnitt, Zusammenführung, Normalisierung und Analyse zugänglich machen.",
+      "audience": "Creator, Editorinnen und Editoren, Podcaster sowie Alltags-Anwender, die Audio vorbereiten möchten, ohne eine komplexe Desktop-Suite zu öffnen.",
+      "experience": [
+        {
+          "title": "Mit der konkreten Aufgabe starten",
+          "detail": "Die Startseite stellt einzelne Operationen mit klaren Beschreibungen vor. Wer Audio aus einem Video extrahieren möchte, wählt direkt diese Aufgabe statt einen allgemeinen Konverter zu erraten."
+        },
+        {
+          "title": "Formate verständlich darstellen",
+          "detail": "Die Konverter-Ansicht nennt unterstützte Eingabe- und Ausgabeformate und bündelt die Steuerung in einem eigenen Arbeitsbereich. Klare Formatbezeichnungen unterstützen fundierte Entscheidungen."
+        },
+        {
+          "title": "Ein einheitliches Toolkit nutzen",
+          "detail": "Verwandte Werkzeuge teilen sich eine gemeinsame Produktidentität und Navigation — so wechselt man mühelos zwischen Audio-Aufgaben in einer vertrauten Umgebung."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "WordPress-Website & Plugin",
+          "detail": "WordPress bildet die Basis der Website, während das Audio-Toolkit sauber über die Plugin-Architektur eingebunden ist."
+        },
+        {
+          "title": "React-Oberfläche",
+          "detail": "Das Plugin stellt eine React-basierte Oberfläche für die interaktiven Audio-Werkzeuge bereit. Komponentenbasierte Screens sorgen für ein einheitliches Layout über alle Funktionen hinweg."
+        },
+        {
+          "title": "JavaScript-Workflows",
+          "detail": "JavaScript verknüpft gewählte Funktion, Dateiauswahl und Oberflächenstatus. Die öffentlichen Seiten erklären jeden Schritt vor Beginn der Verarbeitung."
+        }
+      ],
+      "value": [
+        "Spezialisierte Audio-Operationen für Creator und Alltags-Nutzer mühelos nutzbar machen.",
+        "Verwandte Workflows als stimmiges Produkt statt einzelner verstreuter Seiten bündeln.",
+        "Besucherinnen und Besuchern vor dem Start bei der Wahl des richtigen Formats helfen."
+      ]
+    },
+    "speedtest": {
+      "category": "Netzwerkdiagnose · Webanwendung",
+      "description": "Ein Erlebnis für Internet-Geschwindigkeit und Verbindungsdiagnose, gebaut für maximale Klarheit.",
+      "problem": "Technische Verbindungswerte so darstellen, dass Menschen sie unmittelbar einordnen können.",
+      "process": "Download-, Upload- und Latenzmessungen stehen direkt neben Testverlauf und Diagnose-Werkzeugen.",
+      "decisions": "Eine prominente Start-Aktion, eine lesbare Messhierarchie und praxisnahe Hinweise machen die Oberfläche zielgerichtet.",
+      "results": "Ein veröffentlichtes digitales Erlebnis, das Angebot, Inhalte und zentrale Nutzerwege zusammenführt. Entdecken Sie das Live-Projekt im Kontext.",
+      "technologyNote": "Ein individuelles WordPress-Theme und eine JavaScript-Oberfläche präsentieren Messwerte über das Cloudflare-Netzwerk.",
+      "purpose": "Nutzerinnen und Nutzern helfen, ihre Internetverbindung zu verstehen, indem Download, Upload und Latenz zusammen mit praktischen Diagnose-Tools und Hinweisen aufbereitet werden.",
+      "audience": "Privatanwender, Remote-Arbeitende und alle, die Browsing-, Streaming-, Upload- oder Reaktionszeit-Probleme untersuchen.",
+      "experience": [
+        {
+          "title": "Dem Test einen klaren Startpunkt geben",
+          "detail": "Ein prominenter Test-Button steht neben einer klar gegliederten Messhierarchie. Bezeichnungen verbinden Fachbegriffe mit alltäglichen Anwendungen wie Downloads, Videoanrufen und Reaktionszeiten."
+        },
+        {
+          "title": "Messwerte nachvollziehbar machen",
+          "detail": "Download, Upload und Ping werden getrennt dargestellt statt in einem abstrakten Gesamtwert versteckt. Begleitende Hinweise erklären, wie man zuverlässigere Messbedingungen schafft."
+        },
+        {
+          "title": "Einen Weg in die Diagnose bieten",
+          "detail": "Verlauf und Diagnose-Tools erweitern das Erlebnis über einen einzelnen Speedtest hinaus und bieten eine fokussierte Oberfläche zur Analyse des Verbindungsverhaltens."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "Individuelles WordPress-Theme",
+          "detail": "Die Website wird über ein eigenes WordPress-Theme ausgeliefert, wodurch sich die Mess-Oberfläche klar von einem generischen Publishing-Template abhebt."
+        },
+        {
+          "title": "JavaScript-Messooberfläche",
+          "detail": "JavaScript steuert den Testablauf, die Anzeige der Messwerte und die ergänzenden Ansichten — technisches Feedback wird so zu einem greifbaren Produkterlebnis."
+        },
+        {
+          "title": "Cloudflare-Netzwerk",
+          "detail": "Die öffentliche Oberfläche weist das Cloudflare-Netzwerk als Messziel aus. Die Werte beschreiben die tatsächliche Verbindung und den Browser zum Testzeitpunkt statt eines theoretischen Tarifversprechens."
+        }
+      ],
+      "value": [
+        "Technische Messdaten in verständliche Download-, Upload- und Latenzwerte übersetzen.",
+        "Nutzerinnen und Nutzern durch praxisnahe Hinweise zeigen, was als Nächstes zu prüfen ist.",
+        "Eine nützliche Marken-Plattform schaffen, die zu regelmäßigen Besuchen einlädt."
+      ]
+    },
+    "abridge-consulting": {
+      "category": "HR-Beratung · Unternehmenswebsite",
+      "description": "Eine leistungsorientierte Website für Personal-, HR- und Organisationsberatung.",
+      "problem": "Die Expertise und Leistungen einer Beratungsfirma leicht erkundbar machen.",
+      "process": "Unternehmensprofil, HR-Lösungen, Training und Entwicklung führen Besucher gezielt in ein Beratungsgespräch.",
+      "decisions": "Markante Typografie und sauber getrennte Leistungsinhalte schaffen einen direkten, geschäftsorientierten Auftritt.",
+      "results": "Ein veröffentlichtes digitales Erlebnis, das Angebot, Inhalte und zentrale Nutzerwege zusammenführt. Entdecken Sie das Live-Projekt im Kontext.",
+      "technologyNote": "WordPress und Elementor liefern eine redaktionell pflegbare Basis für die Leistungsdarstellung.",
+      "purpose": "Die Expertise und Services einer HR-Beratung klar präsentieren und Unternehmen einen seriösen Einstieg für Gespräche über Personal, Recruiting und Weiterentwicklung bieten.",
+      "audience": "Geschäftsführungen, HR-Teams und Organisationen, die Unterstützung bei Recruiting, Personalführung oder Personalentwicklung suchen.",
+      "experience": [
+        {
+          "title": "Klar zeigen, wofür das Unternehmen steht",
+          "detail": "Der Einstieg rückt HR-Lösungen ins Zentrum. Klare Typografie und eine geordnete Leistungshierarchie machen die Kernkompetenz des Beratungshauses sofort erfassbar."
+        },
+        {
+          "title": "Leistungen im Kontext erkunden",
+          "detail": "Eine eigene Leistungsseite gliedert das Beratungsangebot in übersichtliche Themenfelder, sodass konkrete Personalbedarfe direkt mit der passenden Lösung verknüpft werden können."
+        },
+        {
+          "title": "Kontaktaufnahme unkompliziert gestalten",
+          "detail": "Unternehmensinformationen, Leistungsinhalte und Anfrage-Links bilden einen klaren Pfad von der ersten Recherche bis zum Gespräch mit dem Beratungsteam."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "WordPress Content-Management",
+          "detail": "WordPress dient als redaktionell pflegbares Fundament für Unternehmensseiten, Leistungsbeschreibungen und Fachbeiträge."
+        },
+        {
+          "title": "Seitenaufbau mit Elementor",
+          "detail": "Elementor wird für Seitenlayouts und Darstellung eingesetzt und ermöglicht dem Team schnelle Anpassungen an strukturierten Marketinginhalten."
+        },
+        {
+          "title": "JavaScript-Erweiterungen",
+          "detail": "Frontend-Skripte unterstützen interaktive Elemente und Seitenkomponenten. Der Fokus bleibt stets auf einer gut lesbaren, klar navigierbaren Unternehmenswebsite."
+        }
+      ],
+      "value": [
+        "HR-Kompetenz über einen glaubwürdigen, strukturierten Unternehmensauftritt präsentieren.",
+        "Personalanforderungen gezielt mit den passenden Beratungsleistungen verknüpfen.",
+        "Einen klaren Anfrageweg für Organisationen schaffen, die einen Beratungspartner evaluieren."
+      ]
+    },
+    "kingdom-alliance": {
+      "category": "Community · Matchmaking-Plattform",
+      "description": "Eine werteorientierte Plattform für verbindliche Begegnungen und christliches Matchmaking.",
+      "problem": "Den Sinn einer Beziehungsplattform verständlich vermitteln und Besucher sicher in die Mitgliedschaft begleiten.",
+      "process": "Der öffentliche Bereich stellt Profile, Interessen und Kennenlern-Abläufe zusammen mit Hilfe- und Onboarding-Seiten vor.",
+      "decisions": "Warme editoriale Bildsprache und eine klare Erklärung des Ablaufs etablieren einen überlegten, einladenden Ton.",
+      "results": "Ein veröffentlichtes digitales Erlebnis, das Angebot, Inhalte und zentrale Nutzerwege zusammenführt. Entdecken Sie das Live-Projekt im Kontext.",
+      "technologyNote": "React und Vite tragen die Anwendungsoberfläche, ergänzt durch Firebase-Dienste und Tailwind CSS im bestätigten Tech-Stack.",
+      "purpose": "Eine glaubenszentrierte Matchmaking-Plattform vorstellen und zeigen, wie Interessierte von den gemeinsamen Werten in eine bewusste Mitgliedschaft finden.",
+      "audience": "Christliche Singles, die eine Beziehungsplattform auf Basis geteilter Werte und verbindlicher Absichten suchen.",
+      "experience": [
+        {
+          "title": "Den Zweck vor der Registrierung erklären",
+          "detail": "Die öffentliche Website vermittelt zuerst die werteorientierte Ausrichtung und den Community-Kontext, bevor sie zur Mitgliedschaft einlädt — so können Besucher fundiert entscheiden."
+        },
+        {
+          "title": "Den Ablauf nachvollziehbar machen",
+          "detail": "Profile, Interessen und das Kennenlernen werden in klaren Schritten erklärt, sodass das Teilnahmeprinzip schon vor der Kontoerstellung verständlich wird."
+        },
+        {
+          "title": "Unterstützung nah an der Entscheidung halten",
+          "detail": "Über-uns-, FAQ- und Kontaktseiten begleiten das Onboarding, damit Fragen ohne vorherigen Login geklärt werden können."
+        }
+      ],
+      "implementation": [
+        {
+          "title": "React & Vite",
+          "detail": "React trägt die komponentenbasierte Anwendungsoberfläche, während Vite die im Projekt-Manifest bestätigte Entwicklungs- und Build-Umgebung liefert."
+        },
+        {
+          "title": "Firebase-Dienste",
+          "detail": "Firebase bildet als Teil des bestätigten Stacks die Service-Ebene für vernetzte Plattformfunktionen rund um das komponentenbasierte Frontend."
+        },
+        {
+          "title": "Tailwind CSS",
+          "detail": "Tailwind CSS steuert Styling und responsives Layout-System, damit alle Produktansichten eine einheitliche visuelle Sprache sprechen."
+        }
+      ],
+      "value": [
+        "Den werteorientierten Ansatz der Plattform vermitteln, bevor eine Registrierung verlangt wird.",
+        "Mitgliedschaft und Vermittlungsschritte transparent erklären, damit Erwartungen klar sind.",
+        "Onboarding, Hilfe und Community-Informationen in einem stimmigen Erlebnis bündeln."
+      ]
+    }
+  }
+}

@@ -39,7 +39,7 @@ body:has(.mx) > .site-header {
   min-height: 100dvh;
   position: relative;
   overflow-x: clip;
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
 }
 
 /* Fixed faint film-grain overlay */
@@ -67,7 +67,7 @@ body:has(.mx) > .site-header {
   flex-wrap: wrap;
   align-items: center;
   gap: 10px 14px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -91,7 +91,7 @@ body:has(.mx) > .site-header {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -104,7 +104,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-display {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(2.65rem, 6.2vw, 5.7rem);
   line-height: 1.01;
   letter-spacing: -0.035em;
@@ -115,7 +115,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-h2 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(2rem, 4.1vw, 3.55rem);
   line-height: 1.07;
   letter-spacing: -0.03em;
@@ -415,7 +415,7 @@ body:has(.mx) > .site-header {
   display: flex;
   align-items: baseline;
   gap: 18px;
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.8rem, 7vw, 2.8rem);
   color: var(--mx-ink);
   padding: 6px 0;
@@ -423,14 +423,14 @@ body:has(.mx) > .site-header {
 }
 
 .mx-menu nav a small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--mx-cyan);
 }
 
 .mx-menu__mail {
   margin-top: 28px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 14px;
   color: var(--mx-cyan);
 }
@@ -576,7 +576,7 @@ body:has(.mx) > .site-header {
   margin: 34px 0 0;
   padding-top: 22px;
   border-top: 1px solid var(--mx-line);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   letter-spacing: 0.08em;
   color: var(--mx-dim);
@@ -590,7 +590,7 @@ body:has(.mx) > .site-header {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -685,7 +685,7 @@ body:has(.mx) > .site-header {
   background: rgba(15, 15, 24, 0.84);
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   color: var(--mx-ink);
   white-space: nowrap;
@@ -924,7 +924,7 @@ body:has(.mx) > .site-header {
   background: rgba(56, 225, 255, 0.14);
   color: var(--mx-cyan);
   font-size: 9.5px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
 }
 
 .mx-fcard {
@@ -943,7 +943,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-fcard strong {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 20px;
   letter-spacing: -0.02em;
 }
@@ -1027,7 +1027,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-frow span {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   color: var(--mx-cyan);
 }
@@ -1146,7 +1146,7 @@ body:has(.mx) > .site-header {
 .mx-citem small {
   font-size: 9px;
   color: var(--mx-cyan);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
 }
 
 .mx-ccta {
@@ -1234,7 +1234,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-hrings__val strong {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 15px;
 }
 
@@ -1317,7 +1317,7 @@ body:has(.mx) > .site-header {
   border-radius: 11px;
   background: rgba(255, 255, 255, 0.05);
   text-align: center;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
 }
 
@@ -1403,7 +1403,7 @@ body:has(.mx) > .site-header {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid var(--mx-line);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12.5px;
   color: var(--mx-muted);
   white-space: nowrap;
@@ -1446,7 +1446,7 @@ body:has(.mx) > .site-header {
 
 /* ---------- Statement ---------- */
 .mx-statement__text {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.6rem, 3.2vw, 2.85rem);
   line-height: 1.22;
   letter-spacing: -0.025em;
@@ -1471,7 +1471,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-facts dt {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1480,7 +1480,7 @@ body:has(.mx) > .site-header {
 
 .mx-facts dd {
   margin: 0;
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.35rem, 2.1vw, 1.9rem);
   color: var(--mx-ink);
 }
@@ -1544,7 +1544,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-bento__card small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1552,7 +1552,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-bento__card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.35rem, 1.9vw, 1.7rem);
   font-weight: 500;
   margin: 0;
@@ -1616,7 +1616,7 @@ body:has(.mx) > .site-header {
   align-items: center;
   gap: 14px;
   width: 240px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--mx-muted);
 }
@@ -1670,7 +1670,7 @@ body:has(.mx) > .site-header {
 
 .mx-showcase__tag {
   display: inline-block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1679,7 +1679,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-showcase__card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.4rem, 2.2vw, 1.9rem);
   font-weight: 500;
   margin: 0 0 12px;
@@ -1721,7 +1721,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-cat-card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.18rem;
   font-weight: 500;
   margin: 0;
@@ -1752,14 +1752,14 @@ body:has(.mx) > .site-header {
 
 .mx-info-card span {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   color: var(--mx-cyan);
   margin-bottom: 12px;
 }
 
 .mx-info-card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.25rem;
   font-weight: 500;
   margin: 0 0 10px;
@@ -1815,13 +1815,13 @@ body:has(.mx) > .site-header {
 }
 
 .mx-teaser-card small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   color: var(--mx-cyan);
 }
 
 .mx-teaser-card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.18rem;
   font-weight: 500;
   margin: 0;
@@ -1875,7 +1875,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-timeline__meta strong {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 14px;
   color: var(--mx-cyan);
 }
@@ -1887,13 +1887,13 @@ body:has(.mx) > .site-header {
   border-radius: 999px;
   background: rgba(124, 92, 255, 0.16);
   border: 1px solid rgba(124, 92, 255, 0.35);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   color: #cbbdff;
 }
 
 .mx-timeline__body h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.35rem;
   font-weight: 500;
   margin: 0 0 10px;
@@ -1908,7 +1908,7 @@ body:has(.mx) > .site-header {
 
 .mx-timeline__out small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1937,7 +1937,7 @@ body:has(.mx) > .site-header {
 
 .mx-compare__card small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1946,7 +1946,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-compare__card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.65rem;
   font-weight: 500;
   margin: 0 0 12px;
@@ -2007,7 +2007,7 @@ body:has(.mx) > .site-header {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.15rem;
   font-weight: 500;
   color: var(--mx-ink);
@@ -2186,7 +2186,7 @@ body:has(.mx) > .site-header {
   border-radius: 999px;
   background: rgba(91, 214, 149, 0.1);
   border: 1px solid rgba(91, 214, 149, 0.32);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -2219,7 +2219,7 @@ body:has(.mx) > .site-header {
 
 .mx-contact-card small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2234,7 +2234,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-contact-card__link {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.1rem, 1.5vw, 1.32rem);
   color: var(--mx-cyan);
   word-break: break-word;
@@ -2246,7 +2246,7 @@ body:has(.mx) > .site-header {
   border: 1px solid var(--mx-line-strong);
   background: rgba(255, 255, 255, 0.06);
   color: var(--mx-ink);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -2264,7 +2264,7 @@ body:has(.mx) > .site-header {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 18px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--mx-dim);
 }
@@ -2290,7 +2290,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-form-card__head h2 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.75rem;
   font-weight: 500;
   margin: 0 0 6px;
@@ -2447,7 +2447,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-footer__big {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.8rem, 3.2vw, 2.8rem);
   line-height: 1.15;
   margin: 0;
@@ -2467,7 +2467,7 @@ body:has(.mx) > .site-header {
 }
 
 .mx-footer__cols h2 {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;

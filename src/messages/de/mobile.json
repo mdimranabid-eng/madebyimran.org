@@ -1,0 +1,291 @@
+{
+  "profile": {
+    "title": "Freiberuflicher iOS- & Android-App-Entwickler",
+    "headline": "Apps, die auf dem Homescreen bleiben.",
+    "intro": "Ich gestalte und entwickle iOS- und Android-Apps auf nativem Niveau — von der ersten Skizze bis in den App Store und zu Google Play. Ein Entwickler, verantwortlich für Produktdenken, Interface-Design, Engineering und Launch."
+  },
+  "techStack": [
+    "Swift",
+    "SwiftUI",
+    "UIKit",
+    "Kotlin",
+    "Jetpack Compose",
+    "Flutter",
+    "React Native",
+    "Firebase",
+    "Supabase",
+    "Node.js",
+    "REST & GraphQL",
+    "Stripe",
+    "Apple Pay",
+    "Google Pay",
+    "Push-Benachrichtigungen",
+    "Karten & Standort",
+    "In-App-Käufe",
+    "Analytics"
+  ],
+  "services": [
+    {
+      "title": "iOS-App-Entwicklung",
+      "short": "Swift · SwiftUI · iPhone & iPad",
+      "detail": "Flüssige, native iPhone- und iPad-Apps, die sich auf iOS völlig selbstverständlich anfühlen — gebaut mit Swift und SwiftUI und bis zu Haptik und Animationen verfeinert."
+    },
+    {
+      "title": "Android-App-Entwicklung",
+      "short": "Kotlin · Jetpack Compose · Material 3",
+      "detail": "Moderne Android-Apps mit Kotlin und Jetpack Compose, abgestimmt auf die enorme Vielfalt an Android-Geräten, Bildschirmgrößen und OS-Versionen."
+    },
+    {
+      "title": "Plattformübergreifende Apps",
+      "short": "Flutter · React Native",
+      "detail": "Eine gemeinsame Codebasis für iOS und Android, wenn Markteinführungszeit und Budget zählen — ohne auf ein hochwertiges, plattformgerechtes Gefühl zu verzichten."
+    },
+    {
+      "title": "UI / UX & Prototyping",
+      "short": "Flows · Wireframes · Design-Systeme",
+      "detail": "Nutzerreisen, Wireframes, High-Fidelity-Screens und klickbare Prototypen, die Sie vor der ersten Zeile Code mit echten Menschen testen können."
+    },
+    {
+      "title": "Backend, APIs & Integrationen",
+      "short": "Auth · Daten · Zahlungen · Push",
+      "detail": "Konten, Datenbanken, Zahlungen, Benachrichtigungen, Karten und Drittanbieter-APIs — die vernetzten Dienste, die eine App im Alltag wirklich nützlich machen."
+    },
+    {
+      "title": "Launch, Pflege & Wachstum",
+      "short": "App Store · Google Play · Updates",
+      "detail": "Store-Einträge, Prüfrichtlinien, Release-Management, Absturzüberwachung, OS-Updates und neue Funktionen nach dem Start."
+    }
+  ],
+  "showcase": [
+    {
+      "kicker": "Design",
+      "title": "Oberflächen, die sich mühelos anfühlen",
+      "detail": "Klare Hierarchie, großzügige Touch-Ziele und Bewegung, die verständlich macht, was gerade passiert ist. Jeder Screen ist für die Einhand-Bedienung am echten Smartphone gedacht."
+    },
+    {
+      "kicker": "Engineering",
+      "title": "Natives Tempo, flüssig mit 60–120 fps",
+      "detail": "Listen, die nie ruckeln, Bilder, die sofort laden, und Übergänge, die dem Daumen folgen — auf Flaggschiffen ebenso wie auf Mittelklasse-Geräten."
+    },
+    {
+      "kicker": "Vernetzt",
+      "title": "Daten, Sync & Push sauber umgesetzt",
+      "detail": "Sicherer Login, Offline-First-Datenhaltung, Echtzeit-Synchronisation und Push-Mitteilungen, die Menschen aus den richtigen Gründen zurückbringen."
+    },
+    {
+      "kicker": "Launch",
+      "title": "Bereit für Store, Prüfung und Zukunft",
+      "detail": "App-Store- und Google-Play-Einreichung komplett aus einer Hand, gefolgt von Monitoring, Updates und einer klaren Roadmap für die nächsten Ausbaustufen."
+    }
+  ],
+  "appCategories": [
+    {
+      "title": "Fintech & Wallets",
+      "detail": "Guthaben, Überweisungen, Karten und sichere Zahlungen."
+    },
+    {
+      "title": "E-Commerce",
+      "detail": "Produktkataloge, Warenkörbe, Checkout und Bestellverfolgung."
+    },
+    {
+      "title": "Buchung & Services",
+      "detail": "Terminplanung, Reservierungen und On-Demand-Dienste."
+    },
+    {
+      "title": "Gesundheit & Fitness",
+      "detail": "Aktivität, Gewohnheiten, Tracking und Wohlbefinden."
+    },
+    {
+      "title": "Bildung",
+      "detail": "Kurse, Quizze, Lernfortschritt und Videolernen."
+    },
+    {
+      "title": "Business & interne Tools",
+      "detail": "Außendienstteams, Inspektionen, CRM und Dashboards."
+    },
+    {
+      "title": "Community & Social",
+      "detail": "Profile, Feeds, Messaging und Matching."
+    },
+    {
+      "title": "Medien & Inhalte",
+      "detail": "Video, Audio, Artikel und Abonnements."
+    }
+  ],
+  "process": [
+    {
+      "title": "Erstgespräch",
+      "duration": "Tag 1",
+      "detail": "Wir sprechen über Ihre Idee, Ihre Nutzer, Ihre Ziele und Ihr Budget. Ich stelle die wichtigen Fragen früh, damit wir das Richtige bauen.",
+      "output": "Ein gemeinsames Verständnis und eine empfohlene Plattform-Strategie."
+    },
+    {
+      "title": "Produktstrategie & Umfang",
+      "duration": "Woche 1",
+      "detail": "Wir definieren die zentralen Nutzerreisen sowie den kleinsten wertvollen ersten Release (MVP) und priorisieren Funktionen in einer klaren Roadmap.",
+      "output": "Funktionsliste, User-Flows, Zeitplan und verbindliche Aufwandschätzung."
+    },
+    {
+      "title": "UX-Wireframes",
+      "duration": "Woche 1–2",
+      "detail": "Low-Fidelity-Screens zeichnen jeden Schritt des Erlebnisses vor. Hier lassen sich Richtungswechsel schnell und günstig testen und frei verfeinern.",
+      "output": "Klickbarer Wireframe-Prototyp."
+    },
+    {
+      "title": "UI-Design & Design-System",
+      "duration": "Woche 2–3",
+      "detail": "High-Fidelity-Screens in Ihrer Marke gemäß Apple Human Interface Guidelines und Material Design 3 — samt wiederverwendbarer Komponentenbibliothek.",
+      "output": "Pixelgenaue Screens, Prototyp und Design-System."
+    },
+    {
+      "title": "Entwicklungs-Sprints",
+      "duration": "Wöchentlich",
+      "detail": "Die App entsteht in kurzen Sprints. Jede Woche installieren Sie einen neuen Build direkt auf Ihrem eigenen Smartphone via TestFlight oder Google Play Internal Testing.",
+      "output": "Jede Woche lauffähige Builds und ein transparentes Fortschritts-Board."
+    },
+    {
+      "title": "Backend & Integrationen",
+      "duration": "Parallel",
+      "detail": "Authentifizierung, Datenbank, APIs, Zahlungen, Push-Benachrichtigungen, Analytics und Admin-Werkzeuge werden angebunden und abgesichert.",
+      "output": "Eine vernetzte, produktionsreife App."
+    },
+    {
+      "title": "Qualitätssicherung",
+      "duration": "Laufend",
+      "detail": "Tests auf echten iPhones und Android-Geräten verschiedener Größen und OS-Versionen sowie Prüfungen auf Performance, Barrierefreiheit und Grenzfälle.",
+      "output": "Ein stabiler, absturzfreier Release-Kandidat."
+    },
+    {
+      "title": "Store-Launch",
+      "duration": "Launch-Woche",
+      "detail": "Screenshots, Store-Texte, Datenschutzangaben und Einreichung bei App Store und Google Play — inklusive Bearbeitung möglicher Review-Rückfragen.",
+      "output": "Ihre App live in beiden Stores."
+    },
+    {
+      "title": "Pflege, Updates & Wachstum",
+      "duration": "Laufend",
+      "detail": "Absturz-Monitoring, Kompatibilität mit neuen OS-Versionen, Analytics-Auswertung und neue Funktionen auf Basis echten Nutzerverhaltens.",
+      "output": "Eine gesunde App, die sich kontinuierlich weiterentwickelt."
+    }
+  ],
+  "iosFeatures": [
+    {
+      "title": "SwiftUI & UIKit",
+      "detail": "Modernes deklaratives UI mit SwiftUI und UIKit überall dort, wo feingranulare Kontrolle gefragt ist."
+    },
+    {
+      "title": "Face ID & Keychain",
+      "detail": "Sichere biometrische Anmeldung und verschlüsselte Speicherung von Zugangsdaten."
+    },
+    {
+      "title": "Apple Pay & StoreKit",
+      "detail": "Ein-Tipp-Zahlungen, Abonnements und In-App-Käufe."
+    },
+    {
+      "title": "Widgets & Live-Aktivitäten",
+      "detail": "Homescreen-Widgets sowie Updates auf dem Sperrbildschirm und in der Dynamic Island."
+    },
+    {
+      "title": "Push & Hintergrundaufgaben",
+      "detail": "Punktgenaue Benachrichtigungen und Background-Refresh, die den Akku schonen."
+    },
+    {
+      "title": "iPad, Apple Watch & mehr",
+      "detail": "Adaptive Layouts für das iPad und Begleit-Erlebnisse über Apple-Geräte hinweg."
+    },
+    {
+      "title": "HealthKit, MapKit, ARKit",
+      "detail": "Tiefe Integration in Apple-Frameworks, wann immer Ihr Produkt sie benötigt."
+    },
+    {
+      "title": "TestFlight & App Store",
+      "detail": "Beta-Tests, Einrichtung von App Store Connect und prüfbereite Einreichungen."
+    }
+  ],
+  "androidFeatures": [
+    {
+      "title": "Kotlin & Jetpack Compose",
+      "detail": "Modernes, prägnantes Kotlin mit Compose für schnelles, konsistentes UI."
+    },
+    {
+      "title": "Material Design 3",
+      "detail": "Dynamische Farben, adaptive Komponenten und native Android-Muster."
+    },
+    {
+      "title": "Geräteabdeckung",
+      "detail": "Getestet über verschiedene Bildschirmgrößen, Pixeldichten, Foldables und Android-Versionen."
+    },
+    {
+      "title": "Google Pay & Billing",
+      "detail": "Sichere Zahlungen, Abonnements und In-App-Produkte."
+    },
+    {
+      "title": "Firebase & FCM",
+      "detail": "Authentifizierung, Firestore, Crashlytics und Firebase Cloud Messaging."
+    },
+    {
+      "title": "Karten & Standort",
+      "detail": "Google Maps, Geofencing und standortbezogene Erlebnisse."
+    },
+    {
+      "title": "Offline-First mit Room",
+      "detail": "Lokale Datenbanken und Synchronisation, damit die App auch ohne Netz funktioniert."
+    },
+    {
+      "title": "Google-Play-Launch",
+      "detail": "Play-Console-Einrichtung, gestaffelte Rollouts und richtlinienkonforme Releases."
+    }
+  ],
+  "principles": [
+    {
+      "title": "Immer natives Spielgefühl",
+      "detail": "Plattform-Konventionen, Gesten und Haptik, damit sich die App anfühlt, als gehöre sie auf das Gerät."
+    },
+    {
+      "title": "Performance ist ein Feature",
+      "detail": "Schnelle Starts, flüssiges Scrollen und sparsamer Speicherverbrauch — denn langsame Apps werden gelöscht."
+    },
+    {
+      "title": "Sicherheit ab Werk",
+      "detail": "Verschlüsselte Speicherung, abgesicherte APIs und datensparsame Verarbeitung vom ersten Tag an."
+    },
+    {
+      "title": "Für alle zugänglich",
+      "detail": "Dynamic Type, VoiceOver- und TalkBack-Unterstützung sowie geprüfte Kontraste und Touch-Ziele."
+    },
+    {
+      "title": "Alles gehört Ihnen",
+      "detail": "Quellcode, Design-Dateien, Store-Konten und Zugangsdaten bleiben vollständig bei Ihnen — kein Lock-in."
+    },
+    {
+      "title": "Klare Kommunikation",
+      "detail": "Wöchentliche Builds, ehrliche Status-Updates und ein fester Ansprechpartner über das gesamte Projekt."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Soll ich für iOS, Android oder beide Plattformen entwickeln?",
+      "a": "Das hängt von Ihrer Zielgruppe und Ihrem Budget ab. In Saudi-Arabien und den Golfstaaten ist das iPhone bei anspruchsvollen Zielgruppen stark verbreitet, während in vielen anderen Märkten Android dominiert. Ich empfehle native Entwicklung oder Cross-Platform passend zu Nutzern, Funktionen und Zeitplan."
+    },
+    {
+      "q": "Wie lange dauert die Entwicklung einer App?",
+      "a": "Ein fokussiertes MVP benötigt typischerweise 8–14 Wochen vom Design bis zum Store-Launch. Größere Produkte setzen wir in Phasen um, damit Sie früh starten und gezielt wachsen können."
+    },
+    {
+      "q": "Nativ oder Cross-Platform — was ist besser?",
+      "a": "Nativ (Swift / Kotlin) bietet maximale Performance und tiefste Plattform-Integration. Cross-Platform (Flutter / React Native) teilt eine Codebasis und kann Kosten sowie Entwicklungszeit senken. Beides ermöglicht ein erstklassiges Ergebnis — entscheidend ist Ihr Produkt."
+    },
+    {
+      "q": "Gehört mir der Quellcode?",
+      "a": "Ja. Code, Designs und Store-Einträge gehören vollständig Ihnen. Alles wird in Ihren eigenen Repositories und Entwicklerkonten bereitgestellt."
+    },
+    {
+      "q": "Unterstützen Sie auch nach dem Launch weiter?",
+      "a": "Selbstverständlich. Ich biete laufende Betreuungsmodelle für OS-Updates, Fehlerbehebung, Monitoring und neue Funktionen an."
+    },
+    {
+      "q": "Arbeiten Sie auch mit Kunden außerhalb Saudi-Arabiens?",
+      "a": "Ja — ich arbeite remote mit Kundinnen und Kunden im gesamten GCC, in Indien und weltweit und richte Termine flexibel nach Ihrer Zeitzone aus."
+    }
+  ]
+}

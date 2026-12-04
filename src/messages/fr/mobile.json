@@ -1,0 +1,291 @@
+{
+  "profile": {
+    "title": "Développeur freelance d’applications iOS & Android",
+    "headline": "Des apps que l’on garde sur son écran d’accueil.",
+    "intro": "Je conçois et développe des applications iOS et Android de qualité native — de la première esquisse jusqu’à l’App Store et Google Play. Un seul développeur responsable de la réflexion produit, du design d’interface, de l’ingénierie et du lancement."
+  },
+  "techStack": [
+    "Swift",
+    "SwiftUI",
+    "UIKit",
+    "Kotlin",
+    "Jetpack Compose",
+    "Flutter",
+    "React Native",
+    "Firebase",
+    "Supabase",
+    "Node.js",
+    "REST & GraphQL",
+    "Stripe",
+    "Apple Pay",
+    "Google Pay",
+    "Notifications push",
+    "Cartes & géolocalisation",
+    "Achats intégrés",
+    "Analytique"
+  ],
+  "services": [
+    {
+      "title": "Développement d’applications iOS",
+      "short": "Swift · SwiftUI · iPhone & iPad",
+      "detail": "Des applications iPhone et iPad fluides et natives qui semblent chez elles sur iOS — conçues avec Swift et SwiftUI et peaufinées jusque dans les retours haptiques et les animations."
+    },
+    {
+      "title": "Développement d’applications Android",
+      "short": "Kotlin · Jetpack Compose · Material 3",
+      "detail": "Des applications Android modernes avec Kotlin et Jetpack Compose, adaptées à la diversité des appareils, des formats d’écran et des versions d’OS."
+    },
+    {
+      "title": "Applications multiplateformes",
+      "short": "Flutter · React Native",
+      "detail": "Une base de code unique pour iOS et Android lorsque le délai de mise sur le marché et le budget comptent — sans sacrifier la sensation de qualité ni les codes de chaque plateforme."
+    },
+    {
+      "title": "UI / UX & prototypage",
+      "short": "Parcours · Wireframes · Design systems",
+      "detail": "Parcours utilisateurs, wireframes, écrans haute fidélité et prototypes cliquables à tester avec de vrais utilisateurs avant d’écrire la première ligne de code."
+    },
+    {
+      "title": "Back-end, API & intégrations",
+      "short": "Auth · Données · Paiements · Push",
+      "detail": "Comptes, bases de données, paiements, notifications, cartographie et API tierces — tous les services connectés qui rendent une application véritablement utile."
+    },
+    {
+      "title": "Lancement, suivi & évolution",
+      "short": "App Store · Google Play · Mises à jour",
+      "detail": "Fiches stores, conformité aux règles de validation, gestion des versions, suivi des crashs, mises à jour OS et nouvelles fonctionnalités après le lancement."
+    }
+  ],
+  "showcase": [
+    {
+      "kicker": "Design",
+      "title": "Des interfaces qui paraissent évidentes",
+      "detail": "Hiérarchie limpide, zones tactiles généreuses et animations qui expliquent chaque action. Chaque écran est pensé pour une prise en main naturelle à une main sur un téléphone réel."
+    },
+    {
+      "kicker": "Ingénierie",
+      "title": "Vitesse native, fluidité à 60–120 fps",
+      "detail": "Des listes qui ne saccadent jamais, des images instantanées et des transitions qui suivent votre pouce — sur les téléphones phares comme sur les modèles plus modestes."
+    },
+    {
+      "kicker": "Connecté",
+      "title": "Données, synchronisation & notifications maîtrisées",
+      "detail": "Connexion sécurisée, données disponibles hors ligne, synchronisation temps réel et notifications push pertinentes qui font revenir vos utilisateurs pour de bonnes raisons."
+    },
+    {
+      "kicker": "Lancement",
+      "title": "Prête pour les stores, prête pour la suite",
+      "detail": "Soumission complète sur l’App Store et Google Play prise en charge de bout en bout, suivie du monitoring, des mises à jour et d’une feuille de route d’évolution."
+    }
+  ],
+  "appCategories": [
+    {
+      "title": "Fintech & portefeuilles",
+      "detail": "Soldes, virements, cartes et paiements sécurisés."
+    },
+    {
+      "title": "E-commerce",
+      "detail": "Catalogues, paniers, paiement et suivi de commandes."
+    },
+    {
+      "title": "Réservation & services",
+      "detail": "Planification, réservations et services à la demande."
+    },
+    {
+      "title": "Santé & fitness",
+      "detail": "Activité physique, habitudes, suivi et bien-être."
+    },
+    {
+      "title": "Éducation",
+      "detail": "Cours, quiz, suivi de progression et apprentissage vidéo."
+    },
+    {
+      "title": "Entreprise & outils internes",
+      "detail": "Équipes terrain, inspections, CRM et tableaux de bord."
+    },
+    {
+      "title": "Communauté & social",
+      "detail": "Profils, fils d’actualité, messagerie et mise en relation."
+    },
+    {
+      "title": "Médias & contenus",
+      "detail": "Vidéo, audio, articles et abonnements."
+    }
+  ],
+  "process": [
+    {
+      "title": "Appel découverte",
+      "duration": "Jour 1",
+      "detail": "Nous échangeons sur votre idée, vos utilisateurs, vos objectifs et votre budget. Je pose les bonnes questions dès le départ pour bâtir le produit juste.",
+      "output": "Une vision partagée et une recommandation technique claire."
+    },
+    {
+      "title": "Stratégie produit & périmètre",
+      "duration": "Semaine 1",
+      "detail": "Nous définissons les parcours essentiels et la première version utile la plus ciblée (MVP), puis hiérarchisons les fonctionnalités dans une feuille de route précise.",
+      "output": "Liste des fonctionnalités, flux utilisateurs, calendrier et devis forfaitaire."
+    },
+    {
+      "title": "Wireframes UX",
+      "duration": "Semaines 1–2",
+      "detail": "Des écrans basse fidélité cartographient chaque étape de l’expérience. Modifier une direction ici est rapide et économique — nous itérons donc librement.",
+      "output": "Prototype wireframe cliquable."
+    },
+    {
+      "title": "Design UI & design system",
+      "duration": "Semaines 2–3",
+      "detail": "Des écrans haute fidélité à votre image, respectant les Apple Human Interface Guidelines et Material Design 3, accompagnés d’une bibliothèque de composants réutilisables.",
+      "output": "Écrans soignés au pixel près, prototype et design system."
+    },
+    {
+      "title": "Sprints de développement",
+      "duration": "Hebdomadaire",
+      "detail": "L’application est développée par cycles courts. Chaque semaine, vous installez une nouvelle version sur votre propre téléphone via TestFlight ou les tests internes Google Play.",
+      "output": "Des builds fonctionnels chaque semaine et un tableau d’avancement transparent."
+    },
+    {
+      "title": "Back-end & intégrations",
+      "duration": "En parallèle",
+      "detail": "Authentification, base de données, API, paiements, notifications push, analytique et outils d’administration sont connectés et sécurisés.",
+      "output": "Une application connectée et prête pour la production."
+    },
+    {
+      "title": "Assurance qualité",
+      "duration": "En continu",
+      "detail": "Tests sur de véritables iPhone et appareils Android de formats et versions d’OS variés, avec vérification de la performance, de l’accessibilité et des cas limites.",
+      "output": "Une version candidate stable et exempte de crashs."
+    },
+    {
+      "title": "Lancement sur les stores",
+      "duration": "Semaine de lancement",
+      "detail": "Captures d’écran, fiches descriptives, déclarations de confidentialité et soumission à l’App Store et Google Play — y compris la gestion des retours de validation.",
+      "output": "Votre application en ligne sur les deux stores."
+    },
+    {
+      "title": "Suivi, mises à jour & croissance",
+      "duration": "Continu",
+      "detail": "Surveillance des crashs, compatibilité avec les nouvelles versions d’OS, analyse des usages et nouvelles fonctionnalités guidées par le comportement réel de vos utilisateurs.",
+      "output": "Une application saine qui continue de progresser."
+    }
+  ],
+  "iosFeatures": [
+    {
+      "title": "SwiftUI & UIKit",
+      "detail": "Interface déclarative moderne avec SwiftUI, et UIKit dès qu’un contrôle fin s’impose."
+    },
+    {
+      "title": "Face ID & Trousseau (Keychain)",
+      "detail": "Connexion biométrique sécurisée et stockage chiffré des identifiants."
+    },
+    {
+      "title": "Apple Pay & StoreKit",
+      "detail": "Paiements en un geste, abonnements et achats intégrés."
+    },
+    {
+      "title": "Widgets & Activités en direct",
+      "detail": "Widgets d’écran d’accueil, écran verrouillé et mises à jour sur Dynamic Island."
+    },
+    {
+      "title": "Push & tâches en arrière-plan",
+      "detail": "Notifications opportunes et rafraîchissement en tâche de fond respectueux de la batterie."
+    },
+    {
+      "title": "iPad, Apple Watch & écosystème",
+      "detail": "Mises en page adaptatives pour iPad et expériences compagnons sur les appareils Apple."
+    },
+    {
+      "title": "HealthKit, MapKit, ARKit",
+      "detail": "Intégration poussée aux frameworks Apple lorsque votre produit l’exige."
+    },
+    {
+      "title": "TestFlight & App Store",
+      "detail": "Tests bêta, configuration App Store Connect et soumissions prêtes pour validation."
+    }
+  ],
+  "androidFeatures": [
+    {
+      "title": "Kotlin & Jetpack Compose",
+      "detail": "Code Kotlin moderne et concis allié à Compose pour une interface rapide et cohérente."
+    },
+    {
+      "title": "Material Design 3",
+      "detail": "Couleurs dynamiques, composants adaptatifs et usages natifs Android."
+    },
+    {
+      "title": "Couverture d’appareils",
+      "detail": "Testé sur de multiples tailles d’écran, densités, appareils pliables et versions Android."
+    },
+    {
+      "title": "Google Pay & Facturation",
+      "detail": "Paiements sécurisés, abonnements et achats intégrés."
+    },
+    {
+      "title": "Firebase & FCM",
+      "detail": "Authentification, Firestore, Crashlytics et Firebase Cloud Messaging."
+    },
+    {
+      "title": "Cartes & géolocalisation",
+      "detail": "Google Maps, géorepérage (geofencing) et expériences contextuelles liées à la position."
+    },
+    {
+      "title": "Hors-ligne d’abord avec Room",
+      "detail": "Bases de données locales et synchronisation pour fonctionner même sans réseau."
+    },
+    {
+      "title": "Lancement Google Play",
+      "detail": "Configuration Play Console, déploiements progressifs et sorties conformes aux règles."
+    }
+  ],
+  "principles": [
+    {
+      "title": "Sensation native, toujours",
+      "detail": "Conventions de plateforme, gestes et retours haptiques qui donnent à l’application toute sa place sur l’appareil."
+    },
+    {
+      "title": "La performance est une fonctionnalité",
+      "detail": "Démarrage rapide, défilement fluide et gestion soignée de la mémoire — parce qu’une application lente finit désinstallée."
+    },
+    {
+      "title": "Sécurité par défaut",
+      "detail": "Stockage chiffré, API sécurisées et gestion respectueuse des données dès le premier jour."
+    },
+    {
+      "title": "Accessible à tous",
+      "detail": "Prise en charge de Dynamic Type, VoiceOver et TalkBack, contrastes et zones tactiles vérifiés."
+    },
+    {
+      "title": "Vous êtes propriétaire de tout",
+      "detail": "Code source, fichiers de design, comptes stores et accès vous appartiennent intégralement — aucune dépendance forcée."
+    },
+    {
+      "title": "Communication transparente",
+      "detail": "Versions hebdomadaires, points d’avancement honnêtes et un interlocuteur unique tout au long du projet."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Dois-je développer pour iOS, Android ou les deux ?",
+      "a": "Cela dépend de votre audience et de votre budget. En Arabie saoudite et dans les pays du CCG, l’usage de l’iPhone est très élevé auprès des publics exigeants, tandis qu’Android domine de nombreux autres marchés. Je vous recommanderai du natif ou du multiplateforme selon vos utilisateurs, vos fonctionnalités et votre calendrier."
+    },
+    {
+      "q": "Combien de temps faut-il pour développer une application ?",
+      "a": "Un MVP ciblé demande généralement 8 à 14 semaines, du design jusqu’à la publication sur les stores. Les produits plus vastes sont livrés par phases pour vous permettre de lancer tôt et d’enrichir progressivement."
+    },
+    {
+      "q": "Natif ou multiplateforme : quelle est la meilleure approche ?",
+      "a": "Le natif (Swift / Kotlin) offre les meilleures performances et l’intégration la plus fine avec la plateforme. Le multiplateforme (Flutter / React Native) partage une base de code unique et permet de réduire les coûts et les délais. Les deux permettent d’atteindre un résultat haut de gamme ; le choix dépend de votre produit."
+    },
+    {
+      "q": "Serai-je propriétaire du code source ?",
+      "a": "Oui. Le code, les maquettes et les fiches stores vous appartiennent. Tout est livré directement dans vos propres dépôts et comptes développeur."
+    },
+    {
+      "q": "Pouvez-vous assurer le suivi après le lancement ?",
+      "a": "Bien sûr. Je propose des formules de suivi continu couvrant les mises à jour d’OS, les correctifs, la surveillance technique et l’ajout de nouvelles fonctionnalités."
+    },
+    {
+      "q": "Travaillez-vous avec des clients hors d’Arabie saoudite ?",
+      "a": "Oui — je collabore à distance avec des clients dans tout le CCG, en Inde et partout dans le monde, en calant nos échanges sur votre fuseau horaire."
+    }
+  ]
+}

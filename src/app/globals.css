@@ -22,7 +22,7 @@ body {
   margin: 0;
   background: var(--ink);
   color: var(--paper);
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 a {
@@ -92,7 +92,7 @@ svg {
   display: block;
 }
 .small-mono {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 10px;
   line-height: 1.6;
   letter-spacing: 0.07em;
@@ -308,7 +308,7 @@ svg {
   margin: 0 0 24px;
 }
 .world-film h2 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(52px, 5.3vw, 88px);
   letter-spacing: -2px;
 }
@@ -453,7 +453,7 @@ svg {
   justify-content: space-between;
 }
 .mock-brand {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-weight: 500;
   font-size: clamp(16px, 2vw, 30px);
   letter-spacing: -1px;
@@ -496,7 +496,7 @@ svg {
   font-size: clamp(6px, 0.7vw, 10px);
 }
 .mock-copy .mock-headline {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(22px, 3vw, 46px);
   line-height: 0.95;
   margin: 9px 0 20px;
@@ -575,7 +575,7 @@ svg {
   font-size: clamp(13px, 1.7vw, 24px);
 }
 .phone-screen .phone-headline {
-  font-family: var(--font-display);
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk);
   font-size: clamp(12px, 1.7vw, 24px);
   line-height: 1.05;
   margin: 10% 0;
@@ -627,7 +627,7 @@ svg {
 }
 .film-page h1,
 .film-page h2 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
 }
 .film-hero {
   height: calc(100svh - 96px);
@@ -752,12 +752,12 @@ svg {
   display: flex;
   justify-content: space-between;
   color: var(--muted);
-  font-family: var(--font-mono);
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk);
   font-size: 10px;
   margin: 20px 0 12px;
 }
 .film-card h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk);
   font-size: 36px;
   margin: 0 0 8px;
   letter-spacing: -0.4px;
@@ -793,7 +793,7 @@ svg {
   transform: translate(8px, -8px);
 }
 .film-page .closing-cta a {
-  font-family: var(--font-display);
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk);
 }
 .site-footer {
   padding: 30px var(--gutter);
@@ -908,7 +908,7 @@ svg {
   background: #dce3d5;
 }
 .phone-feature .phone-screen .phone-headline {
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk);
   font-weight: 500;
 }
 .case-caption {
@@ -1169,7 +1169,7 @@ svg {
   padding-top: 80px;
 }
 .about-intro h1 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk);
   font-size: clamp(58px, 6vw, 95px);
   letter-spacing: -2px;
   line-height: 1;
@@ -1194,7 +1194,7 @@ svg {
   bottom: 25px;
   left: 25px;
   color: white;
-  font-family: var(--font-display);
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk);
   font-style: normal;
   font-size: 25px;
   text-shadow: 0 1px 10px #000;
@@ -1303,7 +1303,7 @@ svg {
   margin-bottom: 20px;
 }
 .dialog-heading h2 {
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk);
   font-size: 18px;
   margin: 0;
 }
@@ -1328,7 +1328,7 @@ svg {
   background: #1c2820;
 }
 .video-empty h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk);
   font-size: 40px;
   margin: 20px 0 10px;
 }
@@ -1350,7 +1350,7 @@ svg {
   justify-content: center;
 }
 .not-found h1 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk);
   font-size: clamp(60px, 8vw, 120px);
   line-height: 1;
   margin: 25px 0 40px;
@@ -2391,7 +2391,7 @@ body {
 h1,
 h2,
 h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-weight: 400;
 }
 .brand,
@@ -3846,7 +3846,7 @@ body:has(.glass-hero-section) .site-header {
   display: flex;
   flex-direction: column;
   gap: 14px;
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
 }
 .glass-review-notice {
   position: absolute;
@@ -4497,7 +4497,7 @@ body:has(.glass-hero-section) .site-header {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
   letter-spacing: -0.05em;
 }
 .glass-review-brand svg {
@@ -4570,7 +4570,7 @@ body:has(.ds-page) > .site-header {
   --ds-red: #e81919;
   background: var(--ds-bg);
   color: var(--ds-ink);
-  font-family: var(--font-studio), Arial, sans-serif;
+  font-family: var(--font-studio), var(--font-sans-ar), var(--font-cjk), Arial, sans-serif;
   overflow: clip;
 }
 .ds-page :is(h1, h2, h3, p) {
@@ -5749,3 +5749,76 @@ body:has(.film-archive-hero) .site-header { display:none; }
 .film-page .closing-cta p { font-size:clamp(16px,calc(.85rem + .25vw),24px); }
 body:has(.film-archive-hero) .site-footer { font-size:clamp(14px,calc(.7rem + .25vw),22px); line-height:1.6; }
 .film-page .section-heading h2 { font-size:clamp(36px,5vw,130px); }
+
+/* ---------- Language switcher (site-wide i18n) ---------- */
+.site-header__end {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.lang-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  border-radius: 999px;
+  padding: 7px 26px 7px 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+.lang-switch__globe {
+  opacity: 0.85;
+  flex: none;
+}
+.lang-switch select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  border-radius: 0;
+}
+.lang-switch select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.lang-switch select option {
+  color: #211e24;
+  background: #fff;
+}
+.lang-switch::after {
+  content: "";
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  margin-top: -2px;
+  width: 5px;
+  height: 5px;
+  border-right: 1.4px solid currentColor;
+  border-bottom: 1.4px solid currentColor;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+html[dir="rtl"] .lang-switch {
+  padding: 7px 12px 7px 26px;
+}
+html[dir="rtl"] .lang-switch::after {
+  right: auto;
+  left: 11px;
+  transform: rotate(225deg);
+}
+@media (max-width: 1000px) {
+  .site-header__end {
+    gap: 10px;
+  }
+}
+

@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "film": "Film",
+    "web": "Websites",
+    "mobile": "Mobile-Apps",
+    "about": "Über mich",
+    "homeAria": "Made by Imran. Startseite",
+    "primaryAria": "Hauptdisziplinen",
+    "mobileMenuAria": "Mobiles Menü",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  },
+  "hero": {
+    "pill": "Unabhängiger Creator · Saudi-Arabien, GCC & Weltweit",
+    "title": "Ich drehe <em>Filme</em>, baue <em>Websites</em> & entwickle <em>Mobile-Apps.</em>",
+    "lede": "Drei eigenständige Disziplinen, ein kompromissloser Anspruch. Ob hinter der Kinokamera, bei der Architektur einer Flaggschiff-Website oder beim Launch einer nativen iOS- & Android-App — ich verwandle ambitionierte Ideen in Werke, die bleiben.",
+    "explore": "Ausgewählte Arbeiten entdecken",
+    "exploreAria": "Ausgewählte Websites entdecken"
+  },
+  "portals": [
+    {
+      "tag": "Kamera · Regie · Schnitt",
+      "title": "Film & Dokumentation",
+      "summary": "Unternehmensporträts, UNESCO-Geopark-Dokumentationen, Industrieautomatisierungsfilme, CSR-Events und Postproduktion auf Studio-Niveau.",
+      "metric": "12 Produktionen · 9 Organisationen",
+      "cta": "Zum Filmstudio",
+      "alt": "Regiesucher und 35-mm-Kinoansicht der Geopark-Filme über Salma und Thadiq"
+    },
+    {
+      "tag": "UI/UX · Full-Stack · Motion",
+      "title": "Website-Entwicklung",
+      "summary": "Maßgeschneiderte Websites, interaktive Webanwendungen und digitale Markenauftritte — entwickelt für Klarheit, Tempo und Conversion.",
+      "metric": "6 Live-Plattformen · Maßgeschneiderter Code",
+      "cta": "Websites entdecken",
+      "alt": "Gestapelte Browser-Vorschau der Live-Websites Polymarph, AudioForge und The Kingdom Alliances"
+    },
+    {
+      "tag": "iOS · Android · Store-Launch",
+      "title": "Mobile-App-Entwicklung",
+      "summary": "Native Swift- & Kotlin- oder plattformübergreifende Flutter- & React-Native-Apps — gestaltet für schnelle Einhand-Bedienung und bis in beide Stores gebracht.",
+      "metric": "iOS & Android · Idee bis Store",
+      "cta": "Mobile-Apps entdecken",
+      "alt": "Drei eigene iOS- und Android-App-Screens — E-Commerce-Katalog, Wallet-Übersicht und Health-Tracker — auf Smartphone-Frames"
+    }
+  ],
+  "portalsAria": "Die drei Studios entdecken",
+  "marqueeLabel": "Organisationen und Plattformen, für die ich gearbeitet habe",
+  "spotlight": {
+    "kicker": "Ausgewählte Arbeiten über alle Medien",
+    "title": "Zwischen <em>den drei Welten</em> wechseln",
+    "tabsAria": "Showcase nach Disziplin filtern",
+    "film": {
+      "eyebrow": "Kamera & Postproduktion",
+      "title": "Geschichten, eingefangen mit Kino-Disziplin.",
+      "copy": "Von wissenschaftlichen KFUPM-Expeditionen im Salma Geopark und 4K-59,94p-Industrieshowcases für SABIC bis zu Unternehmensporträts für Shapoorji Pallonji — umgesetzt von der Vorproduktion bis zu Color Grading und Mischung.",
+      "cta": "Alle 12 Filme ansehen",
+      "secondaryCta": "10-Stufen-Schnittprozess"
+    },
+    "web": {
+      "eyebrow": "Websites & Digitale Plattformen",
+      "title": "Digitale Auftritte, gebaut für Wirkung.",
+      "copy": "Zielgerichtete Websites und Browser-Anwendungen — von kreativen Studio-Flaggschiffen und Beratungsauftritten bis zu leistungsstarken React-Tools und Community-Plattformen.",
+      "cta": "Digital-Studio entdecken",
+      "secondaryCta": "Website planen"
+    },
+    "mobile": {
+      "eyebrow": "iOS- & Android-Engineering",
+      "title": "Apps, die auf dem Homescreen bleiben.",
+      "copy": "Nativ mit Swift/SwiftUI und Kotlin/Jetpack Compose oder plattformübergreifend mit Flutter & React Native — entwickelt in wöchentlichen TestFlight- und Play-Console-Sprints vom ersten Wireframe bis zur Store-Freigabe.",
+      "cta": "Mobile-Apps entdecken",
+      "secondaryCta": "9-Schritte-App-Prozess"
+    },
+    "cards": {
+      "film": [
+        { "title": "Salma Geopark — KFUPM Edition", "meta": "UNESCO Global Geopark · Dokumentation" },
+        { "title": "Shapoorji Pallonji — CAFM-System", "meta": "Unternehmens- & Technologie-Erklärfilm" },
+        { "title": "SABIC — Parkautomatisierung", "meta": "4K 59,94p Industrie-Showcase" }
+      ],
+      "web": [
+        { "title": "Polymarph Media Studio", "meta": "WordPress · Individuelles Theme · GSAP" },
+        { "title": "The Kingdom Alliances", "meta": "React · Vite · Firebase · Tailwind" },
+        { "title": "AudioForge & Utilities Online", "meta": "React · Webanwendungen" }
+      ],
+      "mobile": [
+        { "title": "Native iOS-Entwicklung", "meta": "Swift · SwiftUI · Face ID · Apple Pay" },
+        { "title": "Native Android-Entwicklung", "meta": "Kotlin · Jetpack Compose · Material 3" },
+        { "title": "Design-Systeme & Architektur", "meta": "Prototypen · Wöchentliche Builds · Store-Launch" }
+      ]
+    }
+  },
+  "spotTabs": ["Film & Kino", "Websites", "Mobile-Apps"],
+  "edge": {
+    "kicker": "Der Vorteil",
+    "title": "Drei Disziplinen. <em>Ein verantwortlicher Partner.</em>",
+    "lede": "Die meisten Organisationen beauftragen eine Videoagentur, ein Webstudio und einen App-Freelancer, die nie miteinander sprechen. Die direkte Zusammenarbeit mit einem Creator hält Geschichte, Bildsprache und Technik auf jedem Bildschirm gestochen scharf.",
+    "points": [
+      {
+        "title": "Einheitliche Markensprache",
+        "detail": "Wenn Launch-Film, Website und Mobile-App durch dasselbe Auge geformt werden, spricht jeder Kontaktpunkt mit demselben unverwechselbaren Qualitätsanspruch."
+      },
+      {
+        "title": "Direkt zum Macher",
+        "detail": "Keine Account-Manager und keine Agentur-Ebenen. Sie sprechen direkt mit der Person, die das Bild einrichtet, das UI gestaltet und den Produktivcode schreibt."
+      },
+      {
+        "title": "Gebaut für echte Ergebnisse",
+        "detail": "Von Ausschreibungen auf Vorstandsebene in Saudi-Arabien und den Golfstaaten bis zu weltweiten Software-Launches — jedes Ergebnis ist darauf ausgelegt, Vertrauen zu gewinnen und Aufmerksamkeit zu halten."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Gespräch beginnen",
+    "title": "Bereit, etwas <em>Unvergessliches zu schaffen?</em>",
+    "lede": "Ein Flaggschiff-Film, eine maßgeschneiderte Website, eine native Mobile-App — oder alle drei perfekt verzahnt. Erzählen Sie mir, was Sie bauen, und ich antworte innerhalb von 24 Stunden."
+  },
+  "footer": {
+    "big": "Film. Web. Mobile.",
+    "bigCta": "Kontakt.",
+    "studios": "Studios",
+    "deepDives": "Einblicke",
+    "connect": "Kontakt",
+    "colFilm": "Film & Dokumentation",
+    "colWeb": "Website-Entwicklung",
+    "colMobile": "Mobile-Apps",
+    "colCinematography": "Kamera & Regie",
+    "colEditing": "Schnittprozess",
+    "colProcess": "App-Prozess",
+    "colLetsTalk": "Kontakt",
+    "colAbout": "Über mich",
+    "tagline": "Filmemacher · Website-Entwickler · Mobile-App-Entwickler"
+  }
+}

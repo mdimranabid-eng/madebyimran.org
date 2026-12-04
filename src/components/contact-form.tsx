@@ -1,8 +1,20 @@
 "use client";
 import { useRef, useState, type FormEvent } from "react";
+import { useTranslations } from "next-intl";
 import { content } from "@/content/portfolio";
 
+const filmInterestKeys = [
+  { key: "film", value: "Film & documentary" },
+  { key: "corporate", value: "Corporate & brand film" },
+  { key: "cinematography", value: "Cinematography" },
+  { key: "editing", value: "Video editing & post-production" },
+  { key: "events", value: "Event & CSR coverage" },
+  { key: "webMobile", value: "Web & mobile apps" },
+  { key: "both", value: "A little of both" },
+] as const;
+
 export function ContactForm() {
+  const t = useTranslations("contact.form");
   const [status, setStatus] = useState("");
   const [pending, setPending] = useState(false);
   const [sent, setSent] = useState(false);
@@ -15,7 +27,7 @@ export function ContactForm() {
     const data = new FormData(form);
     setPending(true);
     setSent(false);
-    setStatus("Sending your enquiry…");
+    setStatus(t("sendingStatus"));
     try {
       const result = await fetch("/api/contact", {
         method: "POST",
@@ -24,17 +36,13 @@ export function ContactForm() {
         signal: AbortSignal.timeout(30000),
       });
       const payload = await result.json();
-      setStatus(
-        payload.message || "Please try again or use the email link below.",
-      );
+      setStatus(payload.message || t("fallbackError"));
       if (result.ok) {
         setSent(true);
         form.reset();
       }
     } catch {
-      setStatus(
-        "The connection was interrupted. Please email me directly, or try again in a moment.",
-      );
+      setStatus(t("networkError"));
     } finally {
       setPending(false);
       statusRef.current?.focus({ preventScroll: true });
@@ -45,72 +53,68 @@ export function ContactForm() {
     <form
       onSubmit={submit}
       className="contact-form cx-form"
-      aria-label="Send a project enquiry"
+      aria-label={t("aria")}
       aria-busy={pending}
     >
       <fieldset disabled={pending}>
-        <legend className="sr-only">Your project enquiry</legend>
+        <legend className="sr-only">{t("legend")}</legend>
         <div className="cx-form__row">
           <label className="cx-field">
-            <span>Your name</span>
+            <span>{t("name")}</span>
             <input
               name="name"
               autoComplete="name"
               required
               maxLength={100}
-              placeholder="Your full name"
+              placeholder={t("namePlaceholder")}
             />
           </label>
           <label className="cx-field">
-            <span>Email address</span>
+            <span>{t("email")}</span>
             <input
               name="email"
               type="email"
               autoComplete="email"
               required
               maxLength={254}
-              placeholder="you@company.com"
+              placeholder={t("emailPlaceholder")}
             />
           </label>
         </div>
 
         <label className="cx-field">
-          <span>I have something in mind for</span>
+          <span>{t("interest")}</span>
           <select name="interest" defaultValue="Film & documentary">
-            <option value="Film & documentary">Film &amp; documentary</option>
-            <option value="Corporate & brand film">Corporate &amp; brand film</option>
-            <option value="Cinematography">Cinematography &amp; production</option>
-            <option value="Video editing & post-production">
-              Video editing &amp; post-production
-            </option>
-            <option value="Event & CSR coverage">Event &amp; CSR coverage</option>
-            <option value="Web & mobile apps">Web &amp; mobile apps</option>
-            <option value="A little of both">A little of both</option>
+            {filmInterestKeys.map((opt) => (
+              <option key={opt.key} value={opt.value}>
+                {t(`filmInterests.${opt.key}`)}
+              </option>
+            ))}
           </select>
         </label>
 
         <label className="cx-field">
-          <span>Tell me a little about it</span>
+          <span>{t("message")}</span>
           <textarea
             name="message"
             required
             minLength={10}
             maxLength={5000}
             rows={5}
-            placeholder="Share your goals, location, target timeline, or footage details…"
+            placeholder={t("messagePlaceholder")}
           />
         </label>
 
         <div className="form-honeypot" aria-hidden="true">
           <label>
-            Leave this field empty
+            {t("honeypot")}
             <input name="website" tabIndex={-1} autoComplete="off" />
           </label>
         </div>
 
         <div className="cx-form__actions">
           <button className="cx-btn cx-btn--solid" type="submit">
-            <span>{pending ? "Sending…" : "Send enquiry"}</span>
+            <span>{pending ? t("sending") : t("sendEnquiry")}</span>
             <i aria-hidden="true">
               <svg viewBox="0 0 16 16" width="12" height="12" focusable="false">
                 <path
@@ -122,9 +126,7 @@ export function ContactForm() {
               </svg>
             </i>
           </button>
-          <p className="cx-form__note">
-            Comes straight to my inbox. Typically replied to within 24 hours.
-          </p>
+          <p className="cx-form__note">{t("note")}</p>
         </div>
       </fieldset>
 
@@ -138,7 +140,7 @@ export function ContactForm() {
       </p>
 
       <a className="cx-form__direct" href={`mailto:${content.email}`}>
-        Prefer email? Write directly to {content.email} ↗
+        {t("directEmail", { email: content.email })}
       </a>
     </form>
   );

@@ -1,0 +1,225 @@
+{
+  "nav": {
+    "aria": "Navegación digital",
+    "projects": "Proyectos",
+    "services": "Servicios",
+    "process": "Proceso",
+    "film": "Cine",
+    "mobileApps": "Apps Móviles",
+    "letsTalk": "Hablemos"
+  },
+  "hero": {
+    "aria": "Diseño y desarrollo de sitios web",
+    "introNote": "Estudio de Diseño e Ingeniería Web · Oficio a medida del primer boceto al lanzamiento",
+    "accessibleTitle": "Diseñado para sentirse. Construido para rendir.",
+    "bottomLeft": "Arrastra la cinta o haz scroll para explorar",
+    "bottomAria": "Explorar sitios web seleccionados",
+    "bottomRight": "06 Plataformas Activas · Ingeniería a Medida",
+    "ribbonLine1": "No te fíes solo de mi palabra.",
+    "ribbonLink": "Mira lo que he construido.",
+    "galleryAria": "Explorar mis sitios web"
+  },
+  "ticker": {
+    "aria": "Stack y capacidades del estudio web",
+    "pause": "Pausar",
+    "play": "Reproducir",
+    "pauseAria": "Pausar carrusel de tecnologías",
+    "playAria": "Reproducir carrusel de tecnologías",
+    "items": [
+      "Next.js App Router",
+      "React 19",
+      "TypeScript",
+      "WordPress a medida",
+      "Coreografía GSAP",
+      "ScrollTrigger",
+      "Tailwind CSS",
+      "Firebase y APIs en la nube",
+      "Core Web Vitals",
+      "Accesibilidad WCAG",
+      "Sistemas de Diseño Adaptables",
+      "Lanzamiento sin tiempo de inactividad"
+    ]
+  },
+  "manifesto": {
+    "kicker": "Emblemas Digitales",
+    "quote": "Diseñado para <em>cautivar.</em> Construido para <em>rendir.</em>",
+    "lede": "Tu sitio web es la sala en la que entran tus clientes antes de hablar contigo. Combino dirección de arte editorial, movimiento cinético y código full-stack limpio para que tu presencia digital inspire confianza en segundos.",
+    "cta": "Iniciar un brief web",
+    "stats": [
+      {
+        "label": "Obra publicada",
+        "value": "06",
+        "detail": "Sitios web y aplicaciones en producción activos en distintos sectores"
+      },
+      {
+        "label": "Responsabilidad",
+        "value": "1 : 1",
+        "detail": "Colaboración directa con el diseñador e ingeniero que construye tu sitio"
+      },
+      {
+        "label": "Estándar de oficio",
+        "value": "60 fps",
+        "detail": "Animación acelerada por GPU con soporte completo para movimiento reducido"
+      },
+      {
+        "label": "Ventana de respuesta",
+        "value": "< 24h",
+        "detail": "Revisión personal del proyecto y próximos pasos de arquitectura claros"
+      }
+    ]
+  },
+  "services": {
+    "kicker": "Capacidades",
+    "heading": "Un solo creador en <em>diseño, movimiento y código</em>",
+    "lede": "Sin brechas de traspaso entre diseñador y desarrollador. Cada retícula, microinteracción y ruta de servidor se moldea con una única mirada exigente.",
+    "cards": [
+      {
+        "kicker": "01 · Presencia Insignia",
+        "title": "Sitios Web de Marca y Estudio a Medida",
+        "copy": "Hogares corporativos distintivos, portafolios creativos y plataformas de servicios diseñadas desde un lienzo en blanco en torno a tu historia, audiencia y posicionamiento.",
+        "tags": ["Dirección de Arte", "Sistemas UI / UX", "Retícula Adaptable", "Jerarquía Editorial"]
+      },
+      {
+        "kicker": "02 · Productos Interactivos",
+        "title": "Aplicaciones Web y Herramientas a Medida",
+        "copy": "Herramientas de navegador orientadas a tareas, portales de clientes, conversores, diagnósticos y plataformas comunitarias impulsadas por React moderno y servicios en la nube.",
+        "tags": ["React y Next.js", "Firebase", "WordPress a medida"]
+      },
+      {
+        "kicker": "03 · Oficio Cinético",
+        "title": "Coreografía de Scroll y Movimiento Fluido",
+        "copy": "Líneas de tiempo en GSAP, cintas en canvas y físicas táctiles al pasar el cursor que dan vida a la interfaz respetando la accesibilidad de movimiento reducido.",
+        "tags": ["GSAP", "HTML5 Canvas", "Microinteracciones"]
+      },
+      {
+        "kicker": "04 · Ingeniería de Producción",
+        "title": "Velocidad, Accesibilidad y Cuidado en el Lanzamiento",
+        "copy": "Marcado semántico limpio, imágenes optimizadas, metadatos de búsqueda y redes sociales, flujos SMTP seguros y despliegue fluido en hosting moderno.",
+        "tags": ["SEO Técnico", "OpenGraph", "Cabeceras de Seguridad", "Dominio y Hosting"]
+      }
+    ]
+  },
+  "work": {
+    "kicker": "Sitios Web Seleccionados",
+    "heading": "Seis plataformas activas. <em>Seis mundos distintos.</em>",
+    "lede": "Alterna entre capturas reales dentro de cada navegador de estudio, inspecciona las decisiones de UX e ingeniería o abre cualquier sitio en vivo en una pestaña nueva.",
+    "jumpAria": "Elegir un proyecto web",
+    "discussCta": "Hablar sobre tu sitio",
+    "visitLive": "Visitar sitio en vivo",
+    "openLiveAria": "Abrir el sitio web en vivo de {title} (se abre en una pestaña nueva)",
+    "viewsAria": "Vistas de página de {title}",
+    "tabsAria": "Detalles del proyecto {title}",
+    "tabs": {
+      "ux": "Recorrido UX",
+      "tech": "Arquitectura",
+      "value": "Impacto"
+    },
+    "stackAria": "Stack confirmado"
+  },
+  "anatomy": {
+    "kicker": "Profundidad Arquitectónica",
+    "heading": "Anatomía de un sitio web <em>que convierte</em>",
+    "lede": "Selecciona cualquier capa de la pila arquitectónica para ver cómo el oficio visual y la ingeniería de producto se refuerzan mutuamente en cada pantalla.",
+    "stackAria": "Capas interactivas de arquitectura web",
+    "layerLabel": "CAPA {no}",
+    "layerPrefix": "Capa {no}",
+    "activeCaption": "Capa Activa · {no} — {tag}",
+    "layers": [
+      {
+        "tag": "Primeros 3 Segundos",
+        "title": "Gancho visual inconfundible",
+        "detail": "Antes de que el visitante lea un párrafo, la atmósfera, la tipografía y el ritmo espacial establecen autoridad. Tu marca se percibe diseñada a medida y no sacada de una plantilla."
+      },
+      {
+        "tag": "Arquitectura Narrativa",
+        "title": "Claridad que guía decisiones",
+        "detail": "Cada tramo del scroll responde la pregunta exacta en la mente de tu comprador: qué haces, por qué importa y cómo encaja tu propuesta en su necesidad sin ruido cognitivo."
+      },
+      {
+        "tag": "Prueba Interactiva",
+        "title": "Vitrinas táctiles de producto y obra",
+        "detail": "Vistas previas en vivo, estados interactivos y casos de estudio estructurados permiten a los futuros clientes experimentar tu calidad de primera mano en lugar de creer en promesas."
+      },
+      {
+        "tag": "Motor de Conversión",
+        "title": "Camino sin fricción hacia la consulta",
+        "detail": "Tiempos de carga veloces, diseños móviles pensados para el pulgar y puntos de contacto estratégicos de Hablemos convierten la atención en conversaciones cualificadas."
+      }
+    ]
+  },
+  "process": {
+    "kicker": "Proceso",
+    "heading": "De la primera chispa al <em>dominio en vivo</em>",
+    "lede": "Un flujo transparente orientado a hitos, con vistas previas semanales en entorno de pruebas y comunicación directa desde el primer día.",
+    "steps": [
+      {
+        "phase": "Día 1",
+        "title": "Descubrimiento y dirección",
+        "detail": "Alineamos objetivos de negocio, audiencia, estructura de contenidos y el stack técnico ideal — Next.js, React o WordPress a medida — en una conversación directa.",
+        "deliverable": "Mapa del sitio · Elección de stack · Alcance claro"
+      },
+      {
+        "phase": "Semana 1–2",
+        "title": "Sistema visual y prototipo",
+        "detail": "Creamos tipografía a medida, arquitectura cromática, estados de componentes y pautas de movimiento en torno a tu identidad antes de cerrar la ingeniería completa.",
+        "deliverable": "Dirección de arte · Diseños interactivos"
+      },
+      {
+        "phase": "Sprints de desarrollo",
+        "title": "Código limpio y vistas en staging",
+        "detail": "Maquetación adaptable, flujos interactivos, integraciones CMS o API y coreografía de scroll construidos con limpieza, con un enlace privado en vivo para revisar en tus dispositivos.",
+        "deliverable": "URL de staging en vivo · QA Móvil y 4K"
+      },
+      {
+        "phase": "Lanzamiento",
+        "title": "Velocidad, SSL y entrega final",
+        "detail": "Ajuste de rendimiento, verificación de accesibilidad, pulido de metadatos/OpenGraph, lanzamiento de dominio sin tiempo de inactividad y propiedad total de tu código.",
+        "deliverable": "Despliegue en producción · Propiedad total"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Preguntas",
+    "heading": "Respuestas claras <em>antes de empezar</em>",
+    "lede": "¿Tienes en mente un requisito técnico concreto o una integración a medida? Escríbeme unas líneas y te aconsejaré con honestidad.",
+    "items": [
+      {
+        "q": "¿Construyes sitios con código a medida (Next.js / React) o en WordPress?",
+        "a": "Ambos: recomiendo el que mejor sirva a tus objetivos. Next.js y React son ideales para sitios insignia ultrarrápidos, movimiento rico y aplicaciones web interactivas; los temas a medida en WordPress son excelentes cuando tu equipo busca publicar contenido a diario con familiaridad y sin plantillas pesadas."
+      },
+      {
+        "q": "¿Puedes rediseñar nuestro sitio web actual sin interrumpir el correo ni el SEO?",
+        "a": "Sí. Todo se diseña, programa y prueba primero en un enlace privado de staging. Cuando apruebas la versión final, realizamos el cambio de forma limpia preservando tu dominio, registros DNS/MX de correo, SSL y redirecciones de URL."
+      },
+      {
+        "q": "¿Cómo gestionas teléfonos móviles, tabletas y grandes pantallas 4K?",
+        "a": "La adaptabilidad se diseña desde la base y no como un parche final. Las composiciones complejas de escritorio se transforman en recorridos móviles limpios y cómodos para el pulgar, con áreas táctiles generosas y carga rápida de recursos."
+      },
+      {
+        "q": "¿Qué ocurre si aún no tenemos los textos definitivos o el material visual de marca?",
+        "a": "Es muy habitual. Te ayudo a estructurar la jerarquía de páginas y los mensajes para que la historia se lea con claridad; y como también dirijo cine y medios visuales, podemos coordinar fotografía a medida o bucles de vídeo si tu sitio los necesita."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Inicia una conversación",
+    "heading": "¿Listo para construir un sitio web que <em>la gente recuerde?</em>",
+    "lede": "Lanza una sede insignia de marca, rediseña un sitio existente o desarrolla una aplicación web interactiva. Comparte tu idea y recibe una respuesta personal en menos de 24 horas.",
+    "cta": "Hablemos"
+  },
+  "footer": {
+    "tagline": "Estudio Web Independiente, Producción Cinematográfica e Ingeniería Móvil Nativa.",
+    "studio": "Estudio Web",
+    "selected": "Sitios Seleccionados",
+    "capabilities": "Capacidades",
+    "process": "Proceso en 4 Fases",
+    "allWorlds": "Todos los Mundos",
+    "home": "Inicio",
+    "film": "Cine y Documental",
+    "mobile": "Apps Móviles",
+    "about": "Sobre mí",
+    "direct": "Directo",
+    "brief": "Brief Interactivo",
+    "credit": "Diseñado para cautivar · Construido para rendir"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "siteTitle": "made by imran — Cine y Digital",
+  "siteDescription": "Cineasta independiente y diseñador digital. Historias que se sienten. Experiencias que se usan.",
+  "siteOgTitle": "made by imran — Cuento historias. Construyo experiencias.",
+  "home": {
+    "title": "made by imran — Cineasta, Desarrollador Web y de Apps Móviles",
+    "description": "Cineasta independiente, desarrollador web y desarrollador de apps móviles iOS/Android creando películas, sitios web y aplicaciones de alto nivel.",
+    "ogTitle": "made by imran — Cine, Sitios Web y Apps Móviles"
+  },
+  "film": {
+    "title": "Cine — Cinematografía, Dirección y Postproducción",
+    "description": "Imran — director de fotografía, director y editor de vídeo. Películas corporativas, documentales de geoparques de la UNESCO, piezas industriales, eventos RSC y cortometrajes en Arabia Saudita, el CCG y la India.",
+    "ogTitle": "Cine — Cinematografía y Postproducción | Made by Imran"
+  },
+  "cinematography": {
+    "title": "Cinematografía — Corporativo, Industrial y Documental",
+    "description": "Cinematografía y dirección por Imran: perfiles corporativos, plantas industriales, documentales de geoparques de la UNESCO, cortometrajes narrativos y eventos en vivo en Arabia Saudita, el CCG y la India.",
+    "ogTitle": "Cinematografía | Made by Imran"
+  },
+  "postProduction": {
+    "title": "Postproducción — Edición de Vídeo, Color y Sonido",
+    "description": "Postproducción por Imran: edición de vídeo, etalonaje calibrado con scopes, mezcla de diálogos y sonido, subtítulos bilingües y motion graphics en un flujo transparente de diez etapas.",
+    "ogTitle": "Proceso de Postproducción y Edición de Vídeo | Made by Imran"
+  },
+  "filmProject": {
+    "titleSuffix": "Película",
+    "brandSuffix": "Made by Imran",
+    "notFound": "Película no encontrada"
+  },
+  "digital": {
+    "title": "Diseño y Desarrollo Web",
+    "description": "Sitios web a medida, aplicaciones web interactivas y sedes digitales de marca diseñadas para ofrecer velocidad, movimiento y conversión. Explora seis plataformas activas.",
+    "ogTitle": "Diseño y Desarrollo Web — Made by Imran"
+  },
+  "letsTalk": {
+    "title": "Hablemos — Diseño y Desarrollo Web",
+    "description": "Inicia un proyecto de diseño web o aplicación web a medida con Imran. Constructor interactivo de brief y contacto directo con el estudio: respuesta personal en menos de 24 horas.",
+    "ogTitle": "Hablemos — Estudio Web | Made by Imran"
+  },
+  "mobileApps": {
+    "title": "Apps Móviles — Desarrollador Freelance iOS y Android",
+    "description": "Desarrollador freelance de apps móviles iOS y Android: aplicaciones nativas en Swift, Kotlin, Flutter y React Native diseñadas, programadas y lanzadas en App Store y Google Play.",
+    "ogTitle": "Apps Móviles — Desarrollo iOS y Android | Made by Imran"
+  },
+  "ios": {
+    "title": "Desarrollo de Apps iOS — Swift y SwiftUI",
+    "description": "Desarrollo nativo de apps iOS para iPhone y iPad con Swift y SwiftUI, diseñadas siguiendo las Apple Human Interface Guidelines, probadas en hardware real y publicadas en la App Store.",
+    "ogTitle": "Desarrollo de Apps iOS | Made by Imran"
+  },
+  "android": {
+    "title": "Desarrollo de Apps Android — Kotlin y Jetpack Compose",
+    "description": "Desarrollo nativo de apps Android con Kotlin, Jetpack Compose y Material Design 3, optimizadas para cada tamaño de pantalla, probadas en hardware real y publicadas en Google Play.",
+    "ogTitle": "Desarrollo de Apps Android | Made by Imran"
+  },
+  "process": {
+    "title": "Proceso de Desarrollo de Apps — De la Idea al App Store",
+    "description": "Un proceso transparente de 9 pasos para el diseño y la ingeniería de apps móviles: desde la llamada exploratoria y los wireframes hasta compilaciones semanales en TestFlight, lanzamiento en App Store / Google Play y evolución continua.",
+    "ogTitle": "Proceso de Apps Móviles | Made by Imran"
+  },
+  "about": {
+    "title": "Sobre Mí — Cineasta, Creador Web y de Apps Móviles",
+    "description": "Soy Imran, cineasta independiente, director de fotografía, arquitecto web y desarrollador de apps móviles iOS/Android que trabaja en Arabia Saudita, el CCG, la India y todo el mundo.",
+    "ogTitle": "Sobre Mí | Made by Imran"
+  },
+  "contact": {
+    "title": "Contacto — Iniciar un Proyecto",
+    "description": "Inicia un proyecto de iOS, Android, cine o web con Imran. Envía una consulta directa o escribe por correo electrónico: respuestas en menos de 24 horas.",
+    "ogTitle": "Contacto | Made by Imran"
+  }
+}

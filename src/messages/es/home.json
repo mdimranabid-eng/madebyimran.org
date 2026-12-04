@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "film": "Cine",
+    "web": "Sitios web",
+    "mobile": "Apps móviles",
+    "about": "Sobre mí",
+    "homeAria": "Made by Imran. Inicio",
+    "primaryAria": "Disciplinas principales",
+    "mobileMenuAria": "Menú móvil",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
+  },
+  "hero": {
+    "pill": "Creador independiente · Arabia Saudita, CCG y todo el mundo",
+    "title": "Dirijo <em>películas</em>, construyo <em>sitios web</em> y desarrollo <em>apps móviles.</em>",
+    "lede": "Tres oficios distintos, un estándar obsesivo. Ya sea detrás de una cámara de cine, arquitectando un sitio web insignia o lanzando una app nativa para iOS y Android, convierto ideas ambiciosas en obras que la gente recuerda.",
+    "explore": "Explorar obra seleccionada",
+    "exploreAria": "Explorar sitios web seleccionados"
+  },
+  "portals": [
+    {
+      "tag": "Cinematografía · Dirección · Montaje",
+      "title": "Cine y Documental",
+      "summary": "Perfiles corporativos, documentales de geoparques de la UNESCO, películas de automatización industrial, eventos RSC y postproducción de nivel de estudio.",
+      "metric": "12 Producciones · 9 Organizaciones",
+      "cta": "Entrar al Estudio de Cine",
+      "alt": "Visor de director y muestra cinematográfica en 35 mm de las películas de los geoparques de Salma y Thadiq"
+    },
+    {
+      "tag": "UI/UX · Full-Stack · Motion",
+      "title": "Desarrollo Web",
+      "summary": "Sitios web a medida, aplicaciones web interactivas y sedes digitales de marca diseñadas para ofrecer claridad, velocidad y conversión.",
+      "metric": "6 Plataformas activas · Código a medida",
+      "cta": "Explorar Sitios Web",
+      "alt": "Vitrina de navegador en capas con los sitios web activos de Polymarph, AudioForge y The Kingdom Alliances"
+    },
+    {
+      "tag": "iOS · Android · Lanzamiento en tiendas",
+      "title": "Desarrollo de Apps Móviles",
+      "summary": "Apps nativas en Swift y Kotlin o multiplataforma en Flutter y React Native diseñadas para usarse con el pulgar y publicadas en ambas tiendas.",
+      "metric": "iOS y Android · De la idea a la tienda",
+      "cta": "Explorar Apps Móviles",
+      "alt": "Tres pantallas de apps iOS y Android de producción propia — catálogo comercial, resumen de cartera y seguimiento de salud — en marcos de dispositivo"
+    }
+  ],
+  "portalsAria": "Explorar los tres estudios",
+  "marqueeLabel": "Organizaciones y plataformas para las que he construido",
+  "spotlight": {
+    "kicker": "Obra seleccionada entre disciplinas",
+    "title": "Alterna entre <em>los tres mundos</em>",
+    "tabsAria": "Filtrar muestra por disciplina",
+    "film": {
+      "eyebrow": "Cinematografía y postproducción",
+      "title": "Historias capturadas con rigor cinematográfico.",
+      "copy": "Desde expediciones científicas de KFUPM en el Geoparque de Salma y piezas industriales en 4K 59.94p para SABIC hasta perfiles insignia para Shapoorji Pallonji: gestionados desde la preproducción hasta el etalonaje y la mezcla final.",
+      "cta": "Ver las 12 películas",
+      "secondaryCta": "Flujo de edición en 10 etapas"
+    },
+    "web": {
+      "eyebrow": "Sitios web y plataformas digitales",
+      "title": "Hogares digitales diseñados para convertir.",
+      "copy": "Sitios web y aplicaciones en el navegador construidos con propósito: desde sedes insignia de estudios creativos y consultoras hasta herramientas en React de alta utilidad y plataformas comunitarias.",
+      "cta": "Explorar estudio digital",
+      "secondaryCta": "Planificar un sitio web"
+    },
+    "mobile": {
+      "eyebrow": "Ingeniería iOS y Android",
+      "title": "Apps que la gente conserva en su pantalla de inicio.",
+      "copy": "Swift/SwiftUI y Kotlin/Jetpack Compose nativos, o Flutter y React Native multiplataforma: desarrollados en sprints semanales de TestFlight y Play Console desde el primer wireframe hasta la aprobación en tienda.",
+      "cta": "Explorar apps móviles",
+      "secondaryCta": "Proceso de app en 9 pasos"
+    },
+    "cards": {
+      "film": [
+        { "title": "Salma Geopark — Edición KFUPM", "meta": "Geoparque Mundial UNESCO · Documental" },
+        { "title": "Shapoorji Pallonji — Sistema CAFM", "meta": "Película explicativa corporativa y tecnológica" },
+        { "title": "SABIC — Automatización de Parking", "meta": "Muestra industrial 4K 59.94p" }
+      ],
+      "web": [
+        { "title": "Polymarph Media Studio", "meta": "WordPress · Tema a medida · GSAP" },
+        { "title": "The Kingdom Alliances", "meta": "React · Vite · Firebase · Tailwind" },
+        { "title": "AudioForge y Utilities Online", "meta": "React · Aplicaciones web" }
+      ],
+      "mobile": [
+        { "title": "Desarrollo Nativo iOS", "meta": "Swift · SwiftUI · Face ID · Apple Pay" },
+        { "title": "Desarrollo Nativo Android", "meta": "Kotlin · Jetpack Compose · Material 3" },
+        { "title": "Sistemas de Diseño y Arquitectura", "meta": "Prototipos · Entregas semanales · Lanzamiento" }
+      ]
+    }
+  },
+  "spotTabs": ["Cine y Películas", "Sitios web", "Apps móviles"],
+  "edge": {
+    "kicker": "La ventaja",
+    "title": "Tres oficios. <em>Un único socio responsable.</em>",
+    "lede": "La mayoría de las organizaciones contratan a una productora de vídeo, un estudio web y un freelance de apps que nunca se comunican entre sí. Trabajar directamente con un solo creador mantiene tu relato, tu estética y tu ingeniería impecables en cada pantalla.",
+    "points": [
+      {
+        "title": "Lenguaje de marca unificado",
+        "detail": "Cuando tu película de lanzamiento, tu sitio web y tu app móvil nacen bajo la misma mirada, cada punto de contacto transmite el mismo nivel inconfundible de acabado."
+      },
+      {
+        "title": "Trato directo con el autor",
+        "detail": "Sin ejecutivos de cuenta ni capas de agencia. Hablas directamente con la persona que encuadra el plano, diseña la interfaz y escribe el código de producción."
+      },
+      {
+        "title": "Construido para resultados reales",
+        "detail": "Desde licitaciones ejecutivas en Arabia Saudita y el CCG hasta lanzamientos globales de software, cada entregable está diseñado para inspirar confianza y retener la atención."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Inicia una conversación",
+    "title": "¿Listo para crear algo <em>inolvidable?</em>",
+    "lede": "Una película insignia, un sitio web a medida, una app móvil nativa — o los tres trabajando al unísono. Cuéntame qué estás construyendo y te responderé en menos de 24 horas."
+  },
+  "footer": {
+    "big": "Cine. Web. Móvil.",
+    "bigCta": "Hablemos.",
+    "studios": "Estudios",
+    "deepDives": "En detalle",
+    "connect": "Conectar",
+    "colFilm": "Cine y Documental",
+    "colWeb": "Desarrollo Web",
+    "colMobile": "Apps Móviles",
+    "colCinematography": "Cinematografía",
+    "colEditing": "Proceso de Edición",
+    "colProcess": "Proceso de Apps",
+    "colLetsTalk": "Hablemos",
+    "colAbout": "Sobre mí",
+    "tagline": "Cineasta · Desarrollador Web · Desarrollador de Apps Móviles"
+  }
+}

@@ -1,20 +1,27 @@
 "use client";
 import { useRef, useState, type FormEvent } from "react";
+import { useTranslations } from "next-intl";
 import { content } from "@/content/portfolio";
 
 const interestOptions = [
-  "iOS app",
-  "Android app",
-  "iOS & Android app",
-  "UI/UX & prototype",
-  "App maintenance & updates",
-  "Film & documentary",
-  "Website",
-];
+  { key: "ios", value: "iOS app" },
+  { key: "android", value: "Android app" },
+  { key: "both", value: "iOS & Android app" },
+  { key: "ux", value: "UI/UX & prototype" },
+  { key: "maintenance", value: "App maintenance & updates" },
+  { key: "film", value: "Film & documentary" },
+  { key: "website", value: "Website" },
+] as const;
 
-const timelineOptions = ["ASAP", "1–3 months", "3–6 months", "Just exploring"];
+const timelineOptions = [
+  { key: "asap", value: "ASAP" },
+  { key: "short", value: "1–3 months" },
+  { key: "medium", value: "3–6 months" },
+  { key: "exploring", value: "Just exploring" },
+] as const;
 
 export function CopyEmailButton({ email }: { email: string }) {
+  const t = useTranslations("contact");
   const [copied, setCopied] = useState(false);
   const timerRef = useRef<number | null>(null);
 
@@ -34,14 +41,15 @@ export function CopyEmailButton({ email }: { email: string }) {
       type="button"
       className={`mx-copy-btn ${copied ? "is-copied" : ""}`}
       onClick={handleCopy}
-      aria-label={`Copy ${email}`}
+      aria-label={t("copyAria", { email })}
     >
-      {copied ? "Copied" : "Copy"}
+      {copied ? t("copied") : t("copy")}
     </button>
   );
 }
 
 export function MxContactForm() {
+  const t = useTranslations("contact.form");
   const [status, setStatus] = useState("");
   const [pending, setPending] = useState(false);
   const [sent, setSent] = useState(false);
@@ -54,7 +62,7 @@ export function MxContactForm() {
     const data = new FormData(form);
     setPending(true);
     setSent(false);
-    setStatus("Sending your message…");
+    setStatus(t("sendingMessageStatus"));
     try {
       const result = await fetch("/api/contact", {
         method: "POST",
@@ -63,13 +71,13 @@ export function MxContactForm() {
         signal: AbortSignal.timeout(30000),
       });
       const payload = await result.json();
-      setStatus(payload.message || "Please try again or use the email link below.");
+      setStatus(payload.message || t("fallbackError"));
       if (result.ok) {
         setSent(true);
         form.reset();
       }
     } catch {
-      setStatus("The connection was interrupted. Please email me directly, or try again in a moment.");
+      setStatus(t("networkError"));
     } finally {
       setPending(false);
       statusRef.current?.focus({ preventScroll: true });
@@ -80,110 +88,121 @@ export function MxContactForm() {
     <form
       onSubmit={submit}
       className="mx-form"
-      aria-label="Send a project enquiry"
+      aria-label={t("aria")}
       aria-busy={pending}
     >
       <fieldset disabled={pending}>
-        <legend className="sr-only">Your project enquiry</legend>
+        <legend className="sr-only">{t("legend")}</legend>
 
         <div className="mx-form__row">
           <label className="mx-field">
-            <span>Your name *</span>
+            <span>{t("nameReq")}</span>
             <input
               name="name"
               autoComplete="name"
               required
               maxLength={100}
-              placeholder="Your full name"
+              placeholder={t("namePlaceholder")}
             />
           </label>
           <label className="mx-field">
-            <span>Email address *</span>
+            <span>{t("emailReq")}</span>
             <input
               name="email"
               type="email"
               autoComplete="email"
               required
               maxLength={254}
-              placeholder="you@company.com"
+              placeholder={t("emailPlaceholder")}
             />
           </label>
         </div>
 
         <div className="mx-form__row">
           <label className="mx-field">
-            <span>Company / project name</span>
+            <span>{t("company")}</span>
             <input
               name="company"
               autoComplete="organization"
               maxLength={120}
-              placeholder="Optional"
+              placeholder={t("companyPlaceholder")}
             />
           </label>
           <label className="mx-field">
-            <span>Phone or WhatsApp</span>
+            <span>{t("phone")}</span>
             <input
               name="phone"
               type="tel"
               autoComplete="tel"
               maxLength={40}
-              placeholder="Optional, for a quick call"
+              placeholder={t("phonePlaceholder")}
             />
           </label>
         </div>
 
         <div className="mx-field">
-          <span id="mx-interest-label">What can I help with? *</span>
-          <div className="mx-chips-group" role="radiogroup" aria-labelledby="mx-interest-label">
+          <span id="mx-interest-label">{t("interestHelp")}</span>
+          <div
+            className="mx-chips-group"
+            role="radiogroup"
+            aria-labelledby="mx-interest-label"
+          >
             {interestOptions.map((opt, idx) => (
-              <label key={opt} className="mx-chip-radio">
+              <label key={opt.key} className="mx-chip-radio">
                 <input
                   type="radio"
                   name="interest"
-                  value={opt}
+                  value={opt.value}
                   defaultChecked={idx === 0}
                   required
                 />
-                <span>{opt}</span>
+                <span>{t(`mobileInterests.${opt.key}`)}</span>
               </label>
             ))}
           </div>
         </div>
 
         <div className="mx-field">
-          <span id="mx-timeline-label">Target timeline</span>
-          <div className="mx-chips-group" role="radiogroup" aria-labelledby="mx-timeline-label">
+          <span id="mx-timeline-label">{t("timeline")}</span>
+          <div
+            className="mx-chips-group"
+            role="radiogroup"
+            aria-labelledby="mx-timeline-label"
+          >
             {timelineOptions.map((opt) => (
-              <label key={opt} className="mx-chip-radio">
-                <input type="radio" name="timeline" value={opt} />
-                <span>{opt}</span>
+              <label key={opt.key} className="mx-chip-radio">
+                <input type="radio" name="timeline" value={opt.value} />
+                <span>{t(`timelines.${opt.key}`)}</span>
               </label>
             ))}
           </div>
         </div>
 
         <label className="mx-field">
-          <span>Tell me about your project *</span>
+          <span>{t("messageReq")}</span>
           <textarea
             name="message"
             required
             minLength={10}
             maxLength={5000}
             rows={4}
-            placeholder="Share your idea, key features, target users, or any links…"
+            placeholder={t("messagePlaceholderMobile")}
           />
         </label>
 
         <div className="form-honeypot" aria-hidden="true">
           <label>
-            Leave this field empty
+            {t("honeypot")}
             <input name="website" tabIndex={-1} autoComplete="off" />
           </label>
         </div>
 
         <div className="mx-form__actions">
-          <button className="mx-btn mx-btn--solid mx-btn--submit" type="submit">
-            <span>{pending ? "Sending…" : "Send message"}</span>
+          <button
+            className="mx-btn mx-btn--solid mx-btn--submit"
+            type="submit"
+          >
+            <span>{pending ? t("sending") : t("sendMessage")}</span>
             <i aria-hidden="true">
               <svg viewBox="0 0 16 16" width="12" height="12" focusable="false">
                 <path
@@ -195,7 +214,7 @@ export function MxContactForm() {
               </svg>
             </i>
           </button>
-          <p className="mx-form__note">Reply personally within 24 hours.</p>
+          <p className="mx-form__note">{t("noteShort")}</p>
         </div>
       </fieldset>
 
@@ -220,7 +239,7 @@ export function MxContactForm() {
       </p>
 
       <a className="mx-form__direct" href={`mailto:${content.email}`}>
-        Prefer email? Write directly to {content.email} ↗
+        {t("directEmail", { email: content.email })}
       </a>
     </form>
   );

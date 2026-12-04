@@ -1,7 +1,9 @@
 "use client";
-import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
 import { TransitionLink } from "@/components/navigation";
+import { LanguageSwitcher } from "@/components/language-switcher";
+import { usePathname } from "@/i18n/navigation";
 import { content } from "@/content/portfolio";
 import "./mobile.css";
 
@@ -43,6 +45,7 @@ export function MxButton({
 }
 
 export function MxHeader() {
+  const tCommon = useTranslations("common");
   const pathname = usePathname();
   const [openPath, setOpenPath] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
@@ -97,8 +100,9 @@ export function MxHeader() {
         </nav>
 
         <div className="mx-header__end">
+          <LanguageSwitcher />
           <MxButton href="/contact#contact-form" className="mx-header__cta">
-            Start a project
+            {tCommon("nav.letsTalk")}
           </MxButton>
           <button
             type="button"

@@ -1,0 +1,430 @@
+{
+  "chrome": {
+    "homeAria": "Made by Imran. Accueil",
+    "navAria": "Navigation cinéma et studio",
+    "filmNavAria": "Cinéma",
+    "filmMenuAria": "Menu cinéma",
+    "mobileMenuAria": "Menu mobile",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "work": "Œuvres",
+    "film": "Cinéma",
+    "cinematography": "Direction photo",
+    "postProduction": "Post-production",
+    "about": "À propos",
+    "websites": "Sites web",
+    "mobileApps": "Apps mobiles",
+    "digitalWork": "Projets digitaux",
+    "filmWork": "Œuvres cinéma",
+    "websiteWork": "Projets web",
+    "letsTalk": "Parlons-en",
+    "letsTalkLower": "Parlons-en"
+  },
+  "vxFooter": {
+    "big": "Une histoire à filmer ou un produit à bâtir ?",
+    "cta": "Parlons-en",
+    "studio": "Studio Cinéma",
+    "allFilms": "Les 12 films",
+    "cinematography": "Direction photo",
+    "postProduction": "Post-production",
+    "allWorlds": "Tous les univers",
+    "aboutMe": "À propos",
+    "websiteStudio": "Studio Web",
+    "mobileApps": "Applications mobiles",
+    "direct": "En direct",
+    "replyTime": "Réponse personnelle sous 24 heures",
+    "base": "Imran · Cinéaste, Architecte Web & Développeur d’applications mobiles"
+  },
+  "cxFooter": {
+    "big": "Un film en tête ?",
+    "cta": "Parlons-en.",
+    "film": "Cinéma",
+    "selectedWork": "Sélection d’œuvres",
+    "cinematography": "Direction photo",
+    "postProduction": "Post-production",
+    "studio": "Studio",
+    "about": "À propos",
+    "digitalWork": "Projets digitaux",
+    "write": "Écrire",
+    "base": "Direction photo · Montage · Post-production"
+  },
+  "reel": {
+    "nowShowing": "À l’écran",
+    "clips": "Extraits du showreel",
+    "pause": "Mettre le showreel en pause",
+    "play": "Lire le showreel",
+    "pauseShort": "Pause",
+    "playShort": "Lecture",
+    "select": "Choisir un extrait du showreel",
+    "show": "Afficher {label}",
+    "counter": "Bobine {index}/{total} ·",
+    "playClip": "Lire l’extrait : {label}"
+  },
+  "workIndex": {
+    "filtersAria": "Filtrer les films par catégorie",
+    "all": "Toutes les productions",
+    "filmsShown": "{count} films affichés",
+    "watchBreakdown": "Voir le film & la fiche technique",
+    "playAria": "Regarder {title}",
+    "stillFrom": "Photogramme de {title}",
+    "watchFull": "Voir le film complet",
+    "categories": {
+      "corporate": "Corporate & marque",
+      "educational": "Éducatif & documentaire",
+      "events": "Événements & RSE",
+      "titles": "Génériques & motion"
+    }
+  },
+  "player": {
+    "playFilm": "Lancer le film",
+    "play": "Lire {title}",
+    "browserError": "Votre navigateur ne peut pas lire cette vidéo.",
+    "download": "Télécharger le film",
+    "watch": "Regarder {title}"
+  },
+  "landing": {
+    "eyebrowName": "Imran",
+    "eyebrowRoles": "Directeur photo · Réalisateur · Monteur",
+    "title": "Des films qui font <em>ressentir quelque chose.</em>",
+    "profileIntro": "Je conçois, tourne et finalise des films pour des organisations qui ont besoin que leur travail soit compris — des géoparcs nationaux et de la recherche universitaire aux géants du facility management et de l’automatisation industrielle. Un seul interlocuteur responsable de l’image, du premier appel au master final.",
+    "watch": "Voir les réalisations",
+    "metrics": {
+      "productions": "Productions",
+      "organisations": "Organisations",
+      "geoparks": "Géoparcs UNESCO",
+      "delivery": "Livraison"
+    },
+    "marquee": "Organisations pour lesquelles j’ai produit des films",
+    "statement": {
+      "kicker": "01 — La pratique",
+      "text": "Les récits exigeants méritent mieux qu’une simple captation. Je sculpte <em>la lumière, l’interprétation, le rythme et le son</em> en films qui rendent les métiers complexes évidents — et retiennent l’attention jusqu’à la dernière image."
+    },
+    "facts": [
+      {
+        "title": "Catalogue publié",
+        "detail": "Profils institutionnels, documentaires, événements & génériques"
+      },
+      {
+        "title": "Organisations",
+        "detail": "Leaders industriels, universités & institutions patrimoniales"
+      },
+      {
+        "title": "Captation",
+        "detail": "Jusqu’à 59,94p stabilisée au sol, en studio & par drone"
+      },
+      {
+        "title": "Responsabilité",
+        "detail": "En direct du brief et de la caméra jusqu’à l’étalonnage, au mixage et au master"
+      }
+    ],
+    "featured": {
+      "eyebrow": "Productions phares",
+      "title": "De vrais lieux. De vraies équipes. <em>De vrais enjeux.</em>",
+      "lede": "Des expéditions scientifiques dans les déserts volcaniques avec KFUPM aux sites industriels en activité — survolez n’importe quelle image pour prévisualiser le mouvement ou ouvrez le film complet."
+    },
+    "archive": {
+      "eyebrow": "L’archive complète",
+      "title": "Douze productions. <em>Aucun remplissage.</em>",
+      "lede": "Filtrez par catégorie, survolez une carte sur ordinateur pour un aperçu silencieux en direct et sélectionnez n’importe quelle œuvre pour voir le film complet et son décryptage créatif."
+    },
+    "disciplines": {
+      "eyebrow": "Les deux versants du métier",
+      "title": "Du premier choix d’optique <em>au master final.</em>",
+      "lede": "Découvrez comment la direction photo sur le terrain et la post-production en dix étapes s’unissent sous un même toit.",
+      "production": {
+        "tag": "01 · Production",
+        "title": "Direction photo & réalisation",
+        "copy": "Lumière motivée, mouvements justes, prise de son soignée sur site et exécution conforme aux normes HSE dans cinq environnements de tournage.",
+        "cta": "Explorer la direction photo ↗",
+        "alt": "Chef opérateur filmant avec un stabilisateur dans une installation industrielle"
+      },
+      "post": {
+        "tag": "02 · Post-production",
+        "title": "Montage, étalonnage & son",
+        "copy": "Une chaîne de finition transparente en dix étapes — de l’ingestion vérifiée par somme de contrôle et de la structure narrative à l’étalonnage sur scopes et au mixage conforme aux normes de diffusion.",
+        "cta": "Entrer en salle de montage ↗",
+        "alt": "Salle de post-production sombre équipée de deux écrans de montage et d’un moniteur d’étalonnage"
+      }
+    },
+    "process": {
+      "eyebrow": "Cadre de production",
+      "title": "Exécution sereine. <em>Jalons précis.</em>",
+      "lede": "Qu’il s’agisse d’une vitrine industrielle de 70 secondes ou d’une expédition documentaire sur plusieurs jours, chaque tournage suit la même feuille de route rigoureuse.",
+      "stages": [
+        { "title": "Découverte", "detail": "Un échange pour comprendre votre public, votre message, vos délais et votre budget." },
+        { "title": "Pré-production", "detail": "Concept, scénario, découpage technique, repérages, autorisations et plan de travail." },
+        { "title": "Production", "detail": "Tournage avec équipement cinéma, éclairage, prise de son et matériel aérien professionnels." },
+        { "title": "Post-production", "detail": "Montage, étalonnage, mixage sonore, habillage graphique et sous-titres." },
+        { "title": "Livraison", "detail": "Masters et déclinaisons prêtes pour chaque plateforme, livrés à temps." }
+      ]
+    },
+    "closing": {
+      "kicker": "Prochaine production",
+      "title": "Votre histoire mérite <em>d’être vue</em> avec justesse.",
+      "seeWorkflow": "Voir le workflow en 10 étapes"
+    }
+  },
+  "cine": {
+    "eyebrow": "Production",
+    "title": "Direction photo & réalisation",
+    "heading": "Éclairer avec intention. <em>Mouvoir avec sens.</em>",
+    "lede": "Des salles de direction et usines en activité aux géoparcs de l’UNESCO et plateaux nocturnes de court-métrage — chaque cadre est pensé autour de votre récit, de votre environnement et de votre objectif commercial.",
+    "watch": "Voir les œuvres tournées",
+    "jumpAria": "Aller à une discipline de direction photo",
+    "specs": [
+      { "label": "Captation", "value": "4K UHD · jusqu’à 59,94p" },
+      { "label": "Mouvement", "value": "Gimbal 3 axes & slider" },
+      { "label": "Aérien", "value": "Cinéma par drone autorisé" },
+      { "label": "Audio", "value": "Dialogues en double système" },
+      { "label": "Sécurité terrain", "value": "Certifié HSE & sites industriels" }
+    ],
+    "servicesHead": {
+      "eyebrow": "Ce que je filme",
+      "title": "Un langage visuel forgé pour <em>votre univers.</em>",
+      "lede": "Chaque environnement impose sa propre discipline de caméra. Un site industriel exige une conformité HSE stricte ; un dirigeant dispose de vingt minutes ; un court-métrage vit d’ombres et d’atmosphère. L’approche s’adapte — l’exigence reste inflexible.",
+      "plan": "Planifier ce tournage"
+    },
+    "services": [
+      {
+        "title": "Films corporate & de marque",
+        "lead": "Profils d’entreprise, entretiens de dirigeants, films produits et services qui emportent la conviction en comité comme en appel d’offres.",
+        "alt": "Caméra cinéma sur trépied filmant l’interview d’un dirigeant dans un bureau vitré au crépuscule",
+        "points": [
+          "Éclairage d’interview qui valorise les intervenants tout en respectant la charte de marque",
+          "Dispositifs multi-caméras pour des échanges naturels et assurés avec les dirigeants",
+          "Ateliers de cadrage éditorial pour que chaque plan serve un récit d’entreprise limpide",
+          "Déclinaisons pour sites web, événements, LinkedIn et dossiers d’appels d’offres"
+        ]
+      },
+      {
+        "title": "Industrie, infrastructures & technologie",
+        "lead": "Usines, salles de contrôle, chantiers et systèmes d’automatisation — filmés en sécurité et mis en valeur au niveau international.",
+        "alt": "Chef opérateur en casque et gilet de sécurité filmant au stabilisateur dans une usine à l’heure dorée",
+        "points": [
+          "Intervention conforme HSE : accréditations, EPI, permis de travail et escortes sur site",
+          "Captation stabilisée sur gimbal et haute fréquence d’images pour les machines et procédés",
+          "Incrustation d’écrans et d’interfaces UI dans les plans réels pour expliquer les systèmes",
+          "Expérience éprouvée auprès d’acteurs du facility management, de l’automatisation et de l’ingénierie"
+        ]
+      },
+      {
+        "title": "Éducation & documentaire",
+        "lead": "Films de recherche, de patrimoine et de sensibilisation — à l’image des projets KFUPM et des géoparcs UNESCO.",
+        "alt": "Drone cinéma en vol stationnaire au-dessus d’une route désertique avec une silhouette urbaine à l’heure dorée",
+        "points": [
+          "Écriture documentée menée avec les experts et chercheurs concernés",
+          "Prises de vues aériennes là où elles sont autorisées, alliées à un tournage terrain ancré",
+          "Direction d’interview rendant la parole scientifique claire et incarnée",
+          "Sous-titrage et habillages graphiques bilingues arabe / anglais"
+        ]
+      },
+      {
+        "title": "Courts-métrages & fiction",
+        "lead": "Récits originaux, séquences d’ouverture et pièces musicales où l’atmosphère et la lumière portent le sens.",
+        "alt": "Plateau de tournage nocturne avec moniteur de réalisation, silhouettes d’équipe, brume et rail de travelling",
+        "points": [
+          "Conception du langage visuel : découpage, choix d’optiques, cadrage et plan d’éclairage",
+          "Création d’atmosphère par sources pratiques, brume et contraste maîtrisé",
+          "Dialogue constant entre mise en scène et image, du storyboard à l’étalonnage",
+          "Design de génériques et effets sonores intégrés à la narration"
+        ]
+      },
+      {
+        "title": "Événements, RSE & lancements",
+        "lead": "Conférences, galas, initiatives solidaires et lancements — captés avec discrétion, livrés rapidement.",
+        "alt": "Cadreur équipé d’un rig d’épaule filmant un gala d’entreprise dans une salle de réception",
+        "points": [
+          "Préparation sur conducteur pour ne manquer aucun temps fort",
+          "Captation discrète et respectueuse des invités, personnalités et bénéficiaires",
+          "Montages temps forts le jour même pour les réseaux sociaux sur demande",
+          "Versions intégrales et formats courts pour la diffusion interne et publique"
+        ]
+      }
+    ],
+    "principlesHead": {
+      "eyebrow": "Exigence de plateau",
+      "title": "Comment fonctionne réellement un plateau <em>discipliné.</em>",
+      "lede": "Le vrai cinéma tient rarement du hasard. Il naît d’une préparation lumineuse, d’un son multipiste propre, d’un tournage pensé pour le montage et d’une sécurisation rigoureuse des rushs sur place."
+    },
+    "principles": [
+      {
+        "title": "Éclairer avec intention",
+        "detail": "Chaque installation commence par l’origine de la lumière et ce qu’elle raconte. Une lumière douce et motivée pour les visages ; du contraste et de la texture pour les lieux et les machines."
+      },
+      {
+        "title": "Cadrer pour guider le regard",
+        "detail": "Focale, hauteur de caméra et mouvement répondent à l’instant dramatique — large pour installer l’échelle, serré pour créer la confiance, en mouvement uniquement lorsqu’il ajoute du sens."
+      },
+      {
+        "title": "Le son représente la moitié de l’image",
+        "detail": "Les dialogues sont enregistrés proprement sur micros dédiés, complétés par des sons seuls et ambiances captés sur place pour le mixage final."
+      },
+      {
+        "title": "Tourner pour le montage",
+        "detail": "Capter en anticipant la table de montage : plans d’ensemble, détails, coupes et amorces de transition afin que le film respire et se décline aisément."
+      },
+      {
+        "title": "Sûr, respectueux, préparé",
+        "detail": "Accueil sécurité, permis, respect de la vie privée et sensibilité culturelle sont anticipés avant le tournage — notamment en milieu industriel, institutionnel et communautaire."
+      },
+      {
+        "title": "Des données traitées comme de l’or",
+        "detail": "Les rushs sont sauvegardés sur place sur plusieurs disques avant tout formatage de carte. Rien ne quitte le plateau en copie unique."
+      }
+    ],
+    "processHead": {
+      "eyebrow": "Maîtrise de bout en bout",
+      "title": "Un seul brief. Un créateur responsable. <em>Zéro rupture de chaîne.</em>",
+      "lede": "Vous travaillez directement avec moi, des repérages et du découpage jusqu’au tournage, au montage et à la livraison finale."
+    },
+    "closing": {
+      "kicker": "Planifier un tournage",
+      "title": "Dessinons votre <em>prochain plan.</em>",
+      "explore": "Découvrir la post-production"
+    }
+  },
+  "post": {
+    "eyebrow": "Post-production",
+    "roles": "Montage · Étalonnage · Son · Motion",
+    "heading": "L’histoire se forge <em>au montage.</em>",
+    "lede": "Monter ne consiste jamais à aligner des plans sur une musique. C’est distiller des heures d’images en un récit incontestable, équilibrer la couleur sur des scopes calibrés et mixer le son pour que chaque mot porte avec justesse.",
+    "watch": "Voir les films finalisés",
+    "sectionsAria": "Sections de post-production",
+    "jumps": ["Piliers du métier", "Workflow en 10 étapes", "Livrables master"],
+    "timeline": {
+      "head1": "TIMELINE MASTER · 24.00 FPS",
+      "head2": "TC 00:02:14:08 · -14 LUFS",
+      "subtitles": "Sous-titres bilingues EN / AR",
+      "formats": "Rec.709 · ProRes & H.264"
+    },
+    "pillarsHead": {
+      "eyebrow": "L’art de la finition",
+      "title": "Image, couleur et son. <em>Une finition unifiée.</em>",
+      "lede": "Que j’aie filmé votre production ou que vous m’envoyiez les rushs bruts d’une équipe externe, chaque projet bénéficie du même soin obsessionnel en rythme narratif, colorimétrie et clarté sonore.",
+      "suite": "Salle spécialisée"
+    },
+    "pillars": [
+      {
+        "title": "Montage",
+        "detail": "Films institutionnels, documentaires, interviews, événements, courts-métrages et contenus sociaux.",
+        "alt": "Salle de montage sombre avec timeline multipiste sur deux écrans et image cinéma sur le moniteur de référence"
+      },
+      {
+        "title": "Étalonnage",
+        "detail": "Raccord des plans, création de look, fidélité des carnations, sources log et HDR.",
+        "alt": "Mains d’étalonneur sur une console à boules avec oscilloscopes et image étalonnée en arrière-plan"
+      },
+      {
+        "title": "Design sonore & mixage",
+        "detail": "Nettoyage des voix, montage musical, bruitages, ambiances et mixages conformes aux normes.",
+        "alt": "Casque de studio posé sur une console de mixage devant un écran affichant des formes d’onde audio"
+      }
+    ],
+    "workflowHead": {
+      "eyebrow": "La chaîne en dix étapes",
+      "title": "Rien de perdu. Rien de précipité. <em>Chaque image maîtrisée.</em>",
+      "lede": "Un workflow transparent en dix étapes protège vos médias par triple sauvegarde, révèle la structure narrative tôt, fluidifie les retours timecodés et garantit des masters prêts pour la diffusion.",
+      "outcome": "Bénéfice client"
+    },
+    "workflow": [
+      {
+        "title": "Ingestion, sauvegarde & classement",
+        "detail": "Tous les médias caméra sont copiés avec vérification par somme de contrôle et conservés en trois exemplaires minimum sur deux supports distincts, dont un hors site. Les plans sont renommés, synchronisés avec l’audio externe et classés par scène, lieu et intervenant.",
+        "outcome": "Zéro risque de perte d’images et un projet lisible par tous."
+      },
+      {
+        "title": "Dérushage & sélection",
+        "detail": "Je visionne chaque prise pour repérer les meilleures interprétations, citations et images. Les interviews sont transcrites afin de bâtir le récit à partir de la parole authentique.",
+        "outcome": "Rien d’essentiel n’échappe ; chaque choix s’appuie sur la meilleure matière."
+      },
+      {
+        "title": "Structure narrative & montage papier",
+        "detail": "À partir des transcriptions et du brief, je trace le début, le cœur et la fin — l’accroche, les messages clés et l’ouverture finale — avant de couper une seule image.",
+        "outcome": "Un récit clair validé avec vous avant d’investir dans la dentelle du montage."
+      },
+      {
+        "title": "Ours (premier montage)",
+        "detail": "Le premier assemblage met l’histoire en place sur une musique provisoire. On juge ici la structure et le propos, pas le vernis — c’est le moment idéal pour infléchir la direction.",
+        "outcome": "Vous visualisez tôt la silhouette du film et pouvez l’orienter."
+      },
+      {
+        "title": "Montage fin & rythme",
+        "detail": "J’ajuste la coupe à l’image près : resserrement des respirations, raccords dans le mouvement, sélection des meilleurs axes et construction rythmique sur la musique jusqu’à la dernière seconde.",
+        "outcome": "Un film tendu et maîtrisé, sans aucune longueur inutile."
+      },
+      {
+        "title": "Correction & étalonnage colorimétrique",
+        "detail": "Les plans sont d’abord harmonisés en exposition et balance des blancs, puis étalonnés selon l’intention — chaleureuse, clinique, monochrome ou cinématographique — tout en préservant la justesse des peaux et des couleurs de marque, à l’aide de scopes calibrés.",
+        "outcome": "Une esthétique haut de gamme et homogène d’un plan à l’autre."
+      },
+      {
+        "title": "Design sonore & mixage",
+        "detail": "Les dialogues sont nettoyés et égalisés ; la musique est sculptée sur le montage ; ambiances et effets donnent du relief. Le mixage final respecte les normes de volume broadcast et web.",
+        "outcome": "Des voix cristallines et une bande-son d’ampleur cinéma."
+      },
+      {
+        "title": "Motion design, titrages & sous-titres",
+        "detail": "Bandeaux intervenants, données animées, révélations de logo et animations d’interface sont créés selon votre charte graphique. Les sous-titres sont préparés en anglais et en arabe avec un minutage confortable.",
+        "outcome": "Une information limpide, fidèle à votre marque et accessible."
+      },
+      {
+        "title": "Cycles de validation",
+        "detail": "Vous recevez des liens de visionnage privés filigranés et déposez vos retours directement à l’image près avec timecode. Chaque itération est tracée pour ne rien perdre entre deux versions.",
+        "outcome": "Des échanges simples et un chemin prévisible vers la validation."
+      },
+      {
+        "title": "Mastering & livraison",
+        "detail": "Le film validé est exporté en master haute qualité accompagné des déclinaisons adaptées à chaque destination — site web, YouTube, LinkedIn, format vertical Instagram, écrans d’événement et présentations — avec vignettes et archive du projet.",
+        "outcome": "Le bon fichier pour chaque écran, prêt à être diffusé."
+      }
+    ],
+    "deliverables": {
+      "eyebrow": "Masters finaux",
+      "title": "Masterisé pour <em>chaque écran.</em>",
+      "copy": "Chaque montage validé est masterisé pour les écrans exacts où votre audience le découvre — des murs LED de congrès et présentations de direction à YouTube, LinkedIn et aux flux verticaux 9:16, avec jeux de sous-titres bilingues anglais et arabe.",
+      "ratiosAria": "Formats d’image pris en charge",
+      "formats": [
+        "Fichier master (ProRes / H.264 ou H.265 haut débit)",
+        "16:9 web & YouTube",
+        "1:1 et 4:5 réseaux sociaux",
+        "9:16 vertical pour Reels, TikTok & Shorts",
+        "Versions événements & écrans LED",
+        "Fichiers de sous-titres anglais & arabe (SRT)",
+        "Vignettes et photogrammes haute définition",
+        "Projet archivé pour montages futurs"
+      ]
+    },
+    "closing": {
+      "kicker": "Envoyer vos rushs ou un brief",
+      "title": "Vos images recèlent un grand film. <em>Façonnons-le.</em>",
+      "explore": "Explorer la direction photo"
+    }
+  },
+  "project": {
+    "back": "← Retour à tous les films",
+    "client": "Client / Organisation",
+    "role": "Rôle",
+    "runtime": "Durée",
+    "location": "Lieu",
+    "watch": "Regarder {title}",
+    "sections": {
+      "about": "À propos du client & du contexte",
+      "brief": "Le brief",
+      "approach": "Approche de production & post-production",
+      "related": "Plus dans {category}"
+    },
+    "headings": {
+      "about": "Pourquoi ce projet <em>comptait</em>",
+      "brief": "Ce qu’il fallait <em>transmettre</em>",
+      "approach": "Comment il a été <em>façonné</em>",
+      "related": "Productions <em>associées</em>"
+    },
+    "highlights": "Points clés",
+    "deliverables": "Livrables",
+    "asideCta": "Vous préparez une production similaire pour votre organisation ?",
+    "asideButton": "Parlons-en",
+    "pagerAria": "Autres projets de films",
+    "previous": "← Film précédent",
+    "next": "Film suivant →"
+  }
+}

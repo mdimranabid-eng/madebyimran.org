@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { TransitionLink } from "@/components/navigation";
+import { LanguageSwitcher } from "@/components/language-switcher";
 import { content, websitePreviews } from "@/content/portfolio";
 import { BlueprintCanvas } from "./blueprint-canvas";
 import "./digital-talk.css";
@@ -239,6 +240,7 @@ export function DigitalLetsTalk() {
           </nav>
 
           <div className="dt-header__end">
+            <LanguageSwitcher />
             <a href="#lets-talk-form" className="dt-btn dt-btn--solid dt-header__cta">
               <span>Start Brief</span>
               <i aria-hidden="true">

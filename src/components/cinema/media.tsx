@@ -1,7 +1,9 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useTranslations } from "next-intl";
 import { TransitionLink } from "@/components/navigation";
+import { categoryKeys } from "@/lib/film-i18n";
 import {
   filmCategories,
   filmProjects,
@@ -14,6 +16,7 @@ import {
   type FilmCategory,
   type FilmProject,
 } from "@/content/film-work";
+
 
 const prefersReduced = () =>
   typeof window !== "undefined" &&
@@ -158,8 +161,14 @@ export function CxProjectCard({
   size?: "md" | "lg";
   index?: number;
 }) {
+  const t = useTranslations("film.workIndex");
+  const tProjects = useTranslations("filmProjects");
   const video = useRef<HTMLVideoElement>(null);
   const [active, setActive] = useState(false);
+  const title = tProjects(`projects.${project.slug}.title`) as string;
+  const logline = tProjects(`projects.${project.slug}.logline`);
+  const client = (tProjects(`projects.${project.slug}.client`) as string).split(" (")[0];
+  const category = t(`categories.${categoryKeys[project.category]}`);
   const start = () => {
     if (prefersReduced() || !window.matchMedia("(hover: hover)").matches) return;
     setActive(true);
@@ -182,7 +191,7 @@ export function CxProjectCard({
           <div className="cx-card__media">
             <Image
               src={posterUrl(project.video, project.posterAt, size === "lg" ? 1600 : 1000)}
-              alt={`Still from ${project.title}`}
+              alt={t("stillFrom", { title })}
               fill
               unoptimized
               sizes={size === "lg" ? "(max-width: 900px) 100vw, 66vw" : "(max-width: 700px) 100vw, 33vw"}
@@ -208,15 +217,16 @@ export function CxProjectCard({
         </div>
         <div className="cx-card__meta">
           {typeof index === "number" && <span className="cx-card__no">{String(index + 1).padStart(2, "0")}</span>}
-          <span>{project.category}</span>
-          <span>{project.client.split(" (")[0]}</span>
+          <span>{category}</span>
+          <span>{client}</span>
         </div>
-        <h3>{project.title}</h3>
-        <p>{project.logline}</p>
+        <h3>{title}</h3>
+        <p>{logline}</p>
       </TransitionLink>
     </article>
   );
 }
+
 
 /* ------------------------------------------------------------------ */
 /* Filterable work index.                                              */
@@ -253,6 +263,9 @@ export function CxWorkIndex() {
 /* Full-length player: poster first, loads the film only on demand.    */
 /* ------------------------------------------------------------------ */
 export function CxPlayer({ project }: { project: FilmProject }) {
+  const t = useTranslations("film.player");
+  const tProjects = useTranslations("filmProjects");
+  const title = tProjects(`projects.${project.slug}.title`) as string;
   const [started, setStarted] = useState(false);
   const ref = useRef<HTMLVideoElement>(null);
   useEffect(() => {
@@ -270,8 +283,8 @@ export function CxPlayer({ project }: { project: FilmProject }) {
             playsInline
             preload="auto"
           >
-            Your browser cannot play this video.{" "}
-            <a href={videoUrl(project.video)}>Download the film</a>.
+            {t("browserError")}{" "}
+            <a href={videoUrl(project.video)}>{t("download")}</a>.
           </video>
         ) : (
           <button type="button" className="cx-player__poster" onClick={() => setStarted(true)}>
@@ -290,13 +303,14 @@ export function CxPlayer({ project }: { project: FilmProject }) {
                 </svg>
               </i>
               <span>
-                Play film <small>{formatRuntime(project.duration)}</small>
+                {t("playFilm")} <small>{formatRuntime(project.duration)}</small>
               </span>
             </span>
-            <span className="sr-only">Play {project.title}</span>
+            <span className="sr-only">{t("play", { title })}</span>
           </button>
         )}
       </div>
     </div>
   );
 }
+

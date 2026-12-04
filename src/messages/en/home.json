@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "film": "Film",
+    "web": "Websites",
+    "mobile": "Mobile Apps",
+    "about": "About",
+    "homeAria": "Made by Imran. Home",
+    "primaryAria": "Primary disciplines",
+    "mobileMenuAria": "Mobile menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "pill": "Independent Creator · Saudi Arabia, GCC & Worldwide",
+    "title": "I make <em>films</em>, build <em>websites</em> & develop <em>mobile apps.</em>",
+    "lede": "Three distinct crafts, one obsessive standard. Whether behind a cinema camera, architecting a flagship website, or shipping a native iOS & Android app — I turn ambitious ideas into work people remember.",
+    "explore": "Explore selected work",
+    "exploreAria": "Explore selected websites"
+  },
+  "portals": [
+    {
+      "tag": "Cinematography · Directing · Editing",
+      "title": "Film & Documentary",
+      "summary": "Corporate profiles, UNESCO geopark documentaries, industrial automation films, CSR events and studio-grade post-production.",
+      "metric": "12 Productions · 9 Organisations",
+      "cta": "Enter Film Studio",
+      "alt": "Director viewfinder and 35mm cinema showcase of Salma and Thadiq Geopark films"
+    },
+    {
+      "tag": "UI/UX · Full-Stack · Motion",
+      "title": "Website Development",
+      "summary": "Custom websites, interactive web applications and digital brand homes engineered for clarity, speed and conversion.",
+      "metric": "6 Live Platforms · Custom Code",
+      "cta": "Explore Websites",
+      "alt": "Layered browser showcase of Polymarph, AudioForge and The Kingdom Alliances live websites"
+    },
+    {
+      "tag": "iOS · Android · Store Launch",
+      "title": "Mobile App Development",
+      "summary": "Native Swift & Kotlin or cross-platform Flutter & React Native apps designed for thumb-first speed and shipped to both stores.",
+      "metric": "iOS & Android · Idea to Store",
+      "cta": "Explore Mobile Apps",
+      "alt": "Three in-house iOS and Android app screens — commerce catalogue, wallet overview and health tracker — running on device frames"
+    }
+  ],
+  "portalsAria": "Explore the three studios",
+  "marqueeLabel": "Organisations and platforms built for",
+  "spotlight": {
+    "kicker": "Selected work across mediums",
+    "title": "Switch between <em>the three worlds</em>",
+    "tabsAria": "Filter showcase by discipline",
+    "film": {
+      "eyebrow": "Cinematography & Post-production",
+      "title": "Stories captured with cinema discipline.",
+      "copy": "From KFUPM scientific expeditions at Salma Geopark and 4K 59.94p industrial showcases for SABIC to flagship profiles for Shapoorji Pallonji — handled from pre-production to colour grade and final mix.",
+      "cta": "Watch all 12 films",
+      "secondaryCta": "10-stage editing workflow"
+    },
+    "web": {
+      "eyebrow": "Websites & Digital Platforms",
+      "title": "Digital homes engineered to convert.",
+      "copy": "Purpose-built websites and browser-based applications — from creative studio flagships and consulting practices to high-utility React tools and community platforms.",
+      "cta": "Explore digital studio",
+      "secondaryCta": "Plan a website"
+    },
+    "mobile": {
+      "eyebrow": "iOS & Android Engineering",
+      "title": "Apps people keep on their home screen.",
+      "copy": "Native Swift/SwiftUI and Kotlin/Jetpack Compose or cross-platform Flutter & React Native — built in weekly TestFlight and Play Console sprints from first wireframe to store approval.",
+      "cta": "Explore mobile apps",
+      "secondaryCta": "9-step app process"
+    },
+    "cards": {
+      "film": [
+        { "title": "Salma Geopark — KFUPM Edition", "meta": "UNESCO Global Geopark · Documentary" },
+        { "title": "Shapoorji Pallonji — CAFM System", "meta": "Corporate & Technology Explainer" },
+        { "title": "SABIC — Parking Automation", "meta": "4K 59.94p Industrial Showcase" }
+      ],
+      "web": [
+        { "title": "Polymarph Media Studio", "meta": "WordPress · Custom Theme · GSAP" },
+        { "title": "The Kingdom Alliances", "meta": "React · Vite · Firebase · Tailwind" },
+        { "title": "AudioForge & Utilities Online", "meta": "React · Web Applications" }
+      ],
+      "mobile": [
+        { "title": "Native iOS Development", "meta": "Swift · SwiftUI · Face ID · Apple Pay" },
+        { "title": "Native Android Development", "meta": "Kotlin · Jetpack Compose · Material 3" },
+        { "title": "Design Systems & Architecture", "meta": "Prototypes · Weekly Builds · Store Launch" }
+      ]
+    }
+  },
+  "spotTabs": ["Film & Cinema", "Websites", "Mobile Apps"],
+  "edge": {
+    "kicker": "The advantage",
+    "title": "Three crafts. <em>One accountable partner.</em>",
+    "lede": "Most organisations hire a video agency, a web studio and an app freelancer who never speak to each other. Working directly with one creator keeps your story, visuals and engineering razor sharp across every screen.",
+    "points": [
+      {
+        "title": "Unified brand language",
+        "detail": "When your launch film, website and mobile app are shaped by the same eye, every touchpoint speaks with one unmistakable level of polish."
+      },
+      {
+        "title": "Direct to the maker",
+        "detail": "No account managers or agency layers. You talk directly with the person framing the shot, designing the UI and writing the production code."
+      },
+      {
+        "title": "Built for real outcomes",
+        "detail": "From executive tenders in Saudi Arabia and the GCC to global software launches, every deliverable is engineered to earn trust and hold attention."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Start a conversation",
+    "title": "Ready to create something <em>unforgettable?</em>",
+    "lede": "A flagship film, a custom website, a native mobile app — or all three working together. Tell me what you are building and I will reply within 24 hours."
+  },
+  "footer": {
+    "big": "Film. Web. Mobile.",
+    "bigCta": "Let’s Talk.",
+    "studios": "Studios",
+    "deepDives": "Deep Dives",
+    "connect": "Connect",
+    "colFilm": "Film & Documentary",
+    "colWeb": "Website Development",
+    "colMobile": "Mobile Apps",
+    "colCinematography": "Cinematography",
+    "colEditing": "Editing Process",
+    "colProcess": "App Process",
+    "colLetsTalk": "Let’s Talk",
+    "colAbout": "About",
+    "tagline": "Filmmaker · Website Developer · Mobile App Developer"
+  }
+}

@@ -1,139 +1,20 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import { useTranslations } from "next-intl";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Link } from "@/i18n/navigation";
+import { LanguageSwitcher } from "@/components/language-switcher";
 import { LiquidGallery } from "./liquid-gallery";
 import { content, websitePreviews, type CaseStudy } from "@/content/portfolio";
 import "./digital-studio/digital-studio.css";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const stackMarquee = [
-  "Next.js App Router",
-  "React 19",
-  "TypeScript",
-  "Custom WordPress",
-  "GSAP Choreography",
-  "ScrollTrigger",
-  "Tailwind CSS",
-  "Firebase & Cloud APIs",
-  "Core Web Vitals",
-  "WCAG Accessibility",
-  "Responsive Design Systems",
-  "Zero-Downtime Launch",
-];
-
-const studioStats = [
-  {
-    label: "Published Work",
-    value: "06",
-    detail: "Live production websites & browser applications across industries",
-  },
-  {
-    label: "Accountability",
-    value: "1 : 1",
-    detail: "Direct collaboration with the designer & engineer building your site",
-  },
-  {
-    label: "Craft Standard",
-    value: "60 fps",
-    detail: "GPU-composited motion paired with full reduced-motion support",
-  },
-  {
-    label: "Response Window",
-    value: "< 24h",
-    detail: "Personal project review and clear architectural next steps",
-  },
-];
-
-const anatomyLayers = [
-  {
-    no: "01",
-    tag: "First 3 Seconds",
-    title: "Unmistakable visual hook",
-    detail:
-      "Before a visitor reads a paragraph, atmosphere, typography and spatial rhythm establish authority. Your brand looks custom-engineered rather than pulled from a template.",
-  },
-  {
-    no: "02",
-    tag: "Story Architecture",
-    title: "Clarity that guides decisions",
-    detail:
-      "Every scroll beat answers the exact question in your buyer’s mind — what you do, why it matters, and how your offering fits their brief without cognitive clutter.",
-  },
-  {
-    no: "03",
-    tag: "Interactive Proof",
-    title: "Tactile product & work showcases",
-    detail:
-      "Live previews, interactive states and structured case studies let prospective clients experience your quality firsthand instead of taking claims on faith.",
-  },
-  {
-    no: "04",
-    tag: "Conversion Engine",
-    title: "Frictionless path to enquiry",
-    detail:
-      "Fast load times, thumb-friendly mobile layouts and purposeful Let’s Talk touchpoints turn attention into qualified conversations.",
-  },
-];
-
-const pipelineSteps = [
-  {
-    no: "01",
-    phase: "Day 1",
-    title: "Discovery & direction",
-    detail:
-      "We align on your business goals, audience, content structure and ideal technical stack — Next.js, React or custom WordPress — in one direct conversation.",
-    deliverable: "Sitemap · Stack choice · Clear scope",
-  },
-  {
-    no: "02",
-    phase: "Week 1–2",
-    title: "Visual system & prototype",
-    detail:
-      "Bespoke typography, colour architecture, component states and motion cues are crafted around your identity before full engineering locks in.",
-    deliverable: "Art direction · Interactive layouts",
-  },
-  {
-    no: "03",
-    phase: "Build Sprints",
-    title: "Clean code & staging previews",
-    detail:
-      "Responsive layouts, interactive workflows, CMS or API integrations and scroll choreography built cleanly — with a live private link to review on your own devices.",
-    deliverable: "Live staging URL · Mobile & 4K QA",
-  },
-  {
-    no: "04",
-    phase: "Go-Live",
-    title: "Speed, SSL & launch handover",
-    detail:
-      "Performance tuning, accessibility verification, metadata/OpenGraph polish, zero-downtime domain launch and complete ownership of your codebase.",
-    deliverable: "Production deploy · Full ownership",
-  },
-];
-
-const studioFaqs = [
-  {
-    q: "Do you build custom-coded sites (Next.js / React) or WordPress?",
-    a: "Both — I recommend whichever genuinely serves your goals. Next.js and React are ideal for ultra-fast flagship sites, rich motion and interactive web applications; custom WordPress themes are great when your team wants familiar day-to-day content publishing without template bloat.",
-  },
-  {
-    q: "Can you redesign our existing website without disrupting email or SEO?",
-    a: "Yes. Everything is designed, engineered and tested on a private staging link first. When you approve the final build, we cut over cleanly while preserving your domain, DNS/MX email records, SSL and URL redirects.",
-  },
-  {
-    q: "How do you handle mobile phones, tablets and large 4K displays?",
-    a: "Responsiveness is engineered from the ground up rather thanpatched at the end. Complex desktop compositions adapt into clean, thumb-friendly mobile journeys with generous touch targets and fast asset loading.",
-  },
-  {
-    q: "What if we don’t have final copywriting or brand visuals ready yet?",
-    a: "That is very common. I help structure your page hierarchy and messaging so the story reads clearly — and because I also direct films and visual media, we can coordinate custom imagery or video loops if your site needs them.",
-  },
-];
+const em = (chunks: React.ReactNode) => <em>{chunks}</em>;
 
 function ArrowUpRight({ size = 14 }: { size?: number }) {
   return (
@@ -169,6 +50,8 @@ function ProjectShowcaseCard({
   project: CaseStudy;
   index: number;
 }) {
+  const tWork = useTranslations("digital.work");
+  const tCases = useTranslations("cases.projects");
   const previews = websitePreviews[project.slug] ?? [
     { src: project.screenshots[0], label: "Home", url: project.live },
   ];
@@ -178,11 +61,21 @@ function ProjectShowcaseCard({
   const activePreview = previews[viewIndex] ?? previews[0];
   const hostname = new URL(project.live).hostname.replace(/^www\./, "");
 
+  const locTitle = project.title;
+  const locCategory = tCases(`${project.slug}.category`);
+  const locPurpose = tCases(`${project.slug}.purpose`);
+  const locExperience = tCases.raw(`${project.slug}.experience`) as {
+    title: string;
+    detail: string;
+  }[];
+  const locImplementation = tCases.raw(`${project.slug}.implementation`) as {
+    title: string;
+    detail: string;
+  }[];
+  const locValue = tCases.raw(`${project.slug}.value`) as string[];
+
   return (
-    <article
-      className="ds-project"
-      id={`project-${project.slug}`}
-    >
+    <article className="ds-project" id={`project-${project.slug}`}>
       <div className="wx-bezel" onPointerMove={trackSpotlight}>
         <div className="wx-bezel__core wx-project-shell">
           {/* Studio Browser Column */}
@@ -204,7 +97,7 @@ function ProjectShowcaseCard({
                   <div
                     className="wx-view-switch"
                     role="group"
-                    aria-label={`${project.title} page views`}
+                    aria-label={tWork("viewsAria", { title: locTitle })}
                   >
                     {previews.map((view, idx) => (
                       <button
@@ -225,18 +118,18 @@ function ProjectShowcaseCard({
                 href={project.live}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Open ${project.title} live website (opens in a new tab)`}
+                aria-label={tWork("openLiveAria", { title: locTitle })}
               >
                 <Image
                   src={activePreview.src}
-                  alt={`${project.title} — ${activePreview.label} screen`}
+                  alt={`${locTitle} — ${activePreview.label}`}
                   width={1440}
                   height={1000}
                   loading={index < 2 ? "eager" : "lazy"}
                   sizes="(max-width: 1080px) 92vw, 56vw"
                 />
                 <span className="wx-live-pill">
-                  <span>Visit live site</span>
+                  <span>{tWork("visitLive")}</span>
                   <ArrowUpRight size={13} />
                 </span>
               </a>
@@ -250,18 +143,18 @@ function ProjectShowcaseCard({
                 <span className="wx-case-num">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <span className="wx-case-cat">{project.category}</span>
+                <span className="wx-case-cat">{locCategory}</span>
               </div>
 
-              <h3 className="wx-case-title">{project.title}</h3>
-              <p className="wx-case-desc">{project.purpose}</p>
+              <h3 className="wx-case-title">{locTitle}</h3>
+              <p className="wx-case-desc">{locPurpose}</p>
             </div>
 
             <div className="wx-inspector">
               <div
                 className="wx-inspector__tabs"
                 role="tablist"
-                aria-label={`${project.title} project details`}
+                aria-label={tWork("tabsAria", { title: locTitle })}
               >
                 <button
                   type="button"
@@ -270,7 +163,7 @@ function ProjectShowcaseCard({
                   className={tab === "ux" ? "is-active" : ""}
                   onClick={() => setTab("ux")}
                 >
-                  UX Journey
+                  {tWork("tabs.ux")}
                 </button>
                 <button
                   type="button"
@@ -279,7 +172,7 @@ function ProjectShowcaseCard({
                   className={tab === "tech" ? "is-active" : ""}
                   onClick={() => setTab("tech")}
                 >
-                  Architecture
+                  {tWork("tabs.tech")}
                 </button>
                 <button
                   type="button"
@@ -288,13 +181,13 @@ function ProjectShowcaseCard({
                   className={tab === "value" ? "is-active" : ""}
                   onClick={() => setTab("value")}
                 >
-                  Impact
+                  {tWork("tabs.value")}
                 </button>
               </div>
 
               {tab === "ux" && (
                 <ul className="wx-inspector__list">
-                  {project.experience.map((item) => (
+                  {locExperience.map((item) => (
                     <li key={item.title}>
                       <strong>{item.title}:</strong> {item.detail}
                     </li>
@@ -304,7 +197,7 @@ function ProjectShowcaseCard({
 
               {tab === "tech" && (
                 <ul className="wx-inspector__list">
-                  {project.implementation.map((item) => (
+                  {locImplementation.map((item) => (
                     <li key={item.title}>
                       <strong>{item.title}:</strong> {item.detail}
                     </li>
@@ -314,7 +207,7 @@ function ProjectShowcaseCard({
 
               {tab === "value" && (
                 <ul className="wx-inspector__list">
-                  {project.value.map((point) => (
+                  {locValue.map((point) => (
                     <li key={point}>{point}</li>
                   ))}
                 </ul>
@@ -322,7 +215,7 @@ function ProjectShowcaseCard({
             </div>
 
             <div className="wx-case-foot">
-              <div className="wx-stack-pills" aria-label="Confirmed stack">
+              <div className="wx-stack-pills" aria-label={tWork("stackAria")}>
                 {project.stack.map((tech) => (
                   <span key={tech}>{tech}</span>
                 ))}
@@ -346,11 +239,38 @@ function ProjectShowcaseCard({
 }
 
 export function DigitalStudio() {
+  const t = useTranslations("digital");
+  const tCases = useTranslations("cases.projects");
   const root = useRef<HTMLElement>(null);
   const progressFillRef = useRef<HTMLDivElement>(null);
   const [tickerPaused, setTickerPaused] = useState(false);
   const [activeLayer, setActiveLayer] = useState(0);
   const [anatomyPaused, setAnatomyPaused] = useState(false);
+
+  const stackMarquee = t.raw("ticker.items") as string[];
+  const studioStats = t.raw("manifesto.stats") as {
+    label: string;
+    value: string;
+    detail: string;
+  }[];
+  const serviceCards = t.raw("services.cards") as {
+    kicker: string;
+    title: string;
+    copy: string;
+    tags: string[];
+  }[];
+  const anatomyLayers = t.raw("anatomy.layers") as {
+    tag: string;
+    title: string;
+    detail: string;
+  }[];
+  const pipelineSteps = t.raw("process.steps") as {
+    phase: string;
+    title: string;
+    detail: string;
+    deliverable: string;
+  }[];
+  const studioFaqs = t.raw("faq.items") as { q: string; a: string }[];
 
   // Horizontal auto-cycle on the Website Anatomy layers when reduced motion is off
   useEffect(() => {
@@ -360,7 +280,7 @@ export function DigitalStudio() {
       setActiveLayer((prev) => (prev + 1) % anatomyLayers.length);
     }, 3600);
     return () => window.clearInterval(id);
-  }, [anatomyPaused]);
+  }, [anatomyPaused, anatomyLayers.length]);
 
   // GPU-composited top scroll progress bar
   useEffect(() => {
@@ -393,7 +313,6 @@ export function DigitalStudio() {
     () => {
       const media = gsap.matchMedia();
 
-      // Sticky header compacting class works regardless of motion preference
       ScrollTrigger.create({
         trigger: root.current,
         start: "top -90",
@@ -410,7 +329,6 @@ export function DigitalStudio() {
           ease: "power3.out",
         });
 
-        // Reveal sections smoothly on viewport entry
         gsap.utils.toArray<HTMLElement>("[data-wx-reveal]").forEach((el) => {
           gsap.from(el, {
             opacity: 0,
@@ -425,7 +343,6 @@ export function DigitalStudio() {
           });
         });
 
-        // Stagger metric tiles
         gsap.from(".wx-stats-grid > .wx-bezel", {
           opacity: 0,
           y: 34,
@@ -440,7 +357,6 @@ export function DigitalStudio() {
           },
         });
 
-        // Stagger asymmetrical bento cards
         gsap.from(".wx-bento > .wx-bezel", {
           opacity: 0,
           y: 46,
@@ -455,7 +371,6 @@ export function DigitalStudio() {
           },
         });
 
-        // Choreograph each of the 6 project showcases
         gsap.utils.toArray<HTMLElement>(".ds-project").forEach((project) => {
           const tl = gsap.timeline({
             scrollTrigger: {
@@ -478,7 +393,6 @@ export function DigitalStudio() {
           );
         });
 
-        // Scrub the 4-phase engineering pipeline rail
         gsap.fromTo(
           ".wx-pipeline__fill",
           { scaleX: 0 },
@@ -515,14 +429,11 @@ export function DigitalStudio() {
 
   return (
     <main id="main-content" ref={root} className="digital-page ds-page wx-studio">
-      {/* Top GPU Scroll Progress Bar */}
       <div className="wx-scroll-bar" aria-hidden="true">
         <div ref={progressFillRef} className="wx-scroll-bar__fill" />
       </div>
 
-      {/* =====================================================================
-          PINNED HERO WITH UNTOUCHED FLOWING <LiquidGallery />
-          ===================================================================== */}
+      {/* PINNED HERO WITH UNTOUCHED FLOWING <LiquidGallery /> */}
       <div className="ds-pinned-hero">
         <div className="wx-hero-aura" aria-hidden="true">
           <div className="wx-hero-orb wx-hero-orb--crimson" />
@@ -552,14 +463,15 @@ export function DigitalStudio() {
             madeby<span>imran.</span>
           </Link>
 
-          <nav className="ds-topnav" aria-label="Digital navigation">
-            <a href="#selected-work">Projects</a>
-            <a href="#services">Services</a>
-            <a href="#process">Process</a>
-            <Link href="/film">Film</Link>
-            <Link href="/mobile-apps">Mobile Apps</Link>
+          <nav className="ds-topnav" aria-label={t("nav.aria")}>
+            <a href="#selected-work">{t("nav.projects")}</a>
+            <a href="#services">{t("nav.services")}</a>
+            <a href="#process">{t("nav.process")}</a>
+            <Link href="/film">{t("nav.film")}</Link>
+            <Link href="/mobile-apps">{t("nav.mobileApps")}</Link>
+            <LanguageSwitcher />
             <Link href="/digital/lets-talk" className="wx-nav-cta">
-              <span>Let’s Talk</span>
+              <span>{t("nav.letsTalk")}</span>
               <i aria-hidden="true">
                 <ArrowUpRight size={12} />
               </i>
@@ -567,41 +479,38 @@ export function DigitalStudio() {
           </nav>
         </header>
 
-        <section
-          className="ds-hero"
-          aria-label="Website design and development"
-        >
+        <section className="ds-hero" aria-label={t("hero.aria")}>
           <div className="ds-intro-note">
             <span className="ds-status" />
-            Website Design &amp; Engineering Studio · Bespoke craft from first sketch to launch
+            {t("hero.introNote")}
           </div>
 
           <h1 className="ds-accessible-title" data-entry-heading>
-            Designed to be felt. Built to perform.
+            {t("hero.accessibleTitle")}
           </h1>
 
           {/* STRICTLY PRESERVED FLOWING WEBSITE GALLERY */}
           <LiquidGallery />
 
           <div className="ds-hero-bottom">
-            <span>Drag ribbon or scroll to explore</span>
-            <a href="#selected-work" aria-label="Explore selected websites">
+            <span>{t("hero.bottomLeft")}</span>
+            <a href="#selected-work" aria-label={t("hero.bottomAria")}>
               ↓
             </a>
-            <span>06 Live Platforms · Custom Engineered</span>
+            <span>{t("hero.bottomRight")}</span>
           </div>
         </section>
       </div>
 
-      {/* =====================================================================
-          OVERLAPPING ARCHITECTURAL STUDIO SHEET
-          ===================================================================== */}
+      {/* OVERLAPPING ARCHITECTURAL STUDIO SHEET */}
       <div className="ds-content-sheet">
-        {/* ---------- 1. Kinetic Stack Marquee ---------- */}
+        {/* 1. Kinetic Stack Marquee */}
         <div className="wx-ticker-bar">
           <div className="wx-ticker-bar__inner">
-            <div className="wx-ticker-viewport" aria-label="Web studio stack and capabilities">
-              <div className={`wx-ticker-track ${tickerPaused ? "is-paused" : ""}`}>
+            <div className="wx-ticker-viewport" aria-label={t("ticker.aria")}>
+              <div
+                className={`wx-ticker-track ${tickerPaused ? "is-paused" : ""}`}
+              >
                 {[0, 1].map((copy) => (
                   <ul
                     key={copy}
@@ -620,35 +529,35 @@ export function DigitalStudio() {
               type="button"
               className="wx-ticker-pause"
               onClick={() => setTickerPaused((p) => !p)}
-              aria-label={tickerPaused ? "Play technology marquee" : "Pause technology marquee"}
+              aria-label={
+                tickerPaused ? t("ticker.playAria") : t("ticker.pauseAria")
+              }
             >
-              {tickerPaused ? "Play" : "Pause"}
+              {tickerPaused ? t("ticker.play") : t("ticker.pause")}
             </button>
           </div>
         </div>
 
-        {/* ---------- 2. Studio Manifesto & Telemetry ---------- */}
-        <section className="wx-sec wx-wrap" aria-labelledby="wx-manifesto-heading">
+        {/* 2. Studio Manifesto & Telemetry */}
+        <section
+          className="wx-sec wx-wrap"
+          aria-labelledby="wx-manifesto-heading"
+        >
           <div className="wx-manifesto" data-wx-reveal>
             <div>
               <p className="wx-kicker">
-                <span>01</span> Digital Flagships
+                <span>01</span> {t("manifesto.kicker")}
               </p>
               <h2 id="wx-manifesto-heading" className="wx-manifesto__quote">
-                Designed to <em>captivate.</em> Engineered to <em>perform.</em>
+                {t.rich("manifesto.quote", { em })}
               </h2>
             </div>
 
             <div className="wx-manifesto__side">
-              <p className="wx-lede">
-                Your website is the room your clients walk into before they ever
-                speak to you. I combine editorial art direction, kinetic motion
-                and clean full-stack code so your digital presence earns trust in
-                seconds.
-              </p>
+              <p className="wx-lede">{t("manifesto.lede")}</p>
               <div>
                 <Link href="/digital/lets-talk" className="wx-btn wx-btn--solid">
-                  <span>Start a website brief</span>
+                  <span>{t("manifesto.cta")}</span>
                   <span className="wx-btn__icon" aria-hidden="true">
                     <ArrowUpRight />
                   </span>
@@ -674,7 +583,7 @@ export function DigitalStudio() {
           </div>
         </section>
 
-        {/* ---------- 3. Asymmetrical Bento Capabilities (#services) ---------- */}
+        {/* 3. Asymmetrical Bento Capabilities (#services) */}
         <section
           id="services"
           className="wx-sec wx-wrap"
@@ -683,21 +592,16 @@ export function DigitalStudio() {
           <div className="wx-head-split" data-wx-reveal>
             <div>
               <p className="wx-kicker">
-                <span>02</span> Capabilities
+                <span>02</span> {t("services.kicker")}
               </p>
               <h2 id="wx-services-heading" className="wx-h2">
-                One creator across <em>design, motion &amp; code</em>
+                {t.rich("services.heading", { em })}
               </h2>
             </div>
-            <p className="wx-lede">
-              No handoff gaps between a separate designer and developer. Every
-              layout, micro-interaction and backend route is shaped with one
-              uncompromising eye.
-            </p>
+            <p className="wx-lede">{t("services.lede")}</p>
           </div>
 
           <div className="wx-bento">
-            {/* Card 1 (Span 7): Brand & Company Websites */}
             <article
               className="wx-bezel wx-bento__item--7"
               onPointerMove={trackSpotlight}
@@ -731,24 +635,18 @@ export function DigitalStudio() {
                 </div>
 
                 <div className="wx-bento-copy">
-                  <small>01 · Flagship Presence</small>
-                  <h3>Bespoke Brand &amp; Studio Websites</h3>
-                  <p>
-                    Distinctive company homes, creative portfolios and service
-                    platforms designed from a blank canvas around your story,
-                    audience and positioning.
-                  </p>
+                  <small>{serviceCards[0].kicker}</small>
+                  <h3>{serviceCards[0].title}</h3>
+                  <p>{serviceCards[0].copy}</p>
                   <div className="wx-tag-row">
-                    <span>Art Direction</span>
-                    <span>UI / UX Systems</span>
-                    <span>Responsive Grid</span>
-                    <span>Copy Hierarchy</span>
+                    {serviceCards[0].tags.map((tag) => (
+                      <span key={tag}>{tag}</span>
+                    ))}
                   </div>
                 </div>
               </div>
             </article>
 
-            {/* Card 2 (Span 5): Web Applications */}
             <article
               className="wx-bezel wx-bento__item--5"
               onPointerMove={trackSpotlight}
@@ -774,23 +672,18 @@ export function DigitalStudio() {
                 </div>
 
                 <div className="wx-bento-copy">
-                  <small>02 · Interactive Products</small>
-                  <h3>Web Applications &amp; Custom Tools</h3>
-                  <p>
-                    Task-focused browser tools, client portals, converters,
-                    diagnostics and community platforms powered by modern React
-                    and cloud services.
-                  </p>
+                  <small>{serviceCards[1].kicker}</small>
+                  <h3>{serviceCards[1].title}</h3>
+                  <p>{serviceCards[1].copy}</p>
                   <div className="wx-tag-row">
-                    <span>React &amp; Next.js</span>
-                    <span>Firebase</span>
-                    <span>Custom WordPress</span>
+                    {serviceCards[1].tags.map((tag) => (
+                      <span key={tag}>{tag}</span>
+                    ))}
                   </div>
                 </div>
               </div>
             </article>
 
-            {/* Card 3 (Span 5): Motion Choreography */}
             <article
               className="wx-bezel wx-bento__item--5"
               onPointerMove={trackSpotlight}
@@ -812,12 +705,7 @@ export function DigitalStudio() {
                         strokeLinecap="round"
                       />
                       <g className="wx-curve-dot">
-                        <circle
-                          cx="188"
-                          cy="17"
-                          r="7"
-                          fill="#ff3b2f"
-                        />
+                        <circle cx="188" cy="17" r="7" fill="#ff3b2f" />
                         <circle
                           cx="188"
                           cy="17"
@@ -827,7 +715,14 @@ export function DigitalStudio() {
                         />
                       </g>
                       <defs>
-                        <linearGradient id="wxCurveGrad" x1="12" y1="78" x2="248" y2="14" gradientUnits="userSpaceOnUse">
+                        <linearGradient
+                          id="wxCurveGrad"
+                          x1="12"
+                          y1="78"
+                          x2="248"
+                          y2="14"
+                          gradientUnits="userSpaceOnUse"
+                        >
                           <stop stopColor="#ff3b2f" />
                           <stop offset="0.6" stopColor="#ff8266" />
                           <stop offset="1" stopColor="#e8c59b" />
@@ -842,23 +737,18 @@ export function DigitalStudio() {
                 </div>
 
                 <div className="wx-bento-copy">
-                  <small>03 · Kinetic Craft</small>
-                  <h3>Scroll Choreography &amp; Fluid Motion</h3>
-                  <p>
-                    GSAP timelines, canvas ribbons and tactile hover physics that
-                    make interfaces feel alive while respecting reduced-motion
-                    accessibility.
-                  </p>
+                  <small>{serviceCards[2].kicker}</small>
+                  <h3>{serviceCards[2].title}</h3>
+                  <p>{serviceCards[2].copy}</p>
                   <div className="wx-tag-row">
-                    <span>GSAP</span>
-                    <span>HTML5 Canvas</span>
-                    <span>Micro-Interactions</span>
+                    {serviceCards[2].tags.map((tag) => (
+                      <span key={tag}>{tag}</span>
+                    ))}
                   </div>
                 </div>
               </div>
             </article>
 
-            {/* Card 4 (Span 7): Performance & Launch */}
             <article
               className="wx-bezel wx-bento__item--7"
               onPointerMove={trackSpotlight}
@@ -882,18 +772,13 @@ export function DigitalStudio() {
                 </div>
 
                 <div className="wx-bento-copy">
-                  <small>04 · Production Engineering</small>
-                  <h3>Speed, Accessibility &amp; Launch Care</h3>
-                  <p>
-                    Clean semantic markup, optimized imagery, search/social
-                    metadata, secure SMTP enquiry flows and smooth deployment to
-                    modern hosting.
-                  </p>
+                  <small>{serviceCards[3].kicker}</small>
+                  <h3>{serviceCards[3].title}</h3>
+                  <p>{serviceCards[3].copy}</p>
                   <div className="wx-tag-row">
-                    <span>Technical SEO</span>
-                    <span>OpenGraph</span>
-                    <span>Security Headers</span>
-                    <span>Domain &amp; Hosting</span>
+                    {serviceCards[3].tags.map((tag) => (
+                      <span key={tag}>{tag}</span>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -901,7 +786,7 @@ export function DigitalStudio() {
           </div>
         </section>
 
-        {/* ---------- 4. Selected Websites Showcase (#selected-work) ---------- */}
+        {/* 4. Selected Websites Showcase (#selected-work) */}
         <section
           id="selected-work"
           className="ds-work"
@@ -912,24 +797,17 @@ export function DigitalStudio() {
             <div className="wx-head-split" data-wx-reveal>
               <div>
                 <p className="wx-kicker">
-                  <span>03</span> Selected Websites
+                  <span>03</span> {t("work.kicker")}
                 </p>
                 <h2 id="wx-work-heading" className="wx-h2">
-                  Six live platforms. <em>Six distinct worlds.</em>
+                  {t.rich("work.heading", { em })}
                 </h2>
               </div>
-              <p className="wx-lede">
-                Switch between real captured views inside each studio browser,
-                inspect the UX &amp; engineering decisions, or launch any live
-                site in a new tab.
-              </p>
+              <p className="wx-lede">{t("work.lede")}</p>
             </div>
 
             <div className="wx-work-toolbar" data-wx-reveal>
-              <nav
-                className="wx-jump-nav"
-                aria-label="Choose a website project"
-              >
+              <nav className="wx-jump-nav" aria-label={t("work.jumpAria")}>
                 {content.cases.map((project, index) => (
                   <a
                     key={project.slug}
@@ -943,7 +821,7 @@ export function DigitalStudio() {
               </nav>
 
               <Link href="/digital/lets-talk" className="wx-btn wx-btn--ghost">
-                <span>Discuss your site</span>
+                <span>{t("work.discussCta")}</span>
                 <span className="wx-btn__icon" aria-hidden="true">
                   <ArrowUpRight size={13} />
                 </span>
@@ -962,7 +840,7 @@ export function DigitalStudio() {
           </div>
         </section>
 
-        {/* ---------- 5. Interactive Exploded 3D Anatomy Stage ---------- */}
+        {/* 5. Interactive Horizontal Website Anatomy Stage */}
         <section
           className="wx-sec wx-wrap"
           aria-labelledby="wx-anatomy-heading"
@@ -970,16 +848,13 @@ export function DigitalStudio() {
           <div className="wx-head-split" data-wx-reveal>
             <div>
               <p className="wx-kicker">
-                <span>04</span> Architectural Depth
+                <span>04</span> {t("anatomy.kicker")}
               </p>
               <h2 id="wx-anatomy-heading" className="wx-h2">
-                Anatomy of a website <em>that converts</em>
+                {t.rich("anatomy.heading", { em })}
               </h2>
             </div>
-            <p className="wx-lede">
-              Select any layer in the architectural stack to see how visual
-              craft and product engineering reinforce each other on every screen.
-            </p>
+            <p className="wx-lede">{t("anatomy.lede")}</p>
           </div>
 
           <div
@@ -993,52 +868,61 @@ export function DigitalStudio() {
                   <div
                     className="wx-iso-stack"
                     role="group"
-                    aria-label="Interactive website architecture layers"
+                    aria-label={t("anatomy.stackAria")}
                   >
-                    {anatomyLayers.map((layer, idx) => (
-                      <button
-                        key={layer.no}
-                        type="button"
-                        className={`wx-iso-layer ${activeLayer === idx ? "is-active" : ""} ${activeLayer === idx && !anatomyPaused ? "is-ticking" : ""}`}
-                        onClick={() => setActiveLayer(idx)}
-                        onPointerEnter={() => setActiveLayer(idx)}
-                      >
-                        <strong>{layer.title}</strong>
-                        <span>LAYER {layer.no}</span>
-                      </button>
-                    ))}
+                    {anatomyLayers.map((layer, idx) => {
+                      const no = String(idx + 1).padStart(2, "0");
+                      return (
+                        <button
+                          key={no}
+                          type="button"
+                          className={`wx-iso-layer ${activeLayer === idx ? "is-active" : ""} ${activeLayer === idx && !anatomyPaused ? "is-ticking" : ""}`}
+                          onClick={() => setActiveLayer(idx)}
+                          onPointerEnter={() => setActiveLayer(idx)}
+                        >
+                          <strong>{layer.title}</strong>
+                          <span>{t("anatomy.layerLabel", { no })}</span>
+                        </button>
+                      );
+                    })}
                   </div>
                   <p className="wx-iso-caption">
-                    Active Layer · {anatomyLayers[activeLayer].no} — {anatomyLayers[activeLayer].tag}
+                    {t("anatomy.activeCaption", {
+                      no: String(activeLayer + 1).padStart(2, "0"),
+                      tag: anatomyLayers[activeLayer]?.tag ?? "",
+                    })}
                   </p>
                 </div>
               </div>
             </div>
 
             <div className="wx-anatomy__cards">
-              {anatomyLayers.map((layer, idx) => (
-                <div
-                  key={layer.no}
-                  className={`wx-bezel ${activeLayer === idx ? "is-active-layer" : ""}`}
-                  onPointerMove={trackSpotlight}
-                  onPointerEnter={() => setActiveLayer(idx)}
-                  onClick={() => setActiveLayer(idx)}
-                >
-                  <div className="wx-bezel__core wx-layer-card">
-                    <div className="wx-layer-card__top">
-                      <span>Layer {layer.no}</span>
-                      <small>{layer.tag}</small>
+              {anatomyLayers.map((layer, idx) => {
+                const no = String(idx + 1).padStart(2, "0");
+                return (
+                  <div
+                    key={no}
+                    className={`wx-bezel ${activeLayer === idx ? "is-active-layer" : ""}`}
+                    onPointerMove={trackSpotlight}
+                    onPointerEnter={() => setActiveLayer(idx)}
+                    onClick={() => setActiveLayer(idx)}
+                  >
+                    <div className="wx-bezel__core wx-layer-card">
+                      <div className="wx-layer-card__top">
+                        <span>{t("anatomy.layerPrefix", { no })}</span>
+                        <small>{layer.tag}</small>
+                      </div>
+                      <h3>{layer.title}</h3>
+                      <p>{layer.detail}</p>
                     </div>
-                    <h3>{layer.title}</h3>
-                    <p>{layer.detail}</p>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </section>
 
-        {/* ---------- 6. Scroll-Scrubbed 4-Phase Process (#process) ---------- */}
+        {/* 6. Scroll-Scrubbed 4-Phase Process (#process) */}
         <section
           id="process"
           className="wx-sec wx-wrap"
@@ -1047,16 +931,13 @@ export function DigitalStudio() {
           <div className="wx-head-split" data-wx-reveal>
             <div>
               <p className="wx-kicker">
-                <span>05</span> Process
+                <span>05</span> {t("process.kicker")}
               </p>
               <h2 id="wx-process-heading" className="wx-h2">
-                From first spark to <em>live domain</em>
+                {t.rich("process.heading", { em })}
               </h2>
             </div>
-            <p className="wx-lede">
-              A transparent, milestone-driven workflow with weekly staging
-              previews and direct communication from day one.
-            </p>
+            <p className="wx-lede">{t("process.lede")}</p>
           </div>
 
           <div className="wx-pipeline">
@@ -1065,16 +946,18 @@ export function DigitalStudio() {
             </div>
 
             <div className="wx-pipeline__grid">
-              {pipelineSteps.map((step) => (
+              {pipelineSteps.map((step, idx) => (
                 <article
-                  key={step.no}
+                  key={step.title}
                   className="wx-bezel"
                   onPointerMove={trackSpotlight}
                 >
                   <div className="wx-bezel__core wx-step-card">
                     <div>
                       <div className="wx-step-card__head">
-                        <span className="wx-step-no">{step.no}</span>
+                        <span className="wx-step-no">
+                          {String(idx + 1).padStart(2, "0")}
+                        </span>
                         <span className="wx-step-phase">{step.phase}</span>
                       </div>
                       <h3 style={{ marginTop: 20 }}>{step.title}</h3>
@@ -1088,19 +971,18 @@ export function DigitalStudio() {
           </div>
         </section>
 
-        {/* ---------- 7. Studio FAQ Accordion ---------- */}
+        {/* 7. Studio FAQ Accordion */}
         <section className="wx-sec wx-wrap" aria-labelledby="wx-faq-heading">
           <div className="wx-faq-grid">
             <div data-wx-reveal>
               <p className="wx-kicker">
-                <span>06</span> Questions
+                <span>06</span> {t("faq.kicker")}
               </p>
               <h2 id="wx-faq-heading" className="wx-h2">
-                Clear answers <em>before we begin</em>
+                {t.rich("faq.heading", { em })}
               </h2>
               <p className="wx-lede" style={{ marginTop: 18 }}>
-                Have a specific technical requirement or custom integration in
-                mind? Send a quick note and I will advise honestly.
+                {t("faq.lede")}
               </p>
             </div>
 
@@ -1124,7 +1006,7 @@ export function DigitalStudio() {
           </div>
         </section>
 
-        {/* ---------- 8. Monumental Closing CTA & Footer (#contact) ---------- */}
+        {/* 8. Monumental Closing CTA & Footer (#contact) */}
         <section
           id="contact"
           className="ds-contact wx-wrap"
@@ -1137,15 +1019,13 @@ export function DigitalStudio() {
           >
             <div className="wx-bezel__core wx-cta-box">
               <p className="wx-kicker">
-                <span>07</span> Start a Conversation
+                <span>07</span> {t("closing.kicker")}
               </p>
               <h2 id="wx-close-heading" className="wx-display">
-                Ready to build a website <em>people remember?</em>
+                {t.rich("closing.heading", { em })}
               </h2>
               <p className="wx-lede" style={{ marginTop: 20 }}>
-                Launch a flagship brand home, redesign an existing site, or
-                build an interactive web application. Share your idea and
-                receive a personal reply within 24 hours.
+                {t("closing.lede")}
               </p>
 
               <div className="wx-cta-actions">
@@ -1153,7 +1033,7 @@ export function DigitalStudio() {
                   href="/digital/lets-talk"
                   className="wx-btn wx-btn--solid ds-contact-button"
                 >
-                  <span>Let’s Talk</span>
+                  <span>{t("closing.cta")}</span>
                   <span className="wx-btn__icon" aria-hidden="true">
                     <ArrowUpRight />
                   </span>
@@ -1191,38 +1071,37 @@ export function DigitalStudio() {
                   </svg>
                   madeby<span>imran.</span>
                 </Link>
-                <p>
-                  Independent Website Studio, Film Production &amp; Native
-                  Mobile Engineering.
-                </p>
+                <p>{t("footer.tagline")}</p>
               </div>
 
               <div className="wx-footer__cols">
                 <div>
-                  <h3>Website Studio</h3>
-                  <a href="#selected-work">Selected Websites</a>
-                  <a href="#services">Capabilities</a>
-                  <a href="#process">4-Phase Process</a>
-                  <Link href="/digital/lets-talk">Let’s Talk</Link>
+                  <h3>{t("footer.studio")}</h3>
+                  <a href="#selected-work">{t("footer.selected")}</a>
+                  <a href="#services">{t("footer.capabilities")}</a>
+                  <a href="#process">{t("footer.process")}</a>
+                  <Link href="/digital/lets-talk">{t("nav.letsTalk")}</Link>
                 </div>
                 <div>
-                  <h3>All Worlds</h3>
-                  <Link href="/">Home</Link>
-                  <Link href="/film">Film &amp; Documentary</Link>
-                  <Link href="/mobile-apps">Mobile Apps</Link>
-                  <Link href="/about">About</Link>
+                  <h3>{t("footer.allWorlds")}</h3>
+                  <Link href="/">{t("footer.home")}</Link>
+                  <Link href="/film">{t("footer.film")}</Link>
+                  <Link href="/mobile-apps">{t("footer.mobile")}</Link>
+                  <Link href="/about">{t("footer.about")}</Link>
                 </div>
                 <div>
-                  <h3>Direct</h3>
-                  <Link href="/digital/lets-talk">Interactive Brief</Link>
+                  <h3>{t("footer.direct")}</h3>
+                  <Link href="/digital/lets-talk">{t("footer.brief")}</Link>
                   <a href={`mailto:${content.email}`}>{content.email}</a>
                 </div>
               </div>
             </div>
 
             <div className="wx-footer__base">
-              <span>© {new Date().getFullYear()} {content.brand}</span>
-              <span>Designed to captivate · Engineered to perform</span>
+              <span>
+                © {new Date().getFullYear()} {content.brand}
+              </span>
+              <span>{t("footer.credit")}</span>
             </div>
           </footer>
         </section>

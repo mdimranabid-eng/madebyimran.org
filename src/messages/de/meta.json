@@ -1,0 +1,70 @@
+{
+  "siteTitle": "made by imran — Film & Digital",
+  "siteDescription": "Unabhängiger Filmemacher und Digitaldesigner. Geschichten, die man spürt. Erlebnisse, die man nutzt.",
+  "siteOgTitle": "made by imran — Ich erzähle Geschichten. Ich baue Erlebnisse.",
+  "home": {
+    "title": "made by imran — Filmemacher, Website- & Mobile-App-Entwickler",
+    "description": "Unabhängiger Filmemacher, Website-Entwickler und iOS-/Android-App-Entwickler für hochwertige Filme, Websites und mobile Anwendungen.",
+    "ogTitle": "made by imran — Film, Websites & Mobile-Apps"
+  },
+  "film": {
+    "title": "Film — Kamera, Regie & Postproduktion",
+    "description": "Imran — Kameramann, Regisseur und Videoeditor. Unternehmensfilme, UNESCO-Geopark-Dokumentationen, Industrie-Showcases, CSR-Events und Kurzfilme in Saudi-Arabien, den Golfstaaten und Indien.",
+    "ogTitle": "Film — Kamera & Postproduktion | Made by Imran"
+  },
+  "cinematography": {
+    "title": "Kamera & Regie — Unternehmen, Industrie & Dokumentation",
+    "description": "Kameraarbeit und Regie von Imran — Unternehmensporträts, Industrieanlagen, UNESCO-Geopark-Dokumentationen, narrative Kurzfilme und Live-Events in Saudi-Arabien, den Golfstaaten und Indien.",
+    "ogTitle": "Kamera & Regie | Made by Imran"
+  },
+  "postProduction": {
+    "title": "Postproduktion — Videoschnitt, Farbe & Sound",
+    "description": "Postproduktion von Imran — Videoschnitt, Scope-präzises Color Grading, Dialog- & Tonmischung, zweisprachige Untertitel und Motion Graphics in einem transparenten Zehn-Stufen-Workflow.",
+    "ogTitle": "Postproduktion & Schnittprozess | Made by Imran"
+  },
+  "filmProject": {
+    "titleSuffix": "Film",
+    "brandSuffix": "Made by Imran",
+    "notFound": "Film nicht gefunden"
+  },
+  "digital": {
+    "title": "Webdesign & Webentwicklung",
+    "description": "Maßgeschneiderte Websites, interaktive Webanwendungen und digitale Markenauftritte — entwickelt für Tempo, Motion und Conversion. Entdecken Sie sechs Live-Plattformen.",
+    "ogTitle": "Webdesign & Webentwicklung — Made by Imran"
+  },
+  "letsTalk": {
+    "title": "Kontakt — Webdesign & Webentwicklung",
+    "description": "Starten Sie ein Webdesign- oder Web-App-Projekt mit Imran. Interaktiver Briefing-Builder und direkter Studio-Kontakt — persönliche Antwort innerhalb von 24 Stunden.",
+    "ogTitle": "Kontakt — Website-Studio | Made by Imran"
+  },
+  "mobileApps": {
+    "title": "Mobile-Apps — Freiberuflicher iOS- & Android-Entwickler",
+    "description": "Freiberuflicher iOS- & Android-App-Entwickler — native Swift-, Kotlin-, Flutter- und React-Native-Apps, entworfen, programmiert und im App Store sowie bei Google Play veröffentlicht.",
+    "ogTitle": "Mobile-Apps — iOS- & Android-Entwicklung | Made by Imran"
+  },
+  "ios": {
+    "title": "iOS-App-Entwicklung — Swift & SwiftUI",
+    "description": "Native iOS-App-Entwicklung für iPhone und iPad mit Swift und SwiftUI — gestaltet nach den Apple Human Interface Guidelines, auf echter Hardware getestet und im App Store veröffentlicht.",
+    "ogTitle": "iOS-App-Entwicklung | Made by Imran"
+  },
+  "android": {
+    "title": "Android-App-Entwicklung — Kotlin & Jetpack Compose",
+    "description": "Native Android-App-Entwicklung mit Kotlin, Jetpack Compose und Material Design 3 — optimiert für jede Bildschirmgröße, auf echter Hardware getestet und bei Google Play veröffentlicht.",
+    "ogTitle": "Android-App-Entwicklung | Made by Imran"
+  },
+  "process": {
+    "title": "App-Entwicklungsprozess — Von der Idee in den App Store",
+    "description": "Ein transparenter 9-Schritte-Prozess für Design und Entwicklung mobiler Apps — vom Erstgespräch und Wireframes über wöchentliche TestFlight-Builds bis zum App-Store-/Google-Play-Launch und laufender Betreuung.",
+    "ogTitle": "Mobile-App-Prozess | Made by Imran"
+  },
+  "about": {
+    "title": "Über mich — Filmemacher, Website- & Mobile-App-Creator",
+    "description": "Ich bin Imran — unabhängiger Filmemacher, Kameramann, Website-Architekt und iOS-/Android-App-Entwickler in Saudi-Arabien, den Golfstaaten, Indien und weltweit.",
+    "ogTitle": "Über mich | Made by Imran"
+  },
+  "contact": {
+    "title": "Kontakt — Projekt starten",
+    "description": "Starten Sie ein iOS-, Android-, Film- oder Webprojekt mit Imran. Senden Sie direkt eine Anfrage oder schreiben Sie per E-Mail — Antwort innerhalb von 24 Stunden.",
+    "ogTitle": "Kontakt | Made by Imran"
+  }
+}

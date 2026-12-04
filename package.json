@@ -4,10 +4,13 @@
   "description": "A dual-discipline cinematic portfolio",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/i18n-sync.mjs --auto",
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint . --max-warnings=0",
     "typecheck": "tsc --noEmit",
+    "i18n:check": "node scripts/i18n-sync.mjs --check",
+    "i18n:sync": "node scripts/i18n-sync.mjs",
     "test": "playwright test",
     "package:hostinger": "node scripts/package-hostinger.mjs",
     "format": "prettier --write src scripts tests *.ts *.mjs *.md",
@@ -23,6 +26,7 @@
     "gsap": "^3.15.0",
     "minimatch": "^11.0.8",
     "next": "^16.4.5",
+    "next-intl": "^4.16.3",
     "nodemailer": "^10.6.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

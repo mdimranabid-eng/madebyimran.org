@@ -1,0 +1,119 @@
+{
+  "eyebrow": "Sobre mí",
+  "roles": "Cineasta · Arquitecto Web · Desarrollador de Apps Móviles",
+  "heading": "Soy Imran. Tres oficios. <em>Un estándar obsesivo.</em>",
+  "lede": "Soy un creador multidisciplinario independiente que trabaja en la intersección del cine y el software: dirijo películas que captan la atención, diseño sitios web que convierten y desarrollo aplicaciones móviles que la gente conserva en su pantalla de inicio.",
+  "body": "En Arabia Saudita, el CCG, la India y en colaboraciones internacionales remotas, trabajo directamente con equipos empresariales, universidades, iniciativas de patrimonio público y fundadores ambiciosos. Cuando me confías un proyecto, nada se pierde entre estratega, cineasta, diseñador y desarrollador: asumo la responsabilidad personal de la obra desde nuestra primera conversación hasta el lanzamiento final.",
+  "watchFilms": "Ver mis 12 películas",
+  "sectionsAria": "Secciones de la página Sobre mí",
+  "jumps": [
+    "Qué creo",
+    "Mi trayectoria",
+    "Cómo trabajo",
+    "Hablemos"
+  ],
+  "signatureMeta": "Creador independiente · Cine, Web y Móvil",
+  "portrait": {
+    "alt": "Monitor de producción cinematográfica y configuración de iluminación atmosférica en rodaje",
+    "badge": "Disponible para proyectos selectos",
+    "title": "Del primer boceto al máster final.",
+    "copy": "Ya sea en exteriores con una cámara de cine o arquitectando un producto digital completo, cada detalle nace de las mismas manos.",
+    "grid": [
+      { "label": "Cobertura presencial", "value": "Arabia Saudita · CCG · India" },
+      { "label": "Digital y postproducción", "value": "Entrega remota mundial" },
+      { "label": "Idiomas", "value": "Entrega en inglés y árabe" },
+      { "label": "Tiempo de respuesta", "value": "En menos de 24 horas" }
+    ]
+  },
+  "marqueeAria": "Organizaciones y plataformas para las que he construido y filmado",
+  "worldsHead": {
+    "eyebrow": "Qué creo",
+    "title": "Donde mi narrativa se une con <em>la ingeniería.</em>",
+    "lede": "Mi trabajo abarca tres disciplinas completas: puedes contar conmigo para una película insignia, un sitio web o una app móvil, o encargarme unificar las tres en un lanzamiento de marca coherente."
+  },
+  "worlds": [
+    {
+      "tag": "Dirección · Cinematografía · Postproducción",
+      "title": "Cine y Documental",
+      "detail": "Planifico, ruedo y finalizo perfiles corporativos, documentales de Geoparques Mundiales de la UNESCO, piezas industriales y secuencias de títulos originales, dirigiendo fotografía, iluminación, etalonaje y sonido bajo una misma visión.",
+      "cta": "Explorar mis películas",
+      "alt": "Visor de director de 35 mm con muestra de las películas de los geoparques de Salma y Thadiq"
+    },
+    {
+      "tag": "Next.js · React · WordPress a medida · GSAP",
+      "title": "Sitios y Plataformas Web",
+      "detail": "Diseño e ingeniero sedes digitales de marca a medida, herramientas interactivas en el navegador y plataformas web creadas para proyectar autoridad visual, velocidad en Core Web Vitals y conversión natural.",
+      "cta": "Explorar mis sitios web",
+      "alt": "Vitrina de navegador en capas con Polymarph, AudioForge y The Kingdom Alliances"
+    },
+    {
+      "tag": "SwiftUI · Kotlin · Flutter · React Native",
+      "title": "Apps Móviles iOS y Android",
+      "detail": "Llevo productos móviles desde el primer wireframe UX y prototipo interactivo hasta entregas semanales en TestFlight y Google Play, culminando en lanzamientos impecables en las tiendas.",
+      "cta": "Explorar apps móviles",
+      "alt": "Pantallas de aplicaciones móviles iOS y Android ejecutándose en dispositivos insignia"
+    }
+  ],
+  "credentialsHead": {
+    "eyebrow": "Mi trayectoria",
+    "title": "Confianza probada en <em>proyectos reales de alto nivel.</em>",
+    "lede": "Desde rodar automatización industrial en 4K en SABIC y expediciones científicas con KFUPM por los primeros Geoparques Mundiales de la UNESCO en Arabia Saudita hasta lanzar plataformas web y aplicaciones a medida."
+  },
+  "facts": [
+    {
+      "label": "Películas producidas",
+      "value": "12 Películas",
+      "detail": "Perfiles corporativos, documentales de geoparques, RSC y diseño de títulos"
+    },
+    {
+      "label": "Sitios web publicados",
+      "value": "06 Activos",
+      "detail": "Sedes de marca a medida, conversores en React, herramientas de audio y red"
+    },
+    {
+      "label": "Apps móviles",
+      "value": "iOS + Android",
+      "detail": "SwiftUI, Kotlin, Flutter y React Native, de la UX al lanzamiento en tiendas"
+    },
+    {
+      "label": "Organizaciones",
+      "value": "09+ Clientes",
+      "detail": "SABIC, Shapoorji Pallonji, KFUPM, Lamprell y Geoparques UNESCO"
+    }
+  ],
+  "approachHead": {
+    "eyebrow": "Cómo trabajo",
+    "title": "Instinto creativo respaldado por <em>disciplina de entrega.</em>",
+    "lede": "Una gran obra resulta natural para tu audiencia porque no dejo nada entre bastidores al azar."
+  },
+  "principles": [
+    {
+      "title": "La mirada de un director para la verdad humana",
+      "detail": "Ya sea entrevistando a un científico investigador de KFUPM, filmando dentro de una planta activa de SABIC o Shapoorji Pallonji, o diseñando una portada insignia, busco el detalle humano auténtico que genera confianza inmediata."
+    },
+    {
+      "title": "El estándar de precisión de un ingeniero",
+      "detail": "La belleza estética solo importa cuando rinde en el mundo real. Moldeo cada corte cinematográfico, diseño web adaptable y gesto móvil en torno a la claridad, la velocidad, la accesibilidad y los resultados tangibles."
+    },
+    {
+      "title": "Una sola visión en cine, web y móvil",
+      "detail": "La mayoría de las organizaciones dividen su relato entre una productora de vídeo, una agencia web y un programador de apps que nunca hablan entre sí. Trabajar conmigo le da a tu marca un único estándar visual y técnico en cada pantalla."
+    },
+    {
+      "title": "Responsabilidad directa 1 a 1",
+      "detail": "Sin ejecutivos de cuenta, traspasos a perfiles junior ni capas de agencia. Hablas directamente conmigo: la persona que encuadra la lente, da forma al montaje, diseña la interfaz y escribe el código de producción."
+    }
+  ],
+  "contact": {
+    "kicker": "Hablemos",
+    "title": "Cuéntame qué <em>estás construyendo.</em>",
+    "lede": "¿Planeas una película corporativa o documental, un sitio web a medida, una app móvil nativa o un lanzamiento unificado en los tres? Comparte algunos detalles abajo y te responderé personalmente en menos de 24 horas.",
+    "emailLabel": "Mi correo directo",
+    "emailNote": "Estoy disponible para rodajes presenciales en Arabia Saudita, el CCG y la India, y para postproducción, desarrollo web y móvil en remoto para todo el mundo.",
+    "bullets": [
+      "Revisado personalmente por mí, sin intermediarios comerciales",
+      "Alcance claro, calendario honesto y recomendaciones prácticas",
+      "Tratamiento confidencial de licitaciones, investigaciones o briefs de producto"
+    ]
+  }
+}

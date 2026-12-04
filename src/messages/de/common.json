@@ -1,0 +1,67 @@
+{
+  "skipToContent": "Zum Inhalt springen",
+  "nav": {
+    "homeAria": "Made by Imran. Startseite",
+    "exploreAria": "Disziplinen entdecken",
+    "film": "Film",
+    "filmSuffix": "Dokumentation",
+    "digital": "Digital",
+    "digitalSuffix": "Erlebnisse",
+    "letsTalk": "Kontakt"
+  },
+  "languageSwitcher": {
+    "label": "Sprache ändern"
+  },
+  "footer": {
+    "tagline": "Unabhängig im Geist. Präzise im Design.",
+    "cta": "Lassen Sie uns etwas erschaffen"
+  },
+  "notFound": {
+    "kicker": "404 / Etwas außerhalb des Drehbuchs",
+    "titleLine1": "Diese Szene",
+    "titleLine2": "existiert nicht.",
+    "cta": "Anderen Weg wählen ↗"
+  },
+  "form": {
+    "region": "Ihre Projektanfrage",
+    "legend": "Ihre Projektanfrage",
+    "name": "Ihr Name",
+    "namePlaceholder": "Ihr vollständiger Name",
+    "email": "E-Mail-Adresse",
+    "emailPlaceholder": "sie@unternehmen.de",
+    "company": "Unternehmen / Projektname",
+    "companyPlaceholder": "Optional",
+    "companyUrl": "Unternehmens- oder aktuelle Website-URL",
+    "companyUrlPlaceholder": "z. B. ihrunternehmen.de (optional)",
+    "phone": "Telefon oder WhatsApp",
+    "phonePlaceholder": "Optional, für ein kurzes Gespräch",
+    "interest": "Ich plane etwas im Bereich",
+    "interestHelp": "Wobei kann ich Sie unterstützen?",
+    "message": "Erzählen Sie mir kurz davon",
+    "messagePlaceholder": "Teilen Sie Ihre Ziele, den Drehort, den gewünschten Zeitplan oder Materialdetails…",
+    "honeypot": "Dieses Feld leer lassen",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "interests": {
+      "iosApp": "iOS-App",
+      "androidApp": "Android-App",
+      "iosAndroidApp": "iOS- & Android-App",
+      "uxPrototype": "UI/UX & Prototyp",
+      "appMaintenance": "App-Wartung & Updates",
+      "filmDocumentary": "Film & Dokumentation",
+      "corporateBrandFilm": "Unternehmens- & Markenfilm",
+      "cinematography": "Kamera & Produktion",
+      "videoEditing": "Videoschnitt & Postproduktion",
+      "eventCsr": "Event- & CSR-Begleitung",
+      "website": "Website",
+      "brandCompanyWebsite": "Marken- oder Unternehmenswebsite",
+      "customWebApp": "Maßgeschneiderte Webanwendung",
+      "ecommerce": "E-Commerce-Erlebnis",
+      "landingMotion": "Landingpage & Motion",
+      "websiteRedesign": "Website-Redesign & Performance",
+      "wordpressCms": "WordPress- / CMS-Plattform",
+      "webMobileApps": "Web- & Mobile-Apps",
+      "littleOfBoth": "Eine Kombination aus beidem"
+    }
+  }
+}

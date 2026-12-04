@@ -1,0 +1,107 @@
+{
+  "status": "Disponible para nuevos proyectos",
+  "heading": "Construyamos algo <em>extraordinario.</em>",
+  "lede": "Cuéntame sobre tu app, película o sitio web. Respondo personalmente, por lo general en menos de 24 horas.",
+  "email": "Correo",
+  "phone": "Teléfono",
+  "whatsapp": "WhatsApp",
+  "whatsappCta": "Escribir por WhatsApp ↗",
+  "basedIn": "Con base en",
+  "basedInValue": "Arabia Saudita · colaborando con clientes en el CCG, la India y todo el mundo",
+  "responseLabel": "Tiempo de respuesta · Idiomas",
+  "responseValue": "Generalmente en menos de 24 horas · Inglés",
+  "soon": "Pronto",
+  "formTitle": "Iniciar un proyecto",
+  "formSub": "Comparte algunos detalles — no hace falta un brief formal.",
+  "nextKicker": "Qué ocurre después",
+  "nextHeading": "Sencillo desde el <em>primer mensaje</em>",
+  "nextSteps": [
+    {
+      "title": "Respuesta personal en menos de 24 horas",
+      "detail": "Leo cada consulta personalmente y respondo con preguntas claras o impresiones iniciales."
+    },
+    {
+      "title": "Llamada exploratoria gratuita de 30 minutos",
+      "detail": "Revisamos tus objetivos, audiencia, opciones de plataforma y plazos realistas."
+    },
+    {
+      "title": "Propuesta clara y hoja de ruta",
+      "detail": "Recibes un alcance estructurado, un calendario por hitos y un presupuesto cerrado."
+    }
+  ],
+  "faqKicker": "Respuestas rápidas",
+  "faqHeading": "Conviene <em>saber</em>",
+  "faqs": [
+    {
+      "q": "¿Qué tan rápido respondes?",
+      "a": "Generalmente en menos de 24 horas, de domingo a jueves (y a menudo antes en consultas urgentes)."
+    },
+    {
+      "q": "¿Podemos firmar un acuerdo de confidencialidad (NDA) antes de compartir detalles del producto?",
+      "a": "Sí, con gusto firmo un NDA mutuo o del cliente antes de comentar planes de producto o material confidencial."
+    },
+    {
+      "q": "¿Trabajas en remoto con equipos internacionales?",
+      "a": "Sí. Trabajo con fundadores y equipos en Arabia Saudita, el CCG, la India y en todo el mundo, adaptando las llamadas a tu zona horaria."
+    }
+  ],
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "copyAria": "Copiar {email}",
+  "form": {
+    "aria": "Enviar una consulta de proyecto",
+    "legend": "Tu consulta de proyecto",
+    "name": "Tu nombre",
+    "nameReq": "Tu nombre *",
+    "namePlaceholder": "Tu nombre completo",
+    "email": "Correo electrónico",
+    "emailReq": "Correo electrónico *",
+    "emailPlaceholder": "tu@empresa.com",
+    "company": "Empresa / nombre del proyecto",
+    "companyPlaceholder": "Opcional",
+    "phone": "Teléfono o WhatsApp",
+    "phonePlaceholder": "Opcional, para una llamada rápida",
+    "interest": "Tengo algo en mente para",
+    "interestHelp": "¿En qué puedo ayudarte? *",
+    "timeline": "Plazo objetivo",
+    "message": "Cuéntame un poco sobre el proyecto",
+    "messageReq": "Cuéntame sobre tu proyecto *",
+    "messagePlaceholder": "Comparte tus objetivos, ubicación, plazos estimados o detalles del material…",
+    "messagePlaceholderMobile": "Comparte tu idea, funciones clave, usuarios objetivo o cualquier enlace…",
+    "honeypot": "Deja este campo vacío",
+    "sending": "Enviando…",
+    "sendEnquiry": "Enviar consulta",
+    "sendMessage": "Enviar mensaje",
+    "sendingStatus": "Enviando tu consulta…",
+    "sendingMessageStatus": "Enviando tu mensaje…",
+    "fallbackError": "Por favor, inténtalo de nuevo o utiliza el enlace de correo que aparece abajo.",
+    "networkError": "Se interrumpió la conexión. Por favor, escríbeme directamente por correo o vuelve a intentarlo en unos instantes.",
+    "note": "Llega directamente a mi bandeja de entrada. Respuesta habitual en menos de 24 horas.",
+    "noteShort": "Respuesta personal en menos de 24 horas.",
+    "directEmail": "¿Prefieres el correo? Escribe directamente a {email} ↗",
+    "filmInterests": {
+      "film": "Cine y documental",
+      "corporate": "Película corporativa y de marca",
+      "cinematography": "Cinematografía y producción",
+      "editing": "Edición de vídeo y postproducción",
+      "events": "Cobertura de eventos y RSC",
+      "webMobile": "Apps web y móviles",
+      "both": "Un poco de ambos"
+    },
+    "mobileInterests": {
+      "ios": "App iOS",
+      "android": "App Android",
+      "both": "App iOS y Android",
+      "ux": "UI/UX y prototipo",
+      "maintenance": "Mantenimiento y actualizaciones de app",
+      "film": "Cine y documental",
+      "website": "Sitio web"
+    },
+    "timelines": {
+      "asap": "Lo antes posible",
+      "short": "1–3 meses",
+      "medium": "3–6 meses",
+      "exploring": "Solo explorando"
+    }
+  }
+}

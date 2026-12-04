@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "film": "影视",
+    "web": "网站",
+    "mobile": "移动应用",
+    "about": "关于",
+    "homeAria": "Made by Imran. 首页",
+    "primaryAria": "核心专业领域",
+    "mobileMenuAria": "移动端导航菜单",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单"
+  },
+  "hero": {
+    "pill": "独立创作者 · 沙特阿拉伯、GCC 及全球合作",
+    "title": "我执导<em>影视作品</em>、构筑<em>品牌网站</em>，亦开发<em>移动应用。</em>",
+    "lede": "三种截然不同的专业技艺，恪守同一份极致水准。无论是立于电影摄影机之后、架构旗舰级网站，还是交付原生 iOS 与 Android 应用——我都将富有野心的构想，锻造为令人过目难忘的典范之作。",
+    "explore": "探索精选作品",
+    "exploreAria": "探索精选网站作品"
+  },
+  "portals": [
+    {
+      "tag": "摄影指导 · 导演 · 剪辑",
+      "title": "影视与纪录片",
+      "summary": "企业形象片、UNESCO 地质公园纪录片、工业自动化展示片、CSR 公益纪实及录音棚级后期制作。",
+      "metric": "12 部出品 · 9 家合作机构",
+      "cta": "进入影视工作室",
+      "alt": "展现 Salma 与 Thadiq 地质公园影片的导演取景器与 35mm 胶片级视觉展示"
+    },
+    {
+      "tag": "UI/UX · 全栈工程 · 动态美学",
+      "title": "网站设计与开发",
+      "summary": "专为清晰表达、极致速度与商业转化而工程化打造的定制网站、交互式 Web 应用与数字品牌旗舰。",
+      "metric": "6 座在线平台 · 定制代码",
+      "cta": "探索网站作品",
+      "alt": "展现 Polymarph、AudioForge 与 The Kingdom Alliances 在线网站的层叠式浏览器界面"
+    },
+    {
+      "tag": "iOS · Android · 商店发布",
+      "title": "移动应用开发",
+      "summary": "遵循单手拇指操控体验打造的原生 Swift / Kotlin 或跨平台 Flutter / React Native 应用，一站式交付双端应用商店。",
+      "metric": "iOS 与 Android · 从构想到上架",
+      "cta": "探索移动应用",
+      "alt": "三款自研 iOS 与 Android 应用界面——电商目录、数字钱包总览及健康追踪——运行于真机边框中"
+    }
+  ],
+  "portalsAria": "探索三大创作工作室",
+  "marqueeLabel": "曾为其构建数字产品与影视作品的机构及平台",
+  "spotlight": {
+    "kicker": "跨媒介精选作品",
+    "title": "在<em>三大创作世界</em>间自由切换",
+    "tabsAria": "按专业领域筛选展示",
+    "film": {
+      "eyebrow": "摄影指导与后期制作",
+      "title": "以电影级纪律捕捉真实故事。",
+      "copy": "从与 KFUPM 学者共赴 Salma 地质公园的科学考察、为 SABIC 打造的 4K 59.94p 工业自动化展示，到 Shapoorji Pallonji 的旗舰企业形象片——从前期筹备到调色混音全程亲力把关。",
+      "cta": "观看全部 12 部影片",
+      "secondaryCta": "十阶段剪辑工作流"
+    },
+    "web": {
+      "eyebrow": "网站与数字平台",
+      "title": "专为商业转化而生的数字家园。",
+      "copy": "为特定使命而生的定制网站与浏览器应用——涵盖创意影视工作室官网、咨询机构门户，乃至高实用性的 React 在线工具与社区平台。",
+      "cta": "探索数字工作室",
+      "secondaryCta": "规划网站项目"
+    },
+    "mobile": {
+      "eyebrow": "iOS 与 Android 移动工程",
+      "title": "让人愿将其留在主屏幕上的应用。",
+      "copy": "原生 Swift/SwiftUI 与 Kotlin/Jetpack Compose，或跨平台 Flutter 与 React Native——从第一张线框草图起，历经每周 TestFlight 与 Play Console 迭代测试，直至顺利通过商店审核。",
+      "cta": "探索移动应用",
+      "secondaryCta": "九步应用开发流程"
+    },
+    "cards": {
+      "film": [
+        { "title": "Salma 地质公园 — KFUPM 特别版", "meta": "UNESCO 世界地质公园 · 纪录片" },
+        { "title": "Shapoorji Pallonji — CAFM 管理系统", "meta": "企业形象与技术解析片" },
+        { "title": "SABIC — 智能停车自动化系统", "meta": "4K 59.94p 工业级影像展示" }
+      ],
+      "web": [
+        { "title": "Polymarph Media Studio", "meta": "WordPress · 定制主题 · GSAP" },
+        { "title": "The Kingdom Alliances", "meta": "React · Vite · Firebase · Tailwind" },
+        { "title": "AudioForge 与 Utilities Online", "meta": "React · Web 应用平台" }
+      ],
+      "mobile": [
+        { "title": "原生 iOS 应用开发", "meta": "Swift · SwiftUI · Face ID · Apple Pay" },
+        { "title": "原生 Android 应用开发", "meta": "Kotlin · Jetpack Compose · Material 3" },
+        { "title": "设计系统与工程架构", "meta": "交互原型 · 每周构建 · 商店发布" }
+      ]
+    }
+  },
+  "spotTabs": ["影视与电影", "网站", "移动应用"],
+  "edge": {
+    "kicker": "核心优势",
+    "title": "三种技艺，<em>一位全权担责的伙伴。</em>",
+    "lede": "绝大多数机构会分别聘请视频制作公司、建站工作室与移动外包团队，而三方往往各行其是、互不沟通。直接与同一位创作者合作，您的品牌叙事、视觉美学与工程品质将在每一块屏幕上始终如一。",
+    "points": [
+      {
+        "title": "高度统一的品牌语言",
+        "detail": "当您的发布影片、官网与移动应用皆由同一审美眼光雕琢，每一个品牌触点都将呈现出毫无割裂感的顶级质感。"
+      },
+      {
+        "title": "直连创作者本人",
+        "detail": "没有客户经理传话，没有外包层级消耗。您直接对接的，正是那位取景构图、设计界面并亲手敲下生产代码的制作人。"
+      },
+      {
+        "title": "面向真实成果而构建",
+        "detail": "从沙特及 GCC 地区的高层竞标演示，到面向全球用户的软件产品上线，每一份交付物都致力于赢得信任并牢牢抓住注意力。"
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "开启对话",
+    "title": "准备好打造<em>令人难忘的作品</em>了吗？",
+    "lede": "无论是旗舰影片、定制网站、原生移动应用，还是三者协同的一体化数字体验——告诉我您的构想，我将在 24 小时内亲自回复。"
+  },
+  "footer": {
+    "big": "影视 · 网页 · 移动应用",
+    "bigCta": "开启对话。",
+    "studios": "专业工作室",
+    "deepDives": "深度探索",
+    "connect": "联系合作",
+    "colFilm": "影视与纪录片",
+    "colWeb": "网站设计与开发",
+    "colMobile": "移动应用",
+    "colCinematography": "摄影指导",
+    "colEditing": "后期剪辑流程",
+    "colProcess": "应用开发流程",
+    "colLetsTalk": "开启对话",
+    "colAbout": "关于我",
+    "tagline": "电影导演 · 网站开发架构师 · 移动应用开发者"
+  }
+}

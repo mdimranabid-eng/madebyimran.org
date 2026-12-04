@@ -38,7 +38,7 @@ body:has(.hx) > .site-header {
   min-height: 100dvh;
   position: relative;
   overflow-x: clip;
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-sans-ar), var(--font-cjk), sans-serif;
 }
 
 .hx :is(section, article, div)[id] {
@@ -88,7 +88,7 @@ body:has(.hx) > .site-header {
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.045);
   border: 1px solid rgba(255, 255, 255, 0.13);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -108,7 +108,7 @@ body:has(.hx) > .site-header {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -121,7 +121,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-display {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(2.55rem, 6.1vw, 5.65rem);
   line-height: 1.02;
   letter-spacing: -0.035em;
@@ -132,7 +132,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-h2 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(2rem, 4vw, 3.5rem);
   line-height: 1.08;
   letter-spacing: -0.03em;
@@ -411,7 +411,7 @@ body:has(.hx) > .site-header {
   display: flex;
   align-items: baseline;
   gap: 18px;
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.85rem, 7vw, 2.9rem);
   color: var(--hx-ink);
   padding: 6px 0;
@@ -419,14 +419,14 @@ body:has(.hx) > .site-header {
 }
 
 .hx-menu nav a small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--hx-accent);
 }
 
 .hx-menu__mail {
   margin-top: 28px;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 14px;
   color: var(--hx-accent);
 }
@@ -572,7 +572,7 @@ body:has(.hx) > .site-header {
   border-radius: 999px;
   background: rgba(6, 6, 9, 0.72);
   border: 1px solid rgba(255, 255, 255, 0.16);
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   color: var(--hx-ink);
 }
@@ -609,7 +609,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-portal__body small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -629,7 +629,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-portal__body h2 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.35rem, 1.85vw, 1.7rem);
   font-weight: 500;
   margin: 0;
@@ -655,7 +655,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-portal__foot span {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   color: var(--hx-dim);
 }
@@ -692,7 +692,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-marquee__track li {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1rem, 1.4vw, 1.25rem);
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -813,7 +813,7 @@ body:has(.hx) > .site-header {
 
 .hx-spot-panel__head small {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11.5px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -822,7 +822,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-spot-panel__head h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.5rem, 2.4vw, 2.2rem);
   font-weight: 500;
   margin: 0 0 12px;
@@ -885,13 +885,13 @@ body:has(.hx) > .site-header {
 }
 
 .hx-spot-card__info small {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   color: var(--hx-dim);
 }
 
 .hx-spot-card__info strong {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.08rem;
   font-weight: 500;
   color: var(--hx-ink);
@@ -911,14 +911,14 @@ body:has(.hx) > .site-header {
 
 .hx-edge-card span {
   display: block;
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 12px;
   color: var(--hx-accent);
   margin-bottom: 14px;
 }
 
 .hx-edge-card h3 {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: 1.38rem;
   font-weight: 500;
   margin: 0 0 12px;
@@ -966,7 +966,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-footer__big {
-  font-family: var(--font-display), sans-serif;
+  font-family: var(--font-display), var(--font-sans-ar), var(--font-cjk), sans-serif;
   font-size: clamp(1.8rem, 3.2vw, 2.8rem);
   line-height: 1.15;
   margin: 0;
@@ -986,7 +986,7 @@ body:has(.hx) > .site-header {
 }
 
 .hx-footer__cols h2 {
-  font-family: var(--font-mono), monospace;
+  font-family: var(--font-mono), var(--font-sans-ar), var(--font-cjk), monospace;
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;

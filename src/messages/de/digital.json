@@ -1,0 +1,225 @@
+{
+  "nav": {
+    "aria": "Digital-Navigation",
+    "projects": "Projekte",
+    "services": "Leistungen",
+    "process": "Prozess",
+    "film": "Film",
+    "mobileApps": "Mobile-Apps",
+    "letsTalk": "Kontakt"
+  },
+  "hero": {
+    "aria": "Webdesign und Webentwicklung",
+    "introNote": "Studio für Webdesign & Engineering · Maßarbeit von der ersten Skizze bis zum Launch",
+    "accessibleTitle": "Entworfen, um zu wirken. Gebaut, um zu leisten.",
+    "bottomLeft": "Band ziehen oder scrollen zum Entdecken",
+    "bottomAria": "Ausgewählte Websites entdecken",
+    "bottomRight": "06 Live-Plattformen · Maßgeschneidert entwickelt",
+    "ribbonLine1": "Verlassen Sie sich nicht nur auf mein Wort.",
+    "ribbonLink": "Sehen Sie, was ich gebaut habe.",
+    "galleryAria": "Meine Websites entdecken"
+  },
+  "ticker": {
+    "aria": "Technologien und Kompetenzen des Webstudios",
+    "pause": "Pause",
+    "play": "Start",
+    "pauseAria": "Technologie-Laufband pausieren",
+    "playAria": "Technologie-Laufband starten",
+    "items": [
+      "Next.js App Router",
+      "React 19",
+      "TypeScript",
+      "Custom WordPress",
+      "GSAP Choreografie",
+      "ScrollTrigger",
+      "Tailwind CSS",
+      "Firebase & Cloud APIs",
+      "Core Web Vitals",
+      "WCAG-Barrierefreiheit",
+      "Responsive Design-Systeme",
+      "Zero-Downtime-Launch"
+    ]
+  },
+  "manifesto": {
+    "kicker": "Digitale Flaggschiffe",
+    "quote": "Gestaltet, um zu <em>fesseln.</em> Entwickelt, um zu <em>überzeugen.</em>",
+    "lede": "Ihre Website ist der Raum, den Ihre Kundinnen und Kunden betreten, bevor sie je mit Ihnen sprechen. Ich verbinde editoriale Art Direction, kinetische Bewegung und sauberen Full-Stack-Code, damit Ihr digitaler Auftritt in Sekunden Vertrauen gewinnt.",
+    "cta": "Website-Projekt starten",
+    "stats": [
+      {
+        "label": "Veröffentlichte Werke",
+        "value": "06",
+        "detail": "Produktiv laufende Websites & Browser-Anwendungen über verschiedene Branchen"
+      },
+      {
+        "label": "Verantwortung",
+        "value": "1 : 1",
+        "detail": "Direkte Zusammenarbeit mit dem Designer & Entwickler Ihrer Website"
+      },
+      {
+        "label": "Qualitätsstandard",
+        "value": "60 fps",
+        "detail": "GPU-beschleunigte Motion mit vollständiger Unterstützung für reduzierte Bewegung"
+      },
+      {
+        "label": "Antwortzeit",
+        "value": "< 24h",
+        "detail": "Persönliche Projektprüfung und klare architektonische nächste Schritte"
+      }
+    ]
+  },
+  "services": {
+    "kicker": "Kompetenzen",
+    "heading": "Ein Creator für <em>Design, Motion & Code</em>",
+    "lede": "Keine Reibungsverluste zwischen getrenntem Design und Entwicklung. Jedes Layout, jede Mikro-Interaktion und jede Backend-Route entsteht mit einem kompromisslosen Blick.",
+    "cards": [
+      {
+        "kicker": "01 · Flaggschiff-Präsenz",
+        "title": "Maßgeschneiderte Marken- & Studio-Websites",
+        "copy": "Unverwechselbare Unternehmensauftritte, kreative Portfolios und Service-Plattformen — von Grund auf rund um Ihre Geschichte, Zielgruppe und Positionierung entworfen.",
+        "tags": ["Art Direction", "UI / UX Systeme", "Responsives Raster", "Text-Hierarchie"]
+      },
+      {
+        "kicker": "02 · Interaktive Produkte",
+        "title": "Webanwendungen & Custom Tools",
+        "copy": "Aufgabenorientierte Browser-Tools, Kundenportale, Konverter, Diagnose-Systeme und Community-Plattformen auf Basis von modernem React und Cloud-Diensten.",
+        "tags": ["React & Next.js", "Firebase", "Custom WordPress"]
+      },
+      {
+        "kicker": "03 · Kinetische Präzision",
+        "title": "Scroll-Choreografie & flüssige Motion",
+        "copy": "GSAP-Timelines, Canvas-Bänder und taktile Hover-Physik, die Oberflächen lebendig wirken lassen und dabei Barrierefreiheits-Präferenzen respektieren.",
+        "tags": ["GSAP", "HTML5 Canvas", "Mikro-Interaktionen"]
+      },
+      {
+        "kicker": "04 · Produktions-Engineering",
+        "title": "Tempo, Barrierefreiheit & Launch-Betreuung",
+        "copy": "Sauberes semantisches Markup, optimierte Bilder, Such- und Social-Metadaten, sichere SMTP-Anfrageflüsse sowie ein reibungsloses Deployment auf modernem Hosting.",
+        "tags": ["Technisches SEO", "OpenGraph", "Security-Header", "Domain & Hosting"]
+      }
+    ]
+  },
+  "work": {
+    "kicker": "Ausgewählte Websites",
+    "heading": "Sechs Live-Plattformen. <em>Sechs eigene Welten.</em>",
+    "lede": "Wechseln Sie im Studio-Browser zwischen echten Ansichten, prüfen Sie UX- und Engineering-Entscheidungen oder öffnen Sie jede Live-Website in einem neuen Tab.",
+    "jumpAria": "Website-Projekt auswählen",
+    "discussCta": "Ihre Website besprechen",
+    "visitLive": "Live-Website besuchen",
+    "openLiveAria": "Live-Website von {title} öffnen (öffnet in neuem Tab)",
+    "viewsAria": "Seitenansichten von {title}",
+    "tabsAria": "Projektdetails zu {title}",
+    "tabs": {
+      "ux": "UX-Reise",
+      "tech": "Architektur",
+      "value": "Wirkung"
+    },
+    "stackAria": "Bestätigter Stack"
+  },
+  "anatomy": {
+    "kicker": "Architektonische Tiefe",
+    "heading": "Anatomie einer Website, <em>die konvertiert</em>",
+    "lede": "Wählen Sie eine beliebige Ebene im Architektur-Stack, um zu sehen, wie visuelles Handwerk und Produkt-Engineering auf jedem Screen zusammenspielen.",
+    "stackAria": "Interaktive Architektur-Ebenen der Website",
+    "layerLabel": "EBENE {no}",
+    "layerPrefix": "Ebene {no}",
+    "activeCaption": "Aktive Ebene · {no} — {tag}",
+    "layers": [
+      {
+        "tag": "Erste 3 Sekunden",
+        "title": "Unverwechselbarer visueller Einstieg",
+        "detail": "Noch bevor ein Absatz gelesen wird, schaffen Atmosphäre, Typografie und räumlicher Rhythmus Autorität. Ihre Marke wirkt maßgeschneidert statt aus einem Baukasten."
+      },
+      {
+        "tag": "Story-Architektur",
+        "title": "Klarheit, die Entscheidungen führt",
+        "detail": "Jeder Scroll-Abschnitt beantwortet genau die Frage im Kopf Ihrer Zielgruppe — was Sie tun, warum es zählt und wie Ihr Angebot zu ihrem Vorhaben passt."
+      },
+      {
+        "tag": "Interaktiver Beweis",
+        "title": "Greifbare Produkt- & Arbeitsproben",
+        "detail": "Live-Vorschauen, interaktive Zustände und strukturierte Fallstudien lassen Interessenten Ihre Qualität unmittelbar erleben statt bloßen Versprechen zu glauben."
+      },
+      {
+        "tag": "Conversion-Motor",
+        "title": "Reibungsloser Weg zur Anfrage",
+        "detail": "Kurze Ladezeiten, daumenfreundliche mobile Layouts und gezielte Kontaktpunkte verwandeln Aufmerksamkeit in qualifizierte Gespräche."
+      }
+    ]
+  },
+  "process": {
+    "kicker": "Prozess",
+    "heading": "Vom ersten Funken bis zur <em>Live-Domain</em>",
+    "lede": "Ein transparenter, meilensteinbasierter Ablauf mit wöchentlichen Staging-Vorschauen und direkter Kommunikation vom ersten Tag an.",
+    "steps": [
+      {
+        "phase": "Tag 1",
+        "title": "Analyse & Richtung",
+        "detail": "Wir stimmen Geschäftsziele, Zielgruppe, Inhaltsstruktur und den optimalen Tech-Stack — Next.js, React oder individuelles WordPress — in einem direkten Gespräch ab.",
+        "deliverable": "Sitemap · Stack-Wahl · Klarer Umfang"
+      },
+      {
+        "phase": "Woche 1–2",
+        "title": "Visuelles System & Prototyp",
+        "detail": "Maßgeschneiderte Typografie, Farbwelt, Komponentenzustände und Bewegungssprache entstehen passend zu Ihrer Identität, bevor die volle Entwicklung startet.",
+        "deliverable": "Art Direction · Interaktive Layouts"
+      },
+      {
+        "phase": "Build-Sprints",
+        "title": "Sauberer Code & Staging-Vorschau",
+        "detail": "Responsive Layouts, interaktive Workflows, CMS- oder API-Anbindungen und Scroll-Choreografie — mit einem privaten Live-Link zum Testen auf Ihren eigenen Geräten.",
+        "deliverable": "Live-Staging-URL · Mobile- & 4K-QA"
+      },
+      {
+        "phase": "Go-Live",
+        "title": "Tempo, SSL & Launch-Übergabe",
+        "detail": "Performance-Feinschliff, Barrierefreiheitsprüfung, Metadaten-/OpenGraph-Optimierung, ausfallfreier Domain-Umzug und vollständige Eigentümerschaft Ihres Codes.",
+        "deliverable": "Produktiv-Deploy · Volles Eigentum"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "Fragen",
+    "heading": "Klare Antworten, <em>bevor wir starten</em>",
+    "lede": "Haben Sie eine spezielle technische Anforderung oder eine individuelle Integration im Kopf? Schreiben Sie mir kurz, ich berate Sie ehrlich.",
+    "items": [
+      {
+        "q": "Entwickeln Sie individuell programmierte Websites (Next.js / React) oder WordPress?",
+        "a": "Beides — ich empfehle, was Ihren Zielen wirklich dient. Next.js und React sind ideal für extrem schnelle Flaggschiff-Websites, anspruchsvolle Motion und interaktive Web-Apps; maßgeschneiderte WordPress-Themes eignen sich hervorragend, wenn Ihr Team Inhalte im Alltag selbst pflegen möchte, ohne Ballast durch Fertig-Templates."
+      },
+      {
+        "q": "Können Sie unsere bestehende Website neu gestalten, ohne E-Mail oder SEO zu gefährden?",
+        "a": "Ja. Alles wird zunächst auf einem privaten Staging-Link gestaltet, entwickelt und geprüft. Erst nach Ihrer Freigabe schalten wir sauber um — inklusive Erhalt Ihrer Domain, DNS-/MX-Einträge für E-Mails, SSL und URL-Weiterleitungen."
+      },
+      {
+        "q": "Wie gehen Sie mit Smartphones, Tablets und großen 4K-Displays um?",
+        "a": "Responsiveness wird von Grund auf mitgedacht statt am Ende nachgebessert. Komplexe Desktop-Kompositionen übersetzen sich in klare, daumenfreundliche mobile Abläufe mit großzügigen Touch-Zielen und schnellem Asset-Laden."
+      },
+      {
+        "q": "Was ist, wenn wir noch keine finalen Texte oder Markenbilder haben?",
+        "a": "Das ist völlig normal. Ich unterstütze bei Seitenhierarchie und Botschaften, damit die Geschichte klar wirkt — und da ich auch Filme und visuelle Medien produziere, können wir bei Bedarf direkt passende Bilder oder Video-Loops koordinieren."
+      }
+    ]
+  },
+  "closing": {
+    "kicker": "Gespräch beginnen",
+    "heading": "Bereit für eine Website, die <em>in Erinnerung bleibt?</em>",
+    "lede": "Ein neues Marken-Flaggschiff, ein Redesign oder eine interaktive Webanwendung. Teilen Sie Ihre Idee und erhalten Sie innerhalb von 24 Stunden eine persönliche Antwort.",
+    "cta": "Kontakt"
+  },
+  "footer": {
+    "tagline": "Unabhängiges Website-Studio, Filmproduktion & native App-Entwicklung.",
+    "studio": "Website-Studio",
+    "selected": "Ausgewählte Websites",
+    "capabilities": "Kompetenzen",
+    "process": "4-Phasen-Prozess",
+    "allWorlds": "Alle Bereiche",
+    "home": "Startseite",
+    "film": "Film & Dokumentation",
+    "mobile": "Mobile-Apps",
+    "about": "Über mich",
+    "direct": "Direkt",
+    "brief": "Interaktives Briefing",
+    "credit": "Gestaltet, um zu fesseln · Entwickelt, um zu überzeugen"
+  }
+}
