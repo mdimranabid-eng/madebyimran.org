@@ -3,6 +3,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { TransitionLink } from "@/components/navigation";
 import { LanguageSwitcher } from "@/components/language-switcher";
+import { TurnstileWidget, type TurnstileHandle } from "@/components/turnstile-widget";
 import { content, websitePreviews } from "@/content/portfolio";
 import { BlueprintCanvas } from "./blueprint-canvas";
 import "./digital-talk.css";
@@ -128,6 +129,7 @@ export function DigitalLetsTalk() {
   const [pending, setPending] = useState(false);
   const [sent, setSent] = useState(false);
   const statusRef = useRef<HTMLParagraphElement>(null);
+  const turnstileRef = useRef<TurnstileHandle>(null);
   const copyTimer = useRef<number | null>(null);
 
   useEffect(() => {
@@ -215,6 +217,7 @@ export function DigitalLetsTalk() {
       );
     } finally {
       setPending(false);
+      turnstileRef.current?.reset();
       statusRef.current?.focus({ preventScroll: true });
     }
   }
@@ -591,6 +594,8 @@ export function DigitalLetsTalk() {
                           <input name="website" tabIndex={-1} autoComplete="off" />
                         </label>
                       </div>
+
+                      <TurnstileWidget ref={turnstileRef} action="digital-contact" theme="dark" />
 
                       <div className="dt-form__actions">
                         <button

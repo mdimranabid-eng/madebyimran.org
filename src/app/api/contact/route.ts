@@ -38,6 +38,25 @@ const scales = new Set([
   "Full platform / multi-page",
   "Not sure yet",
 ]);
+const turnstileActions = new Set([
+  "contact",
+  "mobile-contact",
+  "digital-contact",
+]);
+
+function getExpectedTurnstileHostnames(): Set<string> {
+  const configured = (process.env.TURNSTILE_HOSTNAMES || "")
+    .split(",")
+    .map((h) => h.trim().toLowerCase())
+    .filter(Boolean);
+  if (configured.length > 0) return new Set(configured);
+  const defaults = new Set(["madebyimran.org", "www.madebyimran.org"]);
+  if (process.env.NODE_ENV !== "production") {
+    defaults.add("localhost");
+    defaults.add("127.0.0.1");
+  }
+  return defaults;
+}
 // Lightweight per-process abuse protection. No visitor messages are stored.
 const attempts = new Map<string, { count: number; expires: number }>();
 const response = (message: string, status: number) =>
@@ -131,6 +150,58 @@ export async function POST(request: NextRequest) {
     count: (limit?.count || 0) + 1,
     expires: limit?.expires || now + 15 * 60 * 1000,
   });
+
+  const turnstileSecret = process.env.TURNSTILE_SECRET;
+  if (!turnstileSecret)
+    return response(
+      "The contact form is temporarily unavailable. Please email Letstalk@madebyimran.org directly.",
+      503,
+    );
+  const turnstileToken =
+    typeof input["cf-turnstile-response"] === "string"
+      ? input["cf-turnstile-response"].trim()
+      : "";
+  if (!turnstileToken)
+    return response("Please complete the verification check and try again.", 400);
+
+  try {
+    const verifyParams = new URLSearchParams({
+      secret: turnstileSecret,
+      response: turnstileToken,
+    });
+    if (address !== "unknown") verifyParams.set("remoteip", address);
+    const verifyRes = await fetch(
+      "https://challenges.cloudflare.com/turnstile/v0/siteverify",
+      {
+        method: "POST",
+        body: verifyParams,
+        signal: AbortSignal.timeout(10000),
+      },
+    );
+    const verifyData = (await verifyRes.json()) as {
+      success?: boolean;
+      action?: string;
+      hostname?: string;
+    };
+    const expectedHostnames = getExpectedTurnstileHostnames();
+    const verifiedHostname = (verifyData.hostname || "").toLowerCase();
+    if (
+      !verifyData.success ||
+      !verifyData.action ||
+      !turnstileActions.has(verifyData.action) ||
+      !expectedHostnames.has(verifiedHostname)
+    ) {
+      return response(
+        "Verification failed. Please complete the check and try again.",
+        403,
+      );
+    }
+  } catch {
+    return response(
+      "Verification could not be completed. Please try again in a moment.",
+      503,
+    );
+  }
 
   const mail = contactTransport();
   if (!mail)

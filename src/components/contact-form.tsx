@@ -2,6 +2,7 @@
 import { useRef, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { content } from "@/content/portfolio";
+import { TurnstileWidget, type TurnstileHandle } from "@/components/turnstile-widget";
 
 const filmInterestKeys = [
   { key: "film", value: "Film & documentary" },
@@ -19,6 +20,7 @@ export function ContactForm() {
   const [pending, setPending] = useState(false);
   const [sent, setSent] = useState(false);
   const statusRef = useRef<HTMLParagraphElement>(null);
+  const turnstileRef = useRef<TurnstileHandle>(null);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -45,6 +47,7 @@ export function ContactForm() {
       setStatus(t("networkError"));
     } finally {
       setPending(false);
+      turnstileRef.current?.reset();
       statusRef.current?.focus({ preventScroll: true });
     }
   }
@@ -111,6 +114,8 @@ export function ContactForm() {
             <input name="website" tabIndex={-1} autoComplete="off" />
           </label>
         </div>
+
+        <TurnstileWidget ref={turnstileRef} action="contact" theme="dark" />
 
         <div className="cx-form__actions">
           <button className="cx-btn cx-btn--solid" type="submit">

@@ -2,6 +2,7 @@
 import { useRef, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { content } from "@/content/portfolio";
+import { TurnstileWidget, type TurnstileHandle } from "@/components/turnstile-widget";
 
 const interestOptions = [
   { key: "ios", value: "iOS app" },
@@ -54,6 +55,7 @@ export function MxContactForm() {
   const [pending, setPending] = useState(false);
   const [sent, setSent] = useState(false);
   const statusRef = useRef<HTMLParagraphElement>(null);
+  const turnstileRef = useRef<TurnstileHandle>(null);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -80,6 +82,7 @@ export function MxContactForm() {
       setStatus(t("networkError"));
     } finally {
       setPending(false);
+      turnstileRef.current?.reset();
       statusRef.current?.focus({ preventScroll: true });
     }
   }
@@ -196,6 +199,8 @@ export function MxContactForm() {
             <input name="website" tabIndex={-1} autoComplete="off" />
           </label>
         </div>
+
+        <TurnstileWidget ref={turnstileRef} action="mobile-contact" theme="light" />
 
         <div className="mx-form__actions">
           <button
